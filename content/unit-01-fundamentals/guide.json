@@ -1,0 +1,344 @@
+{
+ "flows": [
+  {
+   "id": "W1",
+   "deck": 1,
+   "title": "Worked example: (2x³y⁻²)³ / (4x⁵y)",
+   "steps": [
+    "Power of a product: (2x³y⁻²)³ = 8x⁹y⁻⁶",
+    "Divide coefficients: 8 ÷ 4 = 2",
+    "Quotient rule: x⁹⁻⁵ = x⁴ and y⁻⁶⁻¹ = y⁻⁷",
+    "Move y⁻⁷ down: 2x⁴/y⁷"
+   ]
+  },
+  {
+   "id": "W2",
+   "deck": 1,
+   "title": "Worked example: (x − 3)(2x² + x − 4)",
+   "steps": [
+    "x times each term: 2x³ + x² − 4x",
+    "−3 times each term: −6x² − 3x + 12",
+    "Combine like terms",
+    "2x³ − 5x² − 7x + 12"
+   ]
+  },
+  {
+   "id": "W3",
+   "deck": 2,
+   "title": "Which factoring method? Count the terms",
+   "steps": [
+    "Take out the GCF first",
+    "2 terms: difference of squares, or sum/difference of cubes",
+    "3 terms: perfect square, x² + bx + c, or the ac method",
+    "4 terms: grouping",
+    "Check every factor again: factor completely"
+   ]
+  },
+  {
+   "id": "W4",
+   "deck": 2,
+   "title": "Worked example: 6x² + x − 15 (ac method)",
+   "steps": [
+    "ac = 6·(−15) = −90",
+    "Two numbers: product −90, sum +1 → 10 and −9",
+    "Split: 6x² + 10x − 9x − 15",
+    "Group: 2x(3x + 5) − 3(3x + 5)",
+    "(2x − 3)(3x + 5)"
+   ]
+  },
+  {
+   "id": "W5",
+   "deck": 3,
+   "title": "Worked example: 2/(x + 3) + 5/(x² − 9)",
+   "steps": [
+    "Factor: x² − 9 = (x − 3)(x + 3); LCD (x − 3)(x + 3)",
+    "Rewrite: 2(x − 3)/LCD + 5/LCD",
+    "Add tops: 2x − 6 + 5 = 2x − 1",
+    "(2x − 1)/((x − 3)(x + 3)), x ≠ ±3"
+   ]
+  },
+  {
+   "id": "W6",
+   "deck": 4,
+   "title": "Worked example: rationalize 5/(3 − √2)",
+   "steps": [
+    "Conjugate of 3 − √2 is 3 + √2",
+    "Top: 5(3 + √2) = 15 + 5√2",
+    "Bottom: 9 − 2 = 7",
+    "(15 + 5√2)/7"
+   ]
+  },
+  {
+   "id": "W7",
+   "deck": 5,
+   "title": "Worked example: (3 + 4i)/(2 − i)",
+   "steps": [
+    "Multiply top and bottom by the conjugate 2 + i",
+    "Top: 6 + 3i + 8i + 4i² = 6 + 11i − 4 = 2 + 11i",
+    "Bottom: 4 + 1 = 5",
+    "2/5 + (11/5)i"
+   ]
+  },
+  {
+   "id": "W8",
+   "deck": 6,
+   "title": "Worked example: x − √(x + 1) = 5",
+   "steps": [
+    "Isolate the root: x − 5 = √(x + 1)",
+    "Square: x² − 10x + 25 = x + 1",
+    "x² − 11x + 24 = 0 → (x − 3)(x − 8) = 0",
+    "Check 3: 3 − 2 = 1 ≠ 5 ✗. Check 8: 8 − 3 = 5 ✓",
+    "x = 8 (3 is extraneous)"
+   ]
+  },
+  {
+   "id": "W9",
+   "deck": 6,
+   "title": "Worked example: 3x² + 5x − 1 = 0",
+   "steps": [
+    "a = 3, b = 5, c = −1",
+    "Discriminant: 25 − 4(3)(−1) = 37",
+    "x = (−5 ± √37)/6",
+    "Two real, irrational solutions"
+   ]
+  },
+  {
+   "id": "W10",
+   "deck": 7,
+   "title": "Worked example: |3x − 6| ≥ 9",
+   "steps": [
+    "\"Greater than\": two outward pieces",
+    "3x − 6 ≤ −9 → x ≤ −1",
+    "3x − 6 ≥ 9 → x ≥ 5",
+    "(−∞, −1] ∪ [5, ∞)"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "The exponent rules",
+   "deck": 1,
+   "rows": [
+    [
+     "Rule",
+     "Formula",
+     "Example"
+    ],
+    [
+     "Product",
+     "aᵐ·aⁿ = aᵐ⁺ⁿ",
+     "x²·x⁵ = x⁷"
+    ],
+    [
+     "Quotient",
+     "aᵐ/aⁿ = aᵐ⁻ⁿ",
+     "x⁸/x³ = x⁵"
+    ],
+    [
+     "Power of a power",
+     "(aᵐ)ⁿ = aᵐⁿ",
+     "(x²)⁴ = x⁸"
+    ],
+    [
+     "Power of a product",
+     "(ab)ⁿ = aⁿ bⁿ",
+     "(3x)² = 9x²"
+    ],
+    [
+     "Power of a quotient",
+     "(a/b)ⁿ = aⁿ/bⁿ",
+     "(x/2)³ = x³/8"
+    ],
+    [
+     "Zero",
+     "a⁰ = 1",
+     "7⁰ = 1"
+    ],
+    [
+     "Negative",
+     "a⁻ⁿ = 1/aⁿ",
+     "x⁻² = 1/x²"
+    ],
+    [
+     "Rational",
+     "aᵐᐟⁿ = (ⁿ√a)ᵐ",
+     "8²ᐟ³ = 4"
+    ]
+   ]
+  },
+  {
+   "title": "Factoring patterns",
+   "deck": 2,
+   "rows": [
+    [
+     "Pattern",
+     "Factors as"
+    ],
+    [
+     "a² − b²",
+     "(a − b)(a + b)"
+    ],
+    [
+     "a² + b²",
+     "prime over the reals"
+    ],
+    [
+     "a² + 2ab + b²",
+     "(a + b)²"
+    ],
+    [
+     "a² − 2ab + b²",
+     "(a − b)²"
+    ],
+    [
+     "a³ + b³",
+     "(a + b)(a² − ab + b²)"
+    ],
+    [
+     "a³ − b³",
+     "(a − b)(a² + ab + b²)"
+    ]
+   ]
+  },
+  {
+   "title": "Powers of i",
+   "deck": 5,
+   "rows": [
+    [
+     "Remainder of n ÷ 4",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    [
+     "iⁿ",
+     "1",
+     "i",
+     "−1",
+     "−i"
+    ]
+   ]
+  },
+  {
+   "title": "What the discriminant tells you",
+   "deck": 6,
+   "rows": [
+    [
+     "b² − 4ac",
+     "Solutions"
+    ],
+    [
+     "Positive, perfect square",
+     "2 real, rational (it factors)"
+    ],
+    [
+     "Positive, not a perfect square",
+     "2 real, irrational"
+    ],
+    [
+     "Zero",
+     "1 real (repeated)"
+    ],
+    [
+     "Negative",
+     "2 complex (a ± bi)"
+    ]
+   ]
+  },
+  {
+   "title": "Absolute value at a glance",
+   "deck": 7,
+   "rows": [
+    [
+     "Form (c > 0)",
+     "Becomes",
+     "Shape"
+    ],
+    [
+     "|A| = c",
+     "A = c or A = −c",
+     "two points"
+    ],
+    [
+     "|A| < c",
+     "−c < A < c",
+     "one piece between"
+    ],
+    [
+     "|A| > c",
+     "A < −c or A > c",
+     "two outward rays"
+    ],
+    [
+     "|A| = negative or |A| < negative",
+     "no solution",
+     "empty"
+    ],
+    [
+     "|A| > negative",
+     "all real numbers",
+     "whole line"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Exponent rules",
+   "kind": "list",
+   "items": [
+    "aᵐ·aⁿ = aᵐ⁺ⁿ",
+    "aᵐ/aⁿ = aᵐ⁻ⁿ",
+    "(aᵐ)ⁿ = aᵐⁿ",
+    "(ab)ⁿ = aⁿ bⁿ;  (a/b)ⁿ = aⁿ/bⁿ",
+    "a⁰ = 1;  a⁻ⁿ = 1/aⁿ",
+    "aᵐᐟⁿ = (ⁿ√a)ᵐ"
+   ]
+  },
+  {
+   "title": "Factoring",
+   "kind": "list",
+   "items": [
+    "GCF first, then count terms",
+    "a² − b² = (a − b)(a + b)",
+    "a² ± 2ab + b² = (a ± b)²",
+    "a³ + b³ = (a + b)(a² − ab + b²)",
+    "a³ − b³ = (a − b)(a² + ab + b²)",
+    "SOAP: Same, Opposite, Always Positive"
+   ]
+  },
+  {
+   "title": "Radicals and i",
+   "kind": "list",
+   "items": [
+    "√(ab) = √a√b;  √(a/b) = √a/√b",
+    "Rationalize: multiply by √a/√a or by the conjugate",
+    "i² = −1; powers of i repeat every 4",
+    "√(−a) = i√a: write i before multiplying",
+    "(a + bi)(a − bi) = a² + b²"
+   ]
+  },
+  {
+   "title": "Equations",
+   "kind": "list",
+   "items": [
+    "Quadratic formula: x = (−b ± √(b² − 4ac))/(2a)",
+    "Discriminant b² − 4ac: + two real, 0 one, − two complex",
+    "Completing the square: add (b/2)²",
+    "Radical and rational equations: CHECK for extraneous answers",
+    "Absolute value: isolate, then split; = negative → no solution"
+   ]
+  },
+  {
+   "title": "Inequalities",
+   "kind": "list",
+   "items": [
+    "Multiply or divide by a negative → flip the sign",
+    "( ) not included, [ ] included, always ( next to ∞",
+    "|A| < c → −c < A < c (between)",
+    "|A| > c → A < −c or A > c (outside)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "BB-1",
+     "type": "mcq",
+     "skill": "Piecewise",
+     "topic": "Piecewise",
+     "stem": "f(x) = 2x + 1 if x < −2; x² if −2 ≤ x < 3; 5 if x ≥ 3. Find f(−2) + f(3).",
+     "options": [
+      "2",
+      "9",
+      "14",
+      "1"
+     ],
+     "ans": 1,
+     "exp": "f(−2) = (−2)² = 4; f(3) = 5. Sum 9.",
+     "why": [
+      "f(−2) uses the middle piece (−2 ≤ x): (−2)² = 4.",
+      "",
+      "f(3) uses the last piece: 5, not 3² = 9.",
+      "f(−2) = 4, not 2(−2) + 1 = −3."
+     ]
+    },
+    {
+     "id": "BB-2",
+     "type": "mcq",
+     "skill": "Piecewise",
+     "topic": "Piecewise",
+     "stem": "g(x) = −1 if x < −2; (x − 4)/3 if −2 ≤ x < 3; x − 4 if x ≥ 3. What is g(0)?",
+     "options": [
+      "−4/3",
+      "−4",
+      "−1",
+      "Undefined"
+     ],
+     "ans": 0,
+     "exp": "(0 − 4)/3 = −4/3.",
+     "why": [
+      "",
+      "0 is in −2 ≤ x < 3: use (x − 4)/3.",
+      "That piece is only for x < −2.",
+      "0 is inside −2 ≤ x < 3, so the middle piece gives a value."
+     ]
+    },
+    {
+     "id": "BB-3",
+     "type": "mcq",
+     "skill": "Piecewise",
+     "topic": "Piecewise",
+     "stem": "f(x) = x + 4 if x ≤ −1; x² + 2 if x > −1. Is f continuous at x = −1?",
+     "options": [
+      "Yes: both pieces give 3",
+      "No: a jump from 3 to 1",
+      "No: there is a hole",
+      "No: x² is undefined at −1"
+     ],
+     "ans": 0,
+     "exp": "Left: −1 + 4 = 3. Right: 1 + 2 = 3. Same height, no gap.",
+     "why": [
+      "",
+      "(−1)² + 2 = 3, not 1.",
+      "x = −1 is included in the first piece.",
+      "x² + 2 is defined everywhere."
+     ]
+    },
+    {
+     "id": "BB-4",
+     "type": "mcq",
+     "skill": "Continuity",
+     "topic": "Continuity",
+     "stem": "f(x) = (x² − 5x + 4)/(x − 4). Classify the discontinuity.",
+     "options": [
+      "Infinite at x = 4",
+      "Removable at x = 1",
+      "Removable at x = 4",
+      "Jump discontinuity at x = 4"
+     ],
+     "ans": 2,
+     "exp": "(x − 4)(x − 1)/(x − 4) = x − 1, hole at (4, 3).",
+     "why": [
+      "x − 4 cancels: (x − 1)(x − 4)/(x − 4).",
+      "x = 1 is a zero; the hole is where x − 4 cancels.",
+      "",
+      "A fraction that cancels leaves a hole, not a jump."
+     ]
+    },
+    {
+     "id": "BB-5",
+     "type": "mcq",
+     "skill": "Continuity",
+     "topic": "Continuity",
+     "stem": "f(x) = (x + 1)/(x² + 2x + 1). Classify the discontinuity at x = −1.",
+     "options": [
+      "Infinite discontinuity",
+      "Removable discontinuity",
+      "Jump discontinuity",
+      "None"
+     ],
+     "ans": 0,
+     "exp": "(x + 1)/(x + 1)² = 1/(x + 1): asymptote at x = −1.",
+     "why": [
+      "",
+      "One x + 1 cancels but one stays in the denominator: 1/(x + 1).",
+      "Near −1 the graph blows up.",
+      "x = −1 makes the denominator 0."
+     ]
+    },
+    {
+     "id": "BB-6",
+     "type": "mcq",
+     "skill": "Continuity",
+     "topic": "Continuity",
+     "stem": "On what intervals is f(x) = 1 if x ≤ −4; −2x − 3 if x > −4 continuous?",
+     "options": [
+      "(−∞, ∞)",
+      "(−∞, −4) and (−4, ∞)",
+      "(−∞, −4] and (−4, ∞)",
+      "Only on (−4, ∞), the line piece"
+     ],
+     "ans": 2,
+     "exp": "Jump at −4 (heights 1 and 5). Each piece is continuous on its own interval; −4 belongs to the left one.",
+     "why": [
+      "Left height 1; right approaches −2(−4) − 3 = 5. A jump.",
+      "x = −4 belongs to the left piece, so (−∞, −4].",
+      "",
+      "The constant piece is continuous too."
+     ]
+    },
+    {
+     "id": "BB-7",
+     "type": "mcq",
+     "skill": "Operations",
+     "topic": "Operations",
+     "stem": "h(x) = −3x + 2 and g(x) = 4x − 5. Find (h − g)(x).",
+     "options": [
+      "x − 3",
+      "−7x − 3",
+      "−12x² + 23x − 10",
+      "−7x + 7"
+     ],
+     "ans": 3,
+     "exp": "−3x + 2 − 4x + 5 = −7x + 7.",
+     "why": [
+      "−(4x − 5) = −4x + 5: subtract the whole g.",
+      "2 − (−5) = 7.",
+      "That's the product h·g.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-8",
+     "type": "mcq",
+     "skill": "Operations",
+     "topic": "Operations",
+     "stem": "f(x) = x + 3 and g(x) = x − 10. Find (f·g)(x).",
+     "options": [
+      "x² − 7x − 30",
+      "x² − 30",
+      "2x − 7",
+      "x² + 13x − 30"
+     ],
+     "ans": 0,
+     "exp": "(x + 3)(x − 10) = x² − 10x + 3x − 30 = x² − 7x − 30.",
+     "why": [
+      "",
+      "FOIL: the middle terms −10x + 3x = −7x.",
+      "That's f + g.",
+      "x(−10) + 3x = −7x, not 13x."
+     ]
+    },
+    {
+     "id": "BB-9",
+     "type": "mcq",
+     "skill": "Operations",
+     "topic": "Operations",
+     "stem": "g(n) = n² + 3 and h(n) = −n + 2. Find (−2g + h)(n).",
+     "options": [
+      "−2n² − n − 4",
+      "−2n² − n + 5",
+      "2n² − n − 4",
+      "−2n² − 2n − 4"
+     ],
+     "ans": 0,
+     "exp": "−2n² − 6 − n + 2 = −2n² − n − 4.",
+     "why": [
+      "",
+      "−2(n² + 3) = −2n² − 6; −6 + 2 = −4.",
+      "−2 times n² is −2n².",
+      "Only g is multiplied by −2; h adds just −n."
+     ]
+    },
+    {
+     "id": "BB-10",
+     "type": "mcq",
+     "skill": "Composition",
+     "topic": "Composition",
+     "stem": "g(x) = 4x − 3 and h(x) = x². Find (h ∘ g)(1).",
+     "options": [
+      "−1",
+      "1",
+      "16",
+      "13"
+     ],
+     "ans": 1,
+     "exp": "g(1) = 1; h(1) = 1.",
+     "why": [
+      "g(1) = 4 − 3 = 1, and h(1) = 1² = 1, positive.",
+      "",
+      "g(1) = 4 − 3 = 1, not 4.",
+      "Plug g's output into h."
+     ]
+    },
+    {
+     "id": "BB-11",
+     "type": "mcq",
+     "skill": "Composition",
+     "topic": "Composition",
+     "stem": "f(x) = 2x² − 1 and g(x) = x + 3. Find (f ∘ g)(x).",
+     "options": [
+      "2x² + 2",
+      "2x² + 12x + 17",
+      "2x² + 6x + 17",
+      "2x³ + 6x² − x − 3"
+     ],
+     "ans": 1,
+     "exp": "2(x + 3)² − 1 = 2x² + 12x + 18 − 1.",
+     "why": [
+      "That's g(f(x)) = 2x² − 1 + 3.",
+      "",
+      "2(x + 3)² = 2x² + 12x + 18.",
+      "∘ means put g inside f, not multiply f and g."
+     ]
+    },
+    {
+     "id": "BB-12",
+     "type": "mcq",
+     "skill": "Composition",
+     "topic": "Composition",
+     "stem": "f(x) = √(x + 5) and g(x) = x² − 1. Find g(f(4)).",
+     "options": [
+      "2√5",
+      "2",
+      "8",
+      "15"
+     ],
+     "ans": 2,
+     "exp": "f(4) = 3; g(3) = 8.",
+     "why": [
+      "That's f(g(4)) = √20. Work inside out: f(4) first.",
+      "f(4) = √9 = 3; g(3) = 9 − 1 = 8.",
+      "",
+      "g(4) = 15 is the wrong order."
+     ]
+    },
+    {
+     "id": "BB-13",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "Find the inverse of h(n) = (n + 4)/3.",
+     "options": [
+      "h⁻¹(n) = 3n + 4",
+      "h⁻¹(n) = (n − 4)/3",
+      "h⁻¹(n) = 3n − 4",
+      "h⁻¹(n) = 3/(n + 4)"
+     ],
+     "ans": 2,
+     "exp": "n = (y + 4)/3 → 3n = y + 4 → y = 3n − 4.",
+     "why": [
+      "Undo + 4 by subtracting 4.",
+      "Undo ÷ 3 by multiplying by 3.",
+      "",
+      "Not a reciprocal."
+     ]
+    },
+    {
+     "id": "BB-14",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "Find the inverse of f(x) = 2∛x + 1.",
+     "options": [
+      "f⁻¹(x) = ((x − 1)/2)³",
+      "f⁻¹(x) = (x − 1)³/2",
+      "f⁻¹(x) = ((x + 1)/2)³",
+      "f⁻¹(x) = ((x − 1)/2)¹ᐟ³"
+     ],
+     "ans": 0,
+     "exp": "x = 2∛y + 1 → (x − 1)/2 = ∛y → y = ((x − 1)/2)³.",
+     "why": [
+      "",
+      "Divide by 2 before cubing.",
+      "Undo + 1 by subtracting 1.",
+      "Undo a cube root by cubing, not by taking another root."
+     ]
+    },
+    {
+     "id": "BB-15",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "f(x) = 7 − 5x. What is f⁻¹(−3)?",
+     "options": [
+      "2",
+      "22",
+      "−2",
+      "1/22"
+     ],
+     "ans": 0,
+     "exp": "f⁻¹(x) = (7 − x)/5; (7 + 3)/5 = 2.",
+     "why": [
+      "",
+      "That's f(−3) = 7 + 15.",
+      "f(2) = 7 − 10 = −3, so f⁻¹(−3) = 2.",
+      "f⁻¹ isn't 1/f."
+     ]
+    },
+    {
+     "id": "BB-16",
+     "type": "mcq",
+     "skill": "Extrema",
+     "topic": "Extrema",
+     "stem": "Find the relative minimum of y = 2x² + 8x + 3.",
+     "options": [
+      "(−2, −21)",
+      "(−2, −5)",
+      "(−2, 3)",
+      "(−4, 3)"
+     ],
+     "ans": 1,
+     "exp": "x = −2; y = 8 − 16 + 3 = −5.",
+     "why": [
+      "2x² at x = −2 is 2·4 = +8, not −8.",
+      "",
+      "y(−2) = 8 − 16 + 3 = −5.",
+      "That's where y = 3 again, not the vertex."
+     ]
+    },
+    {
+     "id": "BB-17",
+     "type": "mcq",
+     "skill": "Extrema",
+     "topic": "Extrema",
+     "stem": "y = −x² + 6x − 4. Where is it increasing?",
+     "options": [
+      "(3, ∞)",
+      "(−∞, 5)",
+      "(−∞, −3)",
+      "(−∞, 3)"
+     ],
+     "ans": 3,
+     "exp": "Vertex x = −6/(−2) = 3; opens down, so increasing on (−∞, 3).",
+     "why": [
+      "Opens down: it rises before the vertex.",
+      "5 is the max value (a y); intervals use x.",
+      "−b/(2a) = −6/(−2) = +3.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-18",
+     "type": "mcq",
+     "skill": "Extrema",
+     "topic": "Extrema",
+     "stem": "y = x³ − 3x. Which is a relative maximum?",
+     "options": [
+      "(1, −2)",
+      "(0, 0)",
+      "(−1, 2)",
+      "(−1, −2)"
+     ],
+     "ans": 2,
+     "exp": "Turning points at x = ±1 (by calculator or y' = 3x² − 3). y(−1) = 2 is the high one.",
+     "why": [
+      "That's the relative minimum.",
+      "y = x³ − 3x keeps falling through 0.",
+      "",
+      "y(−1) = −1 + 3 = 2."
+     ]
+    },
+    {
+     "id": "BB-19",
+     "type": "mcq",
+     "skill": "Rate of change",
+     "topic": "Rate of change",
+     "stem": "Find the average rate of change of f(x) = (x − 1)/3 on [1, 31].",
+     "options": [
+      "3",
+      "1/3",
+      "10",
+      "1/30"
+     ],
+     "ans": 1,
+     "exp": "f(31) = 10, f(1) = 0. 10/30 = 1/3.",
+     "why": [
+      "(f(31) − f(1))/30 = (10 − 0)/30.",
+      "",
+      "Divide the change in y by 30.",
+      "f(31) = 30/3 = 10, not 1."
+     ]
+    },
+    {
+     "id": "BB-20",
+     "type": "mcq",
+     "skill": "Rate of change",
+     "topic": "Rate of change",
+     "stem": "Find the average rate of change of f(x) = x³ − x on [0, 2].",
+     "options": [
+      "6",
+      "3",
+      "2",
+      "−3"
+     ],
+     "ans": 1,
+     "exp": "f(2) = 6, f(0) = 0. 6/2 = 3.",
+     "why": [
+      "Divide (6 − 0) by (2 − 0) = 2.",
+      "",
+      "f(2) = 8 − 2 = 6.",
+      "Subtract in the same order: (f(2) − f(0))/(2 − 0)."
+     ]
+    },
+    {
+     "id": "BB-21",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Describe how f(x) = x³ becomes g(x) = −((1/3)(x − 2))³ + 1.",
+     "options": [
+      "Compress by 1/3 horizontally, flip, right 2, up 1",
+      "Stretch ×3 horizontally, flip, left 2, up 1",
+      "Stretch ×3 horizontally, flip, right 2, up 1",
+      "Stretch ×3 vertically, right 2, up 1"
+     ],
+     "ans": 2,
+     "exp": "b = 1/3 → horizontal stretch by 3; minus → reflect; h = 2; k = 1.",
+     "why": [
+      "b = 1/3 < 1 stretches horizontally by 3.",
+      "x − 2 moves right.",
+      "",
+      "1/3 is inside (horizontal), and the minus flips."
+     ]
+    },
+    {
+     "id": "BB-22",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Describe how f(x) = 1/x becomes g(x) = −2/(x + 1) + 1.",
+     "options": [
+      "Compress by 1/2, flip, left 1, up 1",
+      "Stretch ×2, flip, right 1, up 1",
+      "Stretch ×2, left 1, down 1",
+      "Stretch ×2, flip, left 1, up 1"
+     ],
+     "ans": 3,
+     "exp": "a = −2, h = −1, k = 1.",
+     "why": [
+      "a = −2: |a| > 1 stretches.",
+      "x + 1 moves left.",
+      "+ 1 moves up, and the minus flips.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-23",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "f(x) = |x| is compressed horizontally by 1/3 and moved right 2. Write g(x).",
+     "options": [
+      "g(x) = |3x − 2|",
+      "g(x) = 3|x − 2|",
+      "g(x) = |3(x − 2)|",
+      "g(x) = |(1/3)(x − 2)|"
+     ],
+     "ans": 2,
+     "exp": "Compress: |3x|. Then x → x − 2.",
+     "why": [
+      "That moves right 2/3: factor so the 3 multiplies (x − 2).",
+      "3 outside stretches vertically.",
+      "",
+      "b = 1/3 stretches by 3."
+     ]
+    },
+    {
+     "id": "BB-24",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Write f(x) = x² moved left 3 and down 4.",
+     "options": [
+      "g(x) = (x − 3)² − 4",
+      "g(x) = (x + 3)² − 4",
+      "g(x) = (x + 4)² − 3",
+      "g(x) = ((x + 3) − 4)²"
+     ],
+     "ans": 1,
+     "exp": "x → x + 3 (left 3), then − 4.",
+     "why": [
+      "Left is x + 3.",
+      "",
+      "The horizontal shift is inside; vertical outside.",
+      "Down 4 goes outside the square."
+     ]
+    },
+    {
+     "id": "BB-25",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "The point (2, 5) is on f. Where does it go on g(x) = f(x − 3) − 1?",
+     "options": [
+      "(−1, 4)",
+      "(5, 6)",
+      "(2, 1)",
+      "(5, 4)"
+     ],
+     "ans": 3,
+     "exp": "Right 3, down 1.",
+     "why": [
+      "x − 3 moves right: 2 + 3 = 5.",
+      "− 1 moves down: 5 − 1 = 4.",
+      "Both coordinates move.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-26",
+     "type": "mcq",
+     "skill": "Domain and range",
+     "topic": "Domain and range",
+     "stem": "What is the range of g(x) = −2√(x + 1) + 3?",
+     "options": [
+      "(−∞, 3]",
+      "[3, ∞)",
+      "[−1, ∞)",
+      "(−∞, −1]"
+     ],
+     "ans": 0,
+     "exp": "√(x + 1) ≥ 0, so −2√ ≤ 0, so g ≤ 3.",
+     "why": [
+      "",
+      "The −2 flips the root downward from 3.",
+      "That's the domain.",
+      "The range starts at the shifted y, 3."
+     ]
+    },
+    {
+     "id": "BB-27",
+     "type": "mcq",
+     "skill": "Symmetry",
+     "topic": "Symmetry",
+     "stem": "Which function is odd?",
+     "options": [
+      "f(x) = x³ − 2",
+      "f(x) = x⁴ − 2x²",
+      "f(x) = |x| + x",
+      "f(x) = x³ − 2x"
+     ],
+     "ans": 3,
+     "exp": "f(−x) = −x³ + 2x = −f(x).",
+     "why": [
+      "The constant breaks odd symmetry.",
+      "All even powers: even.",
+      "f(−x) = |x| − x: neither.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-28",
+     "type": "mcq",
+     "skill": "End behavior",
+     "topic": "End behavior",
+     "stem": "Describe the end behavior of f(x) = 4x⁴ − 12x³ + 9x².",
+     "options": [
+      "Left down, right up",
+      "Both ends down",
+      "Left up, right down",
+      "Both ends up"
+     ],
+     "ans": 3,
+     "exp": "Leading term 4x⁴: even, positive.",
+     "why": [
+      "Even degree: both ends match.",
+      "Leading coefficient +4 is positive.",
+      "Even degree: the ends match.",
+      ""
+     ]
+    },
+    {
+     "id": "BB-29",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "Which function's inverse is NOT a function?",
+     "options": [
+      "f(x) = (x − 1)³",
+      "f(x) = ∛(x + 1) − 1",
+      "f(x) = √(x − 1)",
+      "f(x) = (x − 1)²"
+     ],
+     "ans": 3,
+     "exp": "f(0) = f(2) = 1: it fails the horizontal line test.",
+     "why": [
+      "A cubic is one-to-one.",
+      "Cube roots are one-to-one.",
+      "On its domain √ is one-to-one.",
+      ""
+     ]
+    }
+   ]
+  }
+ ]
+}

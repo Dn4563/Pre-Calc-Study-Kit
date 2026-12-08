@@ -1,0 +1,226 @@
+{
+ "flows": [
+  {
+   "id": "W1",
+   "deck": 1,
+   "title": "Worked example: graph f(x) = 2ˣ⁻¹ + 3",
+   "steps": [
+    "Parent 2ˣ points: (−1, 1/2), (0, 1), (1, 2); asymptote y = 0",
+    "Right 1: (0, 1/2), (1, 1), (2, 2)",
+    "Up 3: (0, 3.5), (1, 4), (2, 5); asymptote y = 3",
+    "Domain (−∞, ∞); range (3, ∞)",
+    "Increasing everywhere (b = 2 > 1)"
+   ]
+  },
+  {
+   "id": "W2",
+   "deck": 2,
+   "title": "Worked example: $5,000 at 4.5% compounded quarterly for 8 years",
+   "steps": [
+    "A = P(1 + r/n)ⁿᵗ",
+    "P = 5000, r = 0.045, n = 4, t = 8",
+    "r/n = 0.01125; nt = 32",
+    "A = 5000(1.01125)³²",
+    "A ≈ $7,152.26"
+   ]
+  },
+  {
+   "id": "W3",
+   "deck": 2,
+   "title": "Worked example: half-life",
+   "steps": [
+    "200 mg, half-life 8 hours; how much after 1 day?",
+    "y = 200(1/2)ᵗᐟ⁸",
+    "t = 24 hours → 24/8 = 3 half-lives",
+    "200(1/2)³ = 200/8",
+    "25 mg"
+   ]
+  },
+  {
+   "id": "W4",
+   "deck": 3,
+   "title": "Worked example: evaluate log₈ 4",
+   "steps": [
+    "Set it equal to y: 8ʸ = 4",
+    "Write both as powers of 2: 2³ʸ = 2²",
+    "3y = 2",
+    "y = 2/3"
+   ]
+  },
+  {
+   "id": "W5",
+   "deck": 4,
+   "title": "Worked example: expand ln(x²√y/z³)",
+   "steps": [
+    "Quotient: ln(x²√y) − ln z³",
+    "Product: ln x² + ln y¹ᐟ² − ln z³",
+    "Power: 2 ln x + (1/2) ln y − 3 ln z"
+   ]
+  },
+  {
+   "id": "W6",
+   "deck": 5,
+   "title": "Worked example: solve 2ˣ⁺³ = 7",
+   "steps": [
+    "Take ln of both sides: (x + 3) ln 2 = ln 7",
+    "x + 3 = ln 7/ln 2 ≈ 2.807",
+    "x ≈ −0.19"
+   ]
+  },
+  {
+   "id": "W7",
+   "deck": 5,
+   "title": "Worked example: solve log₃ x + log₃(x − 8) = 2",
+   "steps": [
+    "Product rule: log₃(x(x − 8)) = 2",
+    "Exponential form: x(x − 8) = 3² = 9",
+    "x² − 8x − 9 = 0 → (x − 9)(x + 1) = 0",
+    "Check: x = −1 gives log₃(−1), reject",
+    "x = 9"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Exponential models",
+   "deck": 2,
+   "rows": [
+    [
+     "Model",
+     "Formula"
+    ],
+    [
+     "Growth",
+     "y = a(1 + r)ᵗ"
+    ],
+    [
+     "Decay",
+     "y = a(1 − r)ᵗ"
+    ],
+    [
+     "Half-life h",
+     "y = a(1/2)ᵗᐟʰ"
+    ],
+    [
+     "Compound interest",
+     "A = P(1 + r/n)ⁿᵗ"
+    ],
+    [
+     "Continuous",
+     "A = Peʳᵗ"
+    ],
+    [
+     "Logistic",
+     "f(x) = c/(1 + ae⁻ʳˣ)"
+    ]
+   ]
+  },
+  {
+   "title": "Exponential vs log graphs",
+   "deck": 3,
+   "rows": [
+    [
+     "",
+     "y = bˣ",
+     "y = log_b x"
+    ],
+    [
+     "Domain",
+     "all reals",
+     "(0, ∞)"
+    ],
+    [
+     "Range",
+     "(0, ∞)",
+     "all reals"
+    ],
+    [
+     "Asymptote",
+     "y = 0",
+     "x = 0"
+    ],
+    [
+     "Key points",
+     "(0, 1), (1, b)",
+     "(1, 0), (b, 1)"
+    ]
+   ]
+  },
+  {
+   "title": "Log properties",
+   "deck": 4,
+   "rows": [
+    [
+     "Rule",
+     "Formula"
+    ],
+    [
+     "Product",
+     "log_b(MN) = log_b M + log_b N"
+    ],
+    [
+     "Quotient",
+     "log_b(M/N) = log_b M − log_b N"
+    ],
+    [
+     "Power",
+     "log_b(Mᵖ) = p log_b M"
+    ],
+    [
+     "Change of base",
+     "log_b x = log x/log b"
+    ],
+    [
+     "Special",
+     "log_b 1 = 0, log_b b = 1"
+    ],
+    [
+     "Inverse",
+     "log_b(bˣ) = x; b to the power log_b x is x"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Exponentials",
+   "kind": "list",
+   "items": [
+    "a·bˣ: b > 1 growth, 0 < b < 1 decay",
+    "Asymptote y = k for a·bˣ⁻ʰ + k",
+    "Passes through (0, a) before shifts",
+    "e ≈ 2.718"
+   ]
+  },
+  {
+   "title": "Models",
+   "kind": "list",
+   "items": [
+    "Growth a(1 + r)ᵗ; decay a(1 − r)ᵗ",
+    "Half-life a(1/2)ᵗᐟʰ",
+    "A = P(1 + r/n)ⁿᵗ; A = Peʳᵗ",
+    "Logistic c/(1 + ae⁻ʳˣ): ceiling c"
+   ]
+  },
+  {
+   "title": "Logs",
+   "kind": "list",
+   "items": [
+    "log_b x = y ⇔ bʸ = x",
+    "log = base 10; ln = base e",
+    "Change of base: log x/log b",
+    "Domain: inside > 0"
+   ]
+  },
+  {
+   "title": "Solving",
+   "kind": "list",
+   "items": [
+    "Same base → set exponents equal",
+    "Else isolate, then take ln of both sides",
+    "Log equation → exponential form",
+    "Check log answers: no log of 0 or negatives"
+   ]
+  }
+ ]
+}

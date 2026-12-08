@@ -1,0 +1,180 @@
+"""Formula sheet: one formula per card (with a quick use-it question), and the cheat sheet is the printable
+all-units formula sheet. Every formula here is one the Unit 1-4 notes use. Not part of the midterm mock."""
+DIR = "unit-00-formulas"
+KEY = "F"
+
+DECKS = [
+ ("Factoring Formulas", "The special products. Spot the pattern first (two terms? squares? cubes?), then use the formula instead of guessing.", [
+  ("Special products", "Each formula works both ways: left to right factors, right to left multiplies out.", [
+   ("Difference of squares", "a^2 − b^2 = (a + b)(a − b). Use it on two perfect squares with a minus between them.", "x^2 − 81 = (x + 9)(x − 9)",
+    ("Factor 49x^2 − 25.", "(7x + 5)(7x − 5)", [("(7x − 5)^2", "(7x − 5)^2 has a middle term, −70x."), ("(7x + 5)^2", "(7x + 5)^2 has a middle term, +70x."), ("(7x + 25)(7x − 1)", "Take square roots of both: 7x and 5.")],
+     "a = 7x, b = 5.")),
+   ("Sum of cubes", "a^3 + b^3 = (a + b)(a^2 − ab + b^2). Signs: same, opposite, always positive (SOAP).", "x^3 + 8 = (x + 2)(x^2 − 2x + 4)",
+    ("Factor x^3 + 27.", "(x + 3)(x^2 − 3x + 9)", [("(x + 3)(x^2 + 3x + 9)", "With a plus between the cubes, the middle sign is minus."), ("(x + 3)(x^2 − 6x + 9)", "The middle term is ab = 3x, not 2ab."), ("(x + 3)^3", "(x + 3)^3 has more terms: x^3 + 9x^2 + …")],
+     "a = x, b = 3.")),
+   ("Difference of cubes", "a^3 − b^3 = (a − b)(a^2 + ab + b^2). Same SOAP signs: same, opposite, always positive.", "x^3 − 64 = (x − 4)(x^2 + 4x + 16)",
+    ("Factor 8x^3 − 1.", "(2x − 1)(4x^2 + 2x + 1)", [("(2x − 1)(4x^2 − 2x + 1)", "With a minus between the cubes, the middle sign is plus."), ("(2x − 1)(4x^2 + 4x + 1)", "The middle term is ab = 2x."), ("(8x − 1)(x^2 + x + 1)", "Take cube roots: 8x^3 → 2x.")],
+     "a = 2x, b = 1.")),
+   ("Perfect square trinomial (plus)", "a^2 + 2ab + b^2 = (a + b)^2. The middle term is twice the product of the square roots.", "x^2 + 6x + 9 = (x + 3)^2",
+    ("Factor x^2 + 10x + 25.", "(x + 5)^2", [("(x + 5)(x − 5)", "That multiplies to x^2 − 25."), ("(x + 25)^2", "Use the square root of 25."), ("(x + 2)(x + 5)", "That gives 7x + 10.")],
+     "2·x·5 = 10x.")),
+   ("Perfect square trinomial (minus)", "a^2 − 2ab + b^2 = (a − b)^2. Squaring a difference keeps the middle term: (a − b)^2 is not a^2 − b^2.", "(x − 4)^2 = x^2 − 8x + 16",
+    ("Multiply out (3x − 4)^2.", "9x^2 − 24x + 16", [("9x^2 − 16", "Don't drop the middle −2ab."), ("9x^2 − 12x + 16", "2ab = 2·3x·4 = 24x."), ("3x^2 − 24x + 16", "(3x)^2 = 9x^2.")],
+     "(3x)^2 − 2(3x)(4) + 4^2.")),
+  ]),
+ ]),
+ ("Exponent and Radical Rules", "Every rule comes from counting factors: x^3·x^2 is (x·x·x)(x·x) = x^5.", [
+  ("Exponent rules", "Same base: multiply → add exponents, divide → subtract, power → multiply.", [
+   ("Product rule", "x^m · x^n = x^(m+n): multiplying powers of the same base adds the exponents.", "x^2 · x^5 = x^7",
+    ("Simplify 2x^3 · 5x^4.", "10x^7", [("10x^12", "Add the exponents: 3 + 4."), ("7x^7", "Multiply the coefficients: 2·5."), ("7x^12", "Multiply coefficients, add exponents.")],
+     "2·5 = 10; 3 + 4 = 7.")),
+   ("Quotient rule", "x^m / x^n = x^(m−n): dividing powers of the same base subtracts the exponents.", "x^9/x^4 = x^5",
+    ("Simplify 12a^8/(4a^2).", "3a^6", [("3a^4", "Subtract the exponents: 8 − 2 = 6."), ("8a^6", "Divide the coefficients: 12/4 = 3."), ("3a^10", "Dividing subtracts.")],
+     "12/4 = 3; 8 − 2 = 6.")),
+   ("Power of a power", "(x^m)^n = x^(mn), and (xy)^n = x^n y^n: a power outside applies to every factor inside.", "(x^3)^2 = x^6",
+    ("Simplify (2y^3)^4.", "16y^12", [("8y^12", "2^4 = 16."), ("16y^7", "Multiply the exponents: 3·4."), ("16y^34", "Multiply the exponents 3·4; don't write them side by side.")],
+     "2^4 y^12.")),
+   ("Zero exponent", "x^0 = 1 for any x ≠ 0. Why: x^n/x^n = 1, and by the quotient rule it's x^0.", "(−5ab)^0 = 1",
+    ("Simplify (−7x^2y)^0.", "1", [("0", "A zero exponent gives 1, not 0."), ("−1", "The whole base, sign included, is raised to 0."), ("−7", "Every factor inside goes to 1.")],
+     "Anything nonzero to the 0 power is 1.")),
+   ("Negative exponent", "x^−n = 1/x^n: a minus in the exponent moves the factor across the fraction bar.", "x^−3 = 1/x^3",
+    ("Rewrite 3x^−2 with positive exponents.", "3/x^2", [("1/(3x^2)", "Only x has the negative exponent."), ("−3x^2", "A negative exponent isn't a negative number."), ("9/x^2", "The 3 isn't raised to any power.")],
+     "3 · 1/x^2.")),
+   ("Rational exponent", "x^(m/n) = ⁿ√(x^m) = (ⁿ√x)^m: the bottom of the fraction is the root, the top is the power.", "8^(2/3) = (∛8)^2 = 4",
+    ("Evaluate 8^(2/3).", "4", [("2", "That's 8^(1/3); now square it."), ("64", "That's 8^2; then take the cube root."), ("16/3", "The exponent isn't a multiplier.")],
+     "∛8 = 2; 2^2 = 4.")),
+   ("Product of radicals", "√a · √b = √(ab) and √a/√b = √(a/b), for a, b ≥ 0.", "√2 · √8 = √16 = 4",
+    ("Simplify √12 · √3.", "6", [("√15", "Multiply inside: √36."), ("36", "√36 = 6."), ("3√2", "√36 is a whole number.")],
+     "√36 = 6.")),
+   ("Powers of i", "i = √−1, i^2 = −1, i^3 = −i, i^4 = 1, then it repeats. For i^n, use the remainder of n ÷ 4.", "i^10: remainder 2 → −1",
+    ("Simplify i^27.", "−i", [("i", "27 ÷ 4 leaves 3: i^3 = −i."), ("−1", "That's a remainder of 2."), ("1", "That's a remainder of 0.")],
+     "27 = 4·6 + 3.")),
+   ("Conjugate product", "(a + bi)(a − bi) = a^2 + b^2, a real number. Why: the i terms cancel and −b^2i^2 = +b^2.", "(2 + i)(2 − i) = 5",
+    ("Multiply (3 + 4i)(3 − 4i).", "25", [("−7", "−16i^2 = +16, so 9 + 16."), ("9 − 16i^2", "Finish: −16i^2 = +16."), ("7", "9 + 16 = 25.")],
+     "3^2 + 4^2.")),
+  ]),
+ ]),
+ ("Quadratic and Function Formulas", "The formulas you plug into: no factoring luck needed.", [
+  ("Quadratics", "For ax^2 + bx + c = 0.", [
+   ("Quadratic formula", "x = (−b ± √(b^2 − 4ac))/(2a). It solves every quadratic, factorable or not.", "x^2 − 2x − 1 = 0 → 1 ± √2",
+    ("Solve 2x^2 + 3x − 2 = 0.", "x = 1/2 or x = −2", [("x = 2 or x = −1/2", "−b = −3, so (−3 ± 5)/4."), ("x = 1 or x = −4", "Divide by 2a = 4, not 2."), ("x = (−3 ± √7)/4", "b^2 − 4ac = 9 + 16 = 25.")],
+     "(−3 ± √25)/4 = (−3 ± 5)/4.")),
+   ("Discriminant", "b^2 − 4ac, the part under the root: positive → two real solutions, 0 → one, negative → two complex.", "x^2 + 4 = 0: −16 → complex",
+    ("How many real solutions does x^2 − 6x + 9 = 0 have?", "One (a double root)", [("Two real solutions", "b^2 − 4ac = 36 − 36 = 0."), ("No real solutions", "0 isn't negative."), ("Two complex solutions", "Only a negative discriminant gives complex.")],
+     "36 − 36 = 0.")),
+   ("Vertex x-coordinate", "x = −b/(2a) gives the vertex of y = ax^2 + bx + c; plug it in for the y.", "y = x^2 − 4x: x = 2",
+    ("Find the vertex of y = 3x^2 − 12x + 5.", "(2, −7)", [("(−2, 41)", "−b/(2a) = 12/6 = +2."), ("(6, 41)", "Divide by 2a = 6: 12/6 = 2."), ("(2, 5)", "Plug x = 2 in: 12 − 24 + 5.")],
+     "x = 2; y = 12 − 24 + 5 = −7.")),
+  ]),
+  ("Functions", "Rate of change, composition and inverses.", [
+   ("Average rate of change", "(f(b) − f(a))/(b − a): the slope of the line through two points of the graph.", "x^2 on [0, 2]: 4/2 = 2",
+    ("Find the average rate of change of f(x) = x^2 + 1 on [1, 4].", "5", [("15", "Divide by 4 − 1 = 3."), ("17/4", "Subtract f(1) = 2 first."), ("3", "That's the change in x.")],
+     "(17 − 2)/3 = 5.")),
+   ("Transformation form", "g(x) = a·f(b(x − h)) + k: a stretches (negative flips over the x-axis), b squeezes sideways, h moves right, k moves up.", "√(x + 2) − 1: left 2, down 1",
+    ("Write √x moved left 2, stretched vertically by 3, then down 1.", "g(x) = 3√(x + 2) − 1", [("g(x) = 3√(x − 2) − 1", "Left is x + 2."), ("g(x) = √(3x + 2) − 1", "A vertical stretch multiplies outside."), ("g(x) = 3√(x + 2 − 1)", "Down 1 goes outside the root.")],
+     "a = 3, h = −2, k = −1.")),
+   ("Composition", "(f ∘ g)(x) = f(g(x)): work inside out, g first.", "f(x) = x + 1, g(x) = 2x: f(g(3)) = 7",
+    ("f(x) = x^2 − 1 and g(x) = 2x. Find (f ∘ g)(3).", "35", [("16", "That's g(f(3)) = 2·8."), ("48", "∘ doesn't mean multiply."), ("36", "f(6) = 6^2 − 1.")],
+     "g(3) = 6; f(6) = 35.")),
+   ("Inverse function", "Swap x and y, then solve for y. Check: f(f^−1(x)) = x.", "f(x) = 2x + 1 → f^−1(x) = (x − 1)/2",
+    ("Find the inverse of f(x) = (x − 4)/3.", "3x + 4", [("3x − 4", "Undo − 4 by adding 4."), ("(x + 4)/3", "Undo ÷ 3 by multiplying by 3."), ("3/(x − 4)", "An inverse isn't a reciprocal.")],
+     "x = (y − 4)/3 → 3x = y − 4 → y = 3x + 4.")),
+  ]),
+ ]),
+ ("Polynomial and Rational Formulas", "Theorems you use as formulas for zeros, division and asymptotes.", [
+  ("Polynomials", "Tools for finding zeros.", [
+   ("Remainder Theorem formula", "f(x) ÷ (x − c) leaves the remainder f(c).", "x^2 + 1 ÷ (x − 3): remainder 10",
+    ("Find the remainder of (x^3 + 2x − 7) ÷ (x − 2).", "5", [("−19", "x − 2 means c = +2."), ("0", "0 only if (x − 2) is a factor."), ("13", "f(2) = 8 + 4 − 7.")],
+     "f(2) = 5.")),
+   ("Rational Zero Theorem formula", "Possible rational zeros = ±p/q, p a factor of the constant, q a factor of the leading coefficient.", "2x^2 + … + 3: ±1, ±3, ±1/2, ±3/2",
+    ("Which is a possible rational zero of 3x^3 + x − 10?", "5/3", [("3/5", "p (top) divides 10; q (bottom) divides 3."), ("3/2", "3 isn't a factor of 10."), ("1/5", "5 can't be on the bottom: q divides 3.")],
+     "5 divides 10; 3 divides 3.")),
+   ("Horizontal asymptote rules", "Degree top < bottom: y = 0. Equal: y = ratio of leading coefficients. Top bigger: none (bigger by 1: slant).", "(2x + 1)/(x − 3): y = 2",
+    ("Horizontal asymptote of (2x^2 + 1)/(5x^2 − x)?", "y = 2/5", [("y = 0", "Equal degrees: use the ratio."), ("y = 5/2", "Top coefficient over bottom: 2/5."), ("None", "Equal degrees do have one.")],
+     "2/5.")),
+  ]),
+ ]),
+ ("Exponential and Log Formulas", "Models and log rules. In money problems, r is always a decimal.", [
+  ("Models", "Start amount times a factor for every period.", [
+   ("Growth and decay formulas", "Growth y = a(1 + r)^t; decay y = a(1 − r)^t; r is the rate as a decimal.", "+6% → 1.06; −6% → 0.94",
+    ("y = 80(1.06)^t models what?", "6% growth", [("106% growth", "1.06 = 1 + 0.06."), ("0.06% growth", "0.06 as a percent is 6%."), ("6% decay", "1.06 > 1: growth.")],
+     "1 + r = 1.06.")),
+   ("Half-life formula", "y = a(1/2)^(t/h): the amount halves every h units of time.", "h = 2, t = 6 → (1/2)^3",
+    ("96 g, halving every 4 days. How much after 12 days?", "12 g", [("24 g", "12/4 = 3 halvings: 96 → 48 → 24 → 12."), ("32 g", "Halving 3 times isn't dividing by 3."), ("8 g", "That's dividing by 12.")],
+     "96(1/2)^3 = 12.")),
+   ("Compound interest formula", "A = P(1 + r/n)^(nt), with n compounding periods a year: annually 1, quarterly 4, monthly 12, daily 365.", "Monthly 6%: (1.005)^(12t)",
+    ("For interest compounded quarterly, n = ?", "n = 4", [("n = 3", "Quarterly is 4 times a year."), ("n = 12", "That's monthly."), ("n = 1/4", "n counts periods per year.")],
+     "4 quarters in a year.")),
+   ("Continuous interest formula", "A = Pe^(rt), e ≈ 2.718: interest added every instant.", "$100 at 5% for 1 year: 100e^(0.05)",
+    ("$500 at 8% compounded continuously for 5 years?", "$745.91", [("$734.66", "That's annual compounding."), ("$541.64", "Multiply r by t: e^(0.4)."), ("$700.00", "That's simple interest.")],
+     "500e^(0.4) ≈ 745.91.")),
+   ("Logistic formula", "f(x) = c/(1 + ae^(−rx)): levels off at the ceiling c; starts at c/(1 + a).", "100/(1 + 4e^(−x)): ceiling 100, start 20",
+    ("f(x) = 600/(1 + 2e^(−0.5x)). What is the ceiling?", "600", [("200", "That's f(0) = 600/3, the start."), ("300", "600/2 forgets the 1."), ("2", "2 sets the start, not the ceiling.")],
+     "As x grows, f → 600.")),
+  ]),
+  ("Logs", "A log is an exponent.", [
+   ("Log definition", "log_b x = y ⇔ b^y = x. log means base 10; ln means base e.", "log_2 16 = 4 ⇔ 2^4 = 16",
+    ("Solve log_x 64 = 3.", "x = 4", [("x = 192", "x^3 = 64, not 64·3."), ("x = 64/3", "The 3 is an exponent."), ("x = 3^64", "Rewrite: x^3 = 64.")],
+     "x^3 = 64 → x = 4.")),
+   ("Change of base", "log_b x = log x/log b = ln x/ln b.", "log_2 10 = log 10/log 2 ≈ 3.32",
+    ("log_6 100 ≈ ?", "2.57", [("0.39", "That's log 6/log 100, upside down."), ("16.67", "100/6 isn't a log."), ("2.00", "That's log 100 alone.")],
+     "2/0.778 ≈ 2.57.")),
+   ("Log product and quotient rules", "log(MN) = log M + log N and log(M/N) = log M − log N.", "log 2 + log 5 = log 10 = 1",
+    ("log 4 + log 25 = ?", "2", [("log 29", "Adding logs multiplies: log 100."), ("100", "log 100 = 2."), ("1.40", "Combine first: log(4·25).")],
+     "log 100 = 2.")),
+   ("Log power rule", "log(M^p) = p log M: the exponent comes out front.", "ln x^4 = 4 ln x",
+    ("Evaluate log_2(8^5).", "15", [("40", "5·log_2 8 = 5·3, not 5·8."), ("8", "Bring the 5 down: 5 log_2 8."), ("243", "log_2 8 = 3; times 5 is 15, not 3^5.")],
+     "5 log_2 8 = 5·3.")),
+  ]),
+ ]),
+]
+
+SETS = [("Formula drill", [
+ ("Difference of cubes", "Factor 125x^3 − 8.", "(5x − 2)(25x^2 + 10x + 4)", [("(5x − 2)(25x^2 − 10x + 4)", "A difference of cubes has + in the middle: SOAP."), ("(5x − 2)(25x^2 + 20x + 4)", "The middle term is ab = 10x, not 2ab."), ("(5x + 2)(25x^2 − 10x + 4)", "That's the sum of cubes 125x^3 + 8.")],
+  "a = 5x, b = 2: (a − b)(a^2 + ab + b^2)."),
+ ("Perfect square", "Factor 4x^2 − 12x + 9.", "(2x − 3)^2", [("(2x + 3)(2x − 3)", "That multiplies to 4x^2 − 9."), ("(2x + 3)^2", "The middle term is negative."), ("(4x − 3)(x − 3)", "That gives −15x in the middle.")],
+  "(2x)^2 − 2(2x)(3) + 3^2."),
+ ("Exponent rules", "Simplify (x^−2y^3)^−2.", "x^4/y^6", [("x^4y^6", "(y^3)^−2 = y^−6, which goes to the bottom."), ("y^6/x^4", "(−2)(−2) = +4: x stays on top; y goes down."), ("1/(x^4y^6)", "x^4 has a positive exponent: it stays on top.")],
+  "x^((−2)(−2)) y^((3)(−2)) = x^4 y^−6."),
+ ("Discriminant", "How many real solutions does 3x^2 − 2x + 5 = 0 have?", "Two complex solutions, no real ones", [("Two real solutions, since 4 + 60 > 0", "−4ac = −4(3)(5) = −60, so 4 − 60 = −56."), ("One real solution", "Only a discriminant of 0 gives one."), ("Two real solutions", "The discriminant −56 is negative.")],
+  "b^2 − 4ac = 4 − 60 = −56 < 0."),
+ ("Vertex", "Find the vertex of y = −2x^2 + 8x − 1.", "(2, 7)", [("(−2, −25)", "−b/(2a) = −8/(−4) = +2."), ("(2, 23)", "−2(2)^2 = −8, not +8."), ("(4, −1)", "Divide by 2a = −4: x = 2.")],
+  "x = 2; y = −8 + 16 − 1 = 7."),
+ ("Rate of change", "Average rate of change of f(x) = 2^x on [1, 4]?", "14/3", [("14", "Divide by 4 − 1 = 3."), ("16/3", "Subtract f(1) = 2 first."), ("2", "That's the base, not the rate.")],
+  "(16 − 2)/3."),
+ ("Inverse", "Find the inverse of f(x) = 2x^3 − 5.", "∛((x + 5)/2)", [("∛(x/2) + 5", "Undo in reverse order: add 5 first, then divide by 2."), ("(∛x + 5)/2", "Take the cube root last."), ("∛((x − 5)/2)", "Undo − 5 by adding 5.")],
+  "x = 2y^3 − 5 → y^3 = (x + 5)/2."),
+ ("Logs", "Evaluate log_3 81 + log_3(1/9).", "2", [("6", "1/9 = 3^−2, so its log is −2."), ("−8", "Add the two logs, don't multiply."), ("4", "log_3(1/9) = −2, not 0.")],
+  "4 + (−2)."),
+ ("Interest", "$1,200 at 5% compounded continuously for 6 years?", "$1,619.83", [("$1,608.11", "That's annual compounding."), ("$1,261.53", "Multiply r by t: e^(0.3)."), ("$1,560.00", "That's simple interest.")],
+  "1200e^(0.3) ≈ 1,619.83."),
+ ("Half-life", "500 mg with a half-life of 3 hours. About how much after 7.5 hours?", "About 88.4 mg", [("200 mg", "Halving 2.5 times isn't dividing by 2.5."), ("About 378.9 mg", "The exponent is t/h = 7.5/3, not 3/7.5."), ("62.5 mg", "7.5 hours is 2.5 half-lives, not 3.")],
+  "500(1/2)^2.5 ≈ 88.4."),
+])]
+
+L = "kind"
+GUIDE = {
+ "flows": [],
+ "tables": [],
+ "cheat": [
+  {"title": "Unit 1 · Exponent rules", L: "list", "items": ["x^m · x^n = x^(m+n)", "x^m / x^n = x^(m−n)", "(x^m)^n = x^(mn)", "(xy)^n = x^n y^n; (x/y)^n = x^n / y^n", "x^0 = 1 (x ≠ 0)", "x^−n = 1/x^n; 1/x^−n = x^n", "x^(m/n) = ⁿ√(x^m) = (ⁿ√x)^m"]},
+  {"title": "Unit 1 · Factoring and special products", L: "list", "items": ["GCF first, always", "a^2 − b^2 = (a + b)(a − b)", "a^2 + 2ab + b^2 = (a + b)^2", "a^2 − 2ab + b^2 = (a − b)^2", "a^3 + b^3 = (a + b)(a^2 − ab + b^2)", "a^3 − b^3 = (a − b)(a^2 + ab + b^2)", "a^2 + b^2 doesn't factor over the reals", "(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3", "(a − b)^3 = a^3 − 3a^2b + 3ab^2 − b^3", "4 terms → grouping; ax^2 + bx + c → ac method"]},
+  {"title": "Unit 1 · Radicals and complex numbers", L: "list", "items": ["√(ab) = √a·√b; √(a/b) = √a/√b", "Rationalize: multiply by √b/√b, or by the conjugate", "(a + √b)(a − √b) = a^2 − b", "i = √−1; i^2 = −1, i^3 = −i, i^4 = 1 (repeat every 4)", "√(−a) = i√a", "(a + bi)(a − bi) = a^2 + b^2", "Divide complex numbers: multiply top and bottom by the conjugate"]},
+  {"title": "Unit 1 · Quadratics, equations, inequalities", L: "list", "items": ["x = (−b ± √(b^2 − 4ac))/(2a)", "Discriminant b^2 − 4ac: + two real, 0 one, − two complex", "Vertex x = −b/(2a); vertex form y = a(x − h)^2 + k", "Complete the square: add (b/2)^2", "|x| = a → x = a or x = −a", "|x| < a → −a < x < a; |x| > a → x < −a or x > a", "Flip the inequality when multiplying or dividing by a negative", "Radical and rational equations: check for extraneous solutions"]},
+  {"title": "Unit 2 · Functions", L: "list", "items": ["Domain: no 0 denominators, no negatives under even roots", "Average rate of change (f(b) − f(a))/(b − a)", "Even f(−x) = f(x) (y-axis); odd f(−x) = −f(x) (origin)", "(f ∘ g)(x) = f(g(x))", "Inverse: swap x and y, solve for y; f(f^−1(x)) = x", "Horizontal line test → inverse is a function"]},
+  {"title": "Unit 2 · Transformations and parents", L: "list", "items": ["g(x) = a·f(b(x − h)) + k", "x − h right, x + h left; + k up, − k down", "−f(x): flip over x-axis; f(−x): flip over y-axis", "|a| > 1 stretch, |a| < 1 compress (vertical); b does the reverse sideways", "Parents: x, |x|, x^2, x^3, √x, ∛x, 1/x, ⟦x⟧"]},
+  {"title": "Unit 3 · Polynomials", L: "list", "items": ["Ends follow the leading term", "Degree n: at most n − 1 turns, exactly n complex zeros", "Odd multiplicity crosses; even touches", "Remainder Theorem: f(x) ÷ (x − c) leaves f(c)", "Factor Theorem: f(c) = 0 ⇔ (x − c) is a factor", "Rational zeros ±p/q (p | constant, q | leading)", "Descartes: sign changes in f(x) and f(−x), or less by 2s", "Zeros a ± bi and a ± √b come in pairs"]},
+  {"title": "Unit 3 · Rational functions and inequalities", L: "list", "items": ["Canceled factor → hole; leftover bottom zero → vertical asymptote", "HA: top < bottom y = 0; equal → ratio of leading coefficients; top > bottom none", "Top = bottom + 1 → slant asymptote (divide)", "x-intercepts: top's zeros; y-intercept: f(0)", "Inequalities: critical numbers, test intervals, never include bottom zeros"]},
+  {"title": "Unit 4 · Exponential models", L: "list", "items": ["Growth y = a(1 + r)^t; decay y = a(1 − r)^t", "Half-life y = a(1/2)^(t/h)", "Compound A = P(1 + r/n)^(nt)", "Continuous A = Pe^(rt); e ≈ 2.718", "Logistic f(x) = c/(1 + ae^(−rx)), ceiling c", "a·b^(x − h) + k: asymptote y = k"]},
+  {"title": "Unit 4 · Logarithms", L: "list", "items": ["log_b x = y ⇔ b^y = x", "log = base 10; ln = base e", "Change of base: log_b x = log x/log b", "log(MN) = log M + log N", "log(M/N) = log M − log N", "log(M^p) = p log M", "log_b 1 = 0; log_b b = 1; log_b(b^x) = x", "Domain of log(x − h): x > h; asymptote x = h"]},
+  {"title": "Unit 4 · Solving", L: "list", "items": ["Same base: b^m = b^n → m = n", "Different bases: isolate, take ln of both sides", "Log equation: rewrite as b^c", "Check log answers: no log of 0 or negatives"]},
+ ],
+}
+
+WATCH = """# Watch out
+
+- (deck 1) (a − b)^2 is NOT a^2 − b^2. Keep the middle term −2ab.
+- (deck 1) a^2 + b^2 doesn't factor over the real numbers; a^3 + b^3 does.
+- (deck 2) Add exponents when multiplying, multiply them for a power of a power.
+- (deck 5) Interest rates go in as decimals: 6% → 0.06.
+"""

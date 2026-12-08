@@ -1,0 +1,224 @@
+{
+ "sections": [
+  {
+   "name": "Formula drill",
+   "mode": "practice",
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "F1-1",
+     "type": "mcq",
+     "skill": "Difference of cubes",
+     "topic": "Difference of cubes",
+     "stem": "Factor 125x³ − 8.",
+     "options": [
+      "(5x − 2)(25x² − 10x + 4)",
+      "(5x − 2)(25x² + 20x + 4)",
+      "(5x + 2)(25x² − 10x + 4)",
+      "(5x − 2)(25x² + 10x + 4)"
+     ],
+     "ans": 3,
+     "exp": "a = 5x, b = 2: (a − b)(a² + ab + b²).",
+     "why": [
+      "A difference of cubes has + in the middle: SOAP.",
+      "The middle term is ab = 10x, not 2ab.",
+      "That's the sum of cubes 125x³ + 8.",
+      ""
+     ]
+    },
+    {
+     "id": "F1-2",
+     "type": "mcq",
+     "skill": "Perfect square",
+     "topic": "Perfect square",
+     "stem": "Factor 4x² − 12x + 9.",
+     "options": [
+      "(2x + 3)(2x − 3)",
+      "(2x + 3)²",
+      "(2x − 3)²",
+      "(4x − 3)(x − 3)"
+     ],
+     "ans": 2,
+     "exp": "(2x)² − 2(2x)(3) + 3².",
+     "why": [
+      "That multiplies to 4x² − 9.",
+      "The middle term is negative.",
+      "",
+      "That gives −15x in the middle."
+     ]
+    },
+    {
+     "id": "F1-3",
+     "type": "mcq",
+     "skill": "Exponent rules",
+     "topic": "Exponent rules",
+     "stem": "Simplify (x⁻²y³)⁻².",
+     "options": [
+      "x⁴y⁶",
+      "y⁶/x⁴",
+      "x⁴/y⁶",
+      "1/(x⁴y⁶)"
+     ],
+     "ans": 2,
+     "exp": "x⁽⁻²⁾⁽⁻²⁾ y⁽³⁾⁽⁻²⁾ = x⁴ y⁻⁶.",
+     "why": [
+      "(y³)⁻² = y⁻⁶, which goes to the bottom.",
+      "(−2)(−2) = +4: x stays on top; y goes down.",
+      "",
+      "x⁴ has a positive exponent: it stays on top."
+     ]
+    },
+    {
+     "id": "F1-4",
+     "type": "mcq",
+     "skill": "Discriminant",
+     "topic": "Discriminant",
+     "stem": "How many real solutions does 3x² − 2x + 5 = 0 have?",
+     "options": [
+      "Two complex solutions, no real ones",
+      "Two real solutions, since 4 + 60 > 0",
+      "One real solution",
+      "Two real solutions"
+     ],
+     "ans": 0,
+     "exp": "b² − 4ac = 4 − 60 = −56 < 0.",
+     "why": [
+      "",
+      "−4ac = −4(3)(5) = −60, so 4 − 60 = −56.",
+      "Only a discriminant of 0 gives one.",
+      "The discriminant −56 is negative."
+     ]
+    },
+    {
+     "id": "F1-5",
+     "type": "mcq",
+     "skill": "Vertex",
+     "topic": "Vertex",
+     "stem": "Find the vertex of y = −2x² + 8x − 1.",
+     "options": [
+      "(−2, −25)",
+      "(2, 7)",
+      "(2, 23)",
+      "(4, −1)"
+     ],
+     "ans": 1,
+     "exp": "x = 2; y = −8 + 16 − 1 = 7.",
+     "why": [
+      "−b/(2a) = −8/(−4) = +2.",
+      "",
+      "−2(2)² = −8, not +8.",
+      "Divide by 2a = −4: x = 2."
+     ]
+    },
+    {
+     "id": "F1-6",
+     "type": "mcq",
+     "skill": "Rate of change",
+     "topic": "Rate of change",
+     "stem": "Average rate of change of f(x) = 2ˣ on [1, 4]?",
+     "options": [
+      "14",
+      "14/3",
+      "16/3",
+      "2"
+     ],
+     "ans": 1,
+     "exp": "(16 − 2)/3.",
+     "why": [
+      "Divide by 4 − 1 = 3.",
+      "",
+      "Subtract f(1) = 2 first.",
+      "That's the base, not the rate."
+     ]
+    },
+    {
+     "id": "F1-7",
+     "type": "mcq",
+     "skill": "Inverse",
+     "topic": "Inverse",
+     "stem": "Find the inverse of f(x) = 2x³ − 5.",
+     "options": [
+      "∛((x + 5)/2)",
+      "∛(x/2) + 5",
+      "(∛x + 5)/2",
+      "∛((x − 5)/2)"
+     ],
+     "ans": 0,
+     "exp": "x = 2y³ − 5 → y³ = (x + 5)/2.",
+     "why": [
+      "",
+      "Undo in reverse order: add 5 first, then divide by 2.",
+      "Take the cube root last.",
+      "Undo − 5 by adding 5."
+     ]
+    },
+    {
+     "id": "F1-8",
+     "type": "mcq",
+     "skill": "Logs",
+     "topic": "Logs",
+     "stem": "Evaluate log₃ 81 + log₃(1/9).",
+     "options": [
+      "6",
+      "2",
+      "−8",
+      "4"
+     ],
+     "ans": 1,
+     "exp": "4 + (−2).",
+     "why": [
+      "1/9 = 3⁻², so its log is −2.",
+      "",
+      "Add the two logs, don't multiply.",
+      "log₃(1/9) = −2, not 0."
+     ]
+    },
+    {
+     "id": "F1-9",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$1,200 at 5% compounded continuously for 6 years?",
+     "options": [
+      "$1,608.11",
+      "$1,261.53",
+      "$1,560.00",
+      "$1,619.83"
+     ],
+     "ans": 3,
+     "exp": "1200e⁰˙³ ≈ 1,619.83.",
+     "why": [
+      "That's annual compounding.",
+      "Multiply r by t: e⁰˙³.",
+      "That's simple interest.",
+      ""
+     ]
+    },
+    {
+     "id": "F1-10",
+     "type": "mcq",
+     "skill": "Half-life",
+     "topic": "Half-life",
+     "stem": "500 mg with a half-life of 3 hours. About how much after 7.5 hours?",
+     "options": [
+      "About 88.4 mg",
+      "200 mg",
+      "About 378.9 mg",
+      "62.5 mg"
+     ],
+     "ans": 0,
+     "exp": "500(1/2)².5 ≈ 88.4.",
+     "why": [
+      "",
+      "Halving 2.5 times isn't dividing by 2.5.",
+      "The exponent is t/h = 7.5/3, not 3/7.5.",
+      "7.5 hours is 2.5 half-lives, not 3."
+     ]
+    }
+   ]
+  }
+ ]
+}

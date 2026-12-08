@@ -1,0 +1,728 @@
+{
+ "sections": [
+  {
+   "name": "Practice Set A",
+   "mode": "practice",
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "D1-1",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = 3·2ˣ⁺¹ − 4. What is its range?",
+     "options": [
+      "(0, ∞)",
+      "[−4, ∞)",
+      "(−4, ∞)",
+      "(−∞, −4)"
+     ],
+     "ans": 2,
+     "exp": "Asymptote y = −4; graph above it.",
+     "why": [
+      "− 4 moves the asymptote to y = −4.",
+      "y = −4 is never reached.",
+      "",
+      "a = 3 > 0 keeps the graph above the asymptote."
+     ]
+    },
+    {
+     "id": "D1-2",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = −(1/2)·4ˣ + 3. As x → ∞, f(x) → ?",
+     "options": [
+      "3",
+      "∞",
+      "−∞",
+      "0, leveling off"
+     ],
+     "ans": 2,
+     "exp": "4ˣ → ∞, times −1/2 → −∞.",
+     "why": [
+      "That's the limit as x → −∞.",
+      "−1/2 flips the growing curve downward.",
+      "",
+      "4ˣ grows without bound."
+     ]
+    },
+    {
+     "id": "D1-3",
+     "type": "mcq",
+     "skill": "Growth",
+     "topic": "Growth",
+     "stem": "A school's enrollment is 1,240 and grows 2.5% per year. About how many students in 6 years?",
+     "options": [
+      "About 1,426",
+      "About 1,438",
+      "About 1,065",
+      "About 4,730"
+     ],
+     "ans": 1,
+     "exp": "1240(1.025)⁶ ≈ 1,438.",
+     "why": [
+      "That adds 2.5% of 1,240 each year; growth compounds.",
+      "",
+      "Growth uses 1.025, not 0.975.",
+      "2.5% = 0.025: factor 1.025, not 1.25."
+     ]
+    },
+    {
+     "id": "D1-4",
+     "type": "mcq",
+     "skill": "Decay",
+     "topic": "Decay",
+     "stem": "A fund of $520,000 gives away 15% of what's left each year. About how much is left after 6 years?",
+     "options": [
+      "About $196,118",
+      "About $52,000",
+      "About $5.92",
+      "About $1,202,792"
+     ],
+     "ans": 0,
+     "exp": "520000(0.85)⁶ ≈ 196,118.",
+     "why": [
+      "",
+      "15% each year of the current amount, not a straight line.",
+      "Keep 85%: use 0.85, not 0.15.",
+      "Decay uses 0.85, not 1.15."
+     ]
+    },
+    {
+     "id": "D1-5",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$6,200 at 5% compounded 4 times a year for 9 years?",
+     "options": [
+      "$9,618.23",
+      "$9,696.45",
+      "$8,990.00",
+      "$35,909.26"
+     ],
+     "ans": 1,
+     "exp": "6200(1.0125)³⁶.",
+     "why": [
+      "That's annual compounding.",
+      "",
+      "That's simple interest.",
+      "Divide the rate by 4: 0.0125."
+     ]
+    },
+    {
+     "id": "D1-6",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$2,400 at 3.5% compounded continuously for 15 years?",
+     "options": [
+      "$4,020.84",
+      "$4,057.10",
+      "$2,485.48",
+      "$3,660.00"
+     ],
+     "ans": 1,
+     "exp": "2400e⁰˙⁵²⁵.",
+     "why": [
+      "That's annual compounding; continuous uses e.",
+      "",
+      "rt = 0.035·15 = 0.525.",
+      "That's simple interest."
+     ]
+    },
+    {
+     "id": "D1-7",
+     "type": "mcq",
+     "skill": "Logs",
+     "topic": "Logs",
+     "stem": "Evaluate log₉ 27.",
+     "options": [
+      "3/2",
+      "3",
+      "1/3",
+      "2/3"
+     ],
+     "ans": 0,
+     "exp": "9ʸ = 27 → 3²ʸ = 3³.",
+     "why": [
+      "",
+      "9³ = 729.",
+      "9¹ᐟ³ isn't 27.",
+      "Base 3: 3²ʸ = 3³, so y = 3/2."
+     ]
+    },
+    {
+     "id": "D1-8",
+     "type": "mcq",
+     "skill": "Logs",
+     "topic": "Logs",
+     "stem": "Use change of base: log₇ 50 ≈ ?",
+     "options": [
+      "0.50",
+      "7.14",
+      "1.70",
+      "2.01"
+     ],
+     "ans": 3,
+     "exp": "log 50/log 7 ≈ 1.699/0.845.",
+     "why": [
+      "That's log 7/log 50, upside down.",
+      "50/7 isn't the log.",
+      "That's log 50 alone.",
+      ""
+     ]
+    },
+    {
+     "id": "D1-9",
+     "type": "mcq",
+     "skill": "Log properties",
+     "topic": "Log properties",
+     "stem": "Expand ln(x√y/e²).",
+     "options": [
+      "ln x + (1/2) ln y − 2",
+      "ln x + 2 ln y − 2",
+      "ln x · (1/2) ln y − 2",
+      "ln x + (1/2) ln y + 2"
+     ],
+     "ans": 0,
+     "exp": "ln x + ln y¹ᐟ² − ln e².",
+     "why": [
+      "",
+      "√y = y¹ᐟ²: the 1/2 comes out.",
+      "A product becomes a sum.",
+      "Dividing by e² subtracts ln e² = 2."
+     ]
+    },
+    {
+     "id": "D1-10",
+     "type": "mcq",
+     "skill": "Log properties",
+     "topic": "Log properties",
+     "stem": "Condense 3 ln 2 + ln x − (1/2) ln 16.",
+     "options": [
+      "ln(8x − 4)",
+      "ln(6x/8)",
+      "ln(2x)",
+      "ln(8x/16)"
+     ],
+     "ans": 2,
+     "exp": "ln 8 + ln x − ln 4 = ln(8x/4).",
+     "why": [
+      "Logs of a difference don't subtract inside.",
+      "3 ln 2 = ln 2³ = ln 8, and (1/2) ln 16 = ln 4.",
+      "",
+      "The 1/2 is a square root: 16¹ᐟ² = 4."
+     ]
+    },
+    {
+     "id": "D1-11",
+     "type": "mcq",
+     "skill": "Exponential equations",
+     "topic": "Exponential equations",
+     "stem": "Solve 27ˣ⁻¹ = 9²ˣ.",
+     "options": [
+      "x = 3",
+      "x = −3",
+      "x = 1",
+      "x = −3/7"
+     ],
+     "ans": 1,
+     "exp": "3³ˣ⁻³ = 3⁴ˣ.",
+     "why": [
+      "3(x − 1) = 4x → −3 = x.",
+      "",
+      "27 = 3³ and 9 = 3²: 3x − 3 = 4x.",
+      "3x − 3 = 4x, not 3x − 3 = −4x."
+     ]
+    },
+    {
+     "id": "D1-12",
+     "type": "mcq",
+     "skill": "Exponential equations",
+     "topic": "Exponential equations",
+     "stem": "Solve 4·3ˣ − 7 = 29.",
+     "options": [
+      "x ≈ 2.42",
+      "x ≈ 3.26",
+      "x = 3",
+      "x = 2"
+     ],
+     "ans": 3,
+     "exp": "4·3ˣ = 36 → 3ˣ = 9.",
+     "why": [
+      "Add 7 before dividing by 4: 3ˣ = 9.",
+      "Divide by 4 too: 3ˣ = 9, not 36.",
+      "3³ = 27, not 9.",
+      ""
+     ]
+    },
+    {
+     "id": "D1-13",
+     "type": "mcq",
+     "skill": "Log equations",
+     "topic": "Log equations",
+     "stem": "Solve log₄(x + 2) + log₄(x − 4) = 2.",
+     "options": [
+      "x = 6",
+      "x = 6 or x = −4",
+      "x = 8",
+      "x = 7"
+     ],
+     "ans": 0,
+     "exp": "(x − 6)(x + 4) = 0; only 6 works.",
+     "why": [
+      "",
+      "−4 gives log₄(−2): reject it.",
+      "(x + 2)(x − 4) = 16 → x² − 2x − 24 = 0.",
+      "Combine first: log₄((x + 2)(x − 4))."
+     ]
+    },
+    {
+     "id": "D1-14",
+     "type": "mcq",
+     "skill": "Applications",
+     "topic": "Applications",
+     "stem": "A culture of 300 bacteria grows continuously at 12% per hour. About when will it reach 2,000?",
+     "options": [
+      "About 55.6 hours",
+      "About 16.7 hours",
+      "About 0.06 hours",
+      "About 15.8 hours"
+     ],
+     "ans": 3,
+     "exp": "300e⁰˙¹²ᵗ = 2000 → t = ln(20/3)/0.12 ≈ 15.8.",
+     "why": [
+      "That's 2000/300 ÷ 0.12, without logs.",
+      "That uses 1.12ᵗ, not continuous growth.",
+      "That's 0.12/ln(20/3), upside down.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show your work",
+   "mode": "practice",
+   "tips": [
+    "Write every step on paper, as you would on the test, then open the worked solution and mark yourself.",
+    "Parts with a single number or short answer check themselves when you type it."
+   ],
+   "questions": [
+    {
+     "id": "W1",
+     "type": "frq",
+     "topic": "Exponential graphs",
+     "title": "Exponential graphs",
+     "stem": "f(x) = −2ˣ⁻³ + 4.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Asymptote",
+       "model": "y = 4.",
+       "accept": [
+        "y=4",
+        "y = 4"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "Range",
+       "model": "(−∞, 4).",
+       "accept": [
+        "(-∞,4)",
+        "(−∞, 4)",
+        "(-inf,4)"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "y-intercept",
+       "model": "f(0) = −2⁻³ + 4 = −1/8 + 4 = 31/8: (0, 31/8)."
+      },
+      {
+       "k": "d",
+       "prompt": "x-intercept",
+       "model": "2ˣ⁻³ = 4 = 2² → x = 5: (5, 0).",
+       "accept": [
+        "5",
+        "(5,0)",
+        "(5, 0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "type": "frq",
+     "topic": "Interest",
+     "title": "Interest",
+     "stem": "You deposit $3,500 at 4.2% for 10 years.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Compounded monthly",
+       "model": "3500(1 + 0.042/12)¹²⁰ ≈ $5,322.96."
+      },
+      {
+       "k": "b",
+       "prompt": "Compounded continuously",
+       "model": "3500e⁰˙⁴² ≈ $5,326.87."
+      },
+      {
+       "k": "c",
+       "prompt": "How much more does continuous earn?",
+       "model": "About $3.91."
+      }
+     ]
+    },
+    {
+     "id": "W3",
+     "type": "frq",
+     "topic": "Half-life",
+     "title": "Half-life",
+     "stem": "A 120-gram sample has a half-life of 5 days.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Write the model",
+       "model": "y = 120(1/2)ᵗᐟ⁵."
+      },
+      {
+       "k": "b",
+       "prompt": "Amount after 20 days",
+       "model": "20/5 = 4 half-lives: 120/16 = 7.5 g.",
+       "accept": [
+        "7.5",
+        "7.5 g"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W4",
+     "type": "frq",
+     "topic": "Logs",
+     "title": "Logs",
+     "stem": "Write each in the other form, then evaluate.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "log₆ 216",
+       "model": "6ʸ = 216 = 6³ → 3.",
+       "accept": [
+        "3"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "log₂ (1/32)",
+       "model": "2ʸ = 2⁻⁵ → −5.",
+       "accept": [
+        "-5",
+        "−5"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "ln √e",
+       "model": "e¹ᐟ² → 1/2.",
+       "accept": [
+        "1/2",
+        "0.5"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W5",
+     "type": "frq",
+     "topic": "Exponential equations",
+     "title": "Exponential equations",
+     "stem": "Solve exactly, then round to 3 decimals.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "6²ˣ = 41",
+       "model": "2x ln 6 = ln 41 → x = ln 41/(2 ln 6) ≈ 1.036.",
+       "accept": [
+        "1.036"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "5eˣᐟ² + 1 = 31",
+       "model": "eˣᐟ² = 6 → x = 2 ln 6 ≈ 3.584.",
+       "accept": [
+        "3.584"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W6",
+     "type": "frq",
+     "topic": "Log equations",
+     "title": "Log equations",
+     "stem": "Solve and check.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "log(x + 9) − log x = 1",
+       "model": "log((x + 9)/x) = 1 → x + 9 = 10x → x = 1.",
+       "accept": [
+        "1",
+        "x=1",
+        "x = 1"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "ln(x² − 7) = ln(6x)",
+       "model": "x² − 6x − 7 = 0 → (x − 7)(x + 1) = 0; x = −1 makes ln(−6), reject. x = 7.",
+       "accept": [
+        "7",
+        "x=7",
+        "x = 7"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit test practice",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, no notes, paper and a calculator.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "DM-1",
+     "type": "mcq",
+     "skill": "Logs",
+     "topic": "Logs",
+     "stem": "Rewrite log₅ 125 = 3 in exponential form.",
+     "options": [
+      "3⁵ = 125",
+      "125³ = 5",
+      "5³ = 125",
+      "5¹²⁵ = 3"
+     ],
+     "ans": 2,
+     "exp": "log_b x = y ⇔ bʸ = x.",
+     "why": [
+      "The base of the log is the base of the power.",
+      "The log value is the exponent.",
+      "",
+      "The input 125 is the result of the power."
+     ]
+    },
+    {
+     "id": "DM-2",
+     "type": "mcq",
+     "skill": "Logs",
+     "topic": "Logs",
+     "stem": "Evaluate log₂ (1/8).",
+     "options": [
+      "−3",
+      "3",
+      "−1/3",
+      "1/3"
+     ],
+     "ans": 0,
+     "exp": "2⁻³ = 1/8.",
+     "why": [
+      "",
+      "1/8 = 2⁻³.",
+      "The exponent is −3, not its reciprocal.",
+      "2¹ᐟ³ is a cube root of 2."
+     ]
+    },
+    {
+     "id": "DM-3",
+     "type": "mcq",
+     "skill": "Log properties",
+     "topic": "Log properties",
+     "stem": "Expand log₃(9x²).",
+     "options": [
+      "9 + 2 log₃ x",
+      "2 + log₃ 2x",
+      "2 + 2 log₃ x",
+      "4 log₃ x"
+     ],
+     "ans": 2,
+     "exp": "log₃ 9 + log₃ x².",
+     "why": [
+      "log₃ 9 = 2.",
+      "x²'s exponent comes out front: 2 log₃ x.",
+      "",
+      "A product adds: log₃ 9 + 2 log₃ x."
+     ]
+    },
+    {
+     "id": "DM-4",
+     "type": "mcq",
+     "skill": "Log graphs",
+     "topic": "Log graphs",
+     "stem": "What is the domain of f(x) = log(5 − x)?",
+     "options": [
+      "(−∞, 5)",
+      "(5, ∞)",
+      "(−∞, 5]",
+      "(−5, ∞)"
+     ],
+     "ans": 0,
+     "exp": "5 − x > 0 → x < 5.",
+     "why": [
+      "",
+      "5 − x > 0 means x < 5.",
+      "log 0 is undefined.",
+      "Solve 5 − x > 0."
+     ]
+    },
+    {
+     "id": "DM-5",
+     "type": "mcq",
+     "skill": "Exponential equations",
+     "topic": "Exponential equations",
+     "stem": "Solve 2³ˣ = 16ˣ⁻¹.",
+     "options": [
+      "x = −4",
+      "x = 4",
+      "x = 1",
+      "x = −1"
+     ],
+     "ans": 1,
+     "exp": "3x = 4x − 4.",
+     "why": [
+      "3x = 4x − 4 → x = 4.",
+      "",
+      "16ˣ⁻¹ = 2⁴⁽ˣ⁻¹⁾ = 2⁴ˣ⁻⁴, not 2⁴ˣ⁻¹.",
+      "Distribute the 4 to both terms."
+     ]
+    },
+    {
+     "id": "DM-6",
+     "type": "mcq",
+     "skill": "Exponential equations",
+     "topic": "Exponential equations",
+     "stem": "Solve eˣ = 12.",
+     "options": [
+      "x = 12/e ≈ 4.41",
+      "x = ln 12 ≈ 2.48",
+      "x = log 12 ≈ 1.08",
+      "x = e¹²"
+     ],
+     "ans": 1,
+     "exp": "ln both sides.",
+     "why": [
+      "Undo e with ln, not by dividing.",
+      "",
+      "Base e needs ln, not log.",
+      "That's 12 the other way around."
+     ]
+    },
+    {
+     "id": "DM-7",
+     "type": "mcq",
+     "skill": "Log equations",
+     "topic": "Log equations",
+     "stem": "Solve log₅ x + log₅(x + 4) = 1.",
+     "options": [
+      "x = 1 or x = −5",
+      "x = −5",
+      "x = 1/2",
+      "x = 1"
+     ],
+     "ans": 3,
+     "exp": "x² + 4x − 5 = 0 → (x + 5)(x − 1) = 0; keep 1.",
+     "why": [
+      "−5 gives log₅(−5): reject it.",
+      "The log of a negative isn't defined.",
+      "Adding logs multiplies: x(x + 4) = 5.",
+      ""
+     ]
+    },
+    {
+     "id": "DM-8",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$1,500 at 6% compounded monthly for 8 years grows to:",
+     "options": [
+      "$2,390.77",
+      "$2,421.21",
+      "$2,220.00",
+      "$1,505.00"
+     ],
+     "ans": 1,
+     "exp": "1500(1.005)⁹⁶ ≈ 2,421.21.",
+     "why": [
+      "That's annual compounding.",
+      "",
+      "That's simple interest.",
+      "Raise to the power nt = 96."
+     ]
+    },
+    {
+     "id": "DM-9",
+     "type": "mcq",
+     "skill": "Half-life",
+     "topic": "Half-life",
+     "stem": "640 g of a material has a half-life of 10 years. How much is left after 40 years?",
+     "options": [
+      "160 g",
+      "16 g",
+      "80 g",
+      "40 g"
+     ],
+     "ans": 3,
+     "exp": "640(1/2)⁴ = 40.",
+     "why": [
+      "40/10 = 4 halvings, not 2.",
+      "Halve 4 times: 640/16, not 640/40.",
+      "Count again: 640 → 320 → 160 → 80 → 40.",
+      ""
+     ]
+    },
+    {
+     "id": "DM-10",
+     "type": "mcq",
+     "skill": "Logistic growth",
+     "topic": "Logistic growth",
+     "stem": "f(t) = 1200/(1 + 5e⁻⁰˙³ᵗ). What is f(0)?",
+     "options": [
+      "200",
+      "1200",
+      "240",
+      "5"
+     ],
+     "ans": 0,
+     "exp": "1200/6 = 200.",
+     "why": [
+      "",
+      "That's the ceiling.",
+      "1 + 5 = 6, not 5.",
+      "5 is a constant in the formula, not f(0)."
+     ]
+    }
+   ]
+  }
+ ]
+}

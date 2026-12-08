@@ -1,0 +1,1010 @@
+{
+ "Function": [
+  {
+   "q": "Which set of points is a function?",
+   "right": "{(−2, 3), (0, 3), (4, 1)}",
+   "wrong": [
+    [
+     "{(1, 2), (1, −2), (3, 0)}",
+     "Input 1 has two different outputs."
+    ],
+    [
+     "{(5, 0), (5, 1), (6, 2)}",
+     "Input 5 repeats with two outputs."
+    ],
+    [
+     "{(0, 0), (2, 1), (0, 3)}",
+     "Input 0 has outputs 0 and 3."
+    ]
+   ],
+   "exp": "Only the first set never gives one x two different y-values. Repeated y-values (3 and 3) are fine."
+  }
+ ],
+ "Vertical line test": [
+  {
+   "q": "Which graph fails the vertical line test?",
+   "right": "The circle x² + y² = 9",
+   "wrong": [
+    [
+     "The parabola y = x² − 4",
+     "Each vertical line hits it once."
+    ],
+    [
+     "The line y = 3x + 1",
+     "A non-vertical line is a function."
+    ],
+    [
+     "y = |x| (a V shape)",
+     "Each x has one y."
+    ]
+   ],
+   "exp": "x = 0 hits the circle at (0, 3) and (0, −3): two outputs."
+  }
+ ],
+ "Domain": [
+  {
+   "q": "What is the domain of f(x) = 1/(x + 4)?",
+   "right": "All reals except x = −4",
+   "wrong": [
+    [
+     "All reals except x = 4",
+     "x + 4 = 0 when x = −4."
+    ],
+    [
+     "x > −4",
+     "x can be less than −4; only −4 itself is a problem."
+    ],
+    [
+     "All real numbers except 0",
+     "x = 0 gives 1/4, which is fine; only x = −4 breaks it."
+    ]
+   ],
+   "exp": "The only bad input makes x + 4 = 0: x = −4. Domain (−∞, −4) ∪ (−4, ∞)."
+  }
+ ],
+ "Range": [
+  {
+   "q": "What is the range of f(x) = −(x − 2)² + 5?",
+   "right": "(−∞, 5]",
+   "wrong": [
+    [
+     "[5, ∞)",
+     "The parabola opens down (negative in front), so 5 is the highest point."
+    ],
+    [
+     "(−∞, 2]",
+     "2 is the x of the vertex; range uses y."
+    ],
+    [
+     "All real numbers",
+     "A parabola's range stops at its vertex."
+    ]
+   ],
+   "exp": "Vertex (2, 5), opens down, so y ≤ 5."
+  }
+ ],
+ "Function notation": [
+  {
+   "q": "If g(x) = 2x² − x + 1, what is g(−3)?",
+   "right": "22",
+   "wrong": [
+    [
+     "16",
+     "−x with x = −3 is −(−3) = +3: 18 + 3 + 1 = 22."
+    ],
+    [
+     "−14",
+     "(−3)² = 9, so 2·9 = 18, positive."
+    ],
+    [
+     "40",
+     "2(−3)² = 2·9 = 18, not (2·−3)² = 36."
+    ]
+   ],
+   "exp": "2(9) − (−3) + 1 = 18 + 3 + 1 = 22."
+  }
+ ],
+ "Evaluating with an expression": [
+  {
+   "q": "If f(x) = 3x − 5, what is f(x + 2)?",
+   "right": "3x + 1",
+   "wrong": [
+    [
+     "3x − 3",
+     "3(x + 2) = 3x + 6; then − 5 gives 3x + 1."
+    ],
+    [
+     "3x − 5 + 2",
+     "Put x + 2 inside f; don't just add 2 at the end."
+    ],
+    [
+     "3x + 6",
+     "Don't forget the − 5."
+    ]
+   ],
+   "exp": "3(x + 2) − 5 = 3x + 6 − 5 = 3x + 1."
+  }
+ ],
+ "x-intercept (zero)": [
+  {
+   "q": "What are the zeros of f(x) = x² + 2x − 15?",
+   "right": "x = 3 and x = −5",
+   "wrong": [
+    [
+     "x = −3 and x = 5",
+     "(x + 5)(x − 3) = 0 gives x = −5 and x = 3."
+    ],
+    [
+     "y = −15",
+     "That's the y-intercept, f(0)."
+    ],
+    [
+     "x = 15",
+     "Set the whole expression to 0 and factor."
+    ]
+   ],
+   "exp": "(x + 5)(x − 3) = 0."
+  }
+ ],
+ "y-intercept": [
+  {
+   "q": "What is the y-intercept of f(x) = (x − 4)(x + 1)?",
+   "right": "(0, −4)",
+   "wrong": [
+    [
+     "(4, 0) and (−1, 0)",
+     "Those are the x-intercepts."
+    ],
+    [
+     "(0, 4)",
+     "f(0) = (−4)(1) = −4."
+    ],
+    [
+     "(0, −3)",
+     "Multiply, don't add: (−4)(1) = −4."
+    ]
+   ],
+   "exp": "f(0) = (0 − 4)(0 + 1) = −4."
+  }
+ ],
+ "Relative maximum": [
+  {
+   "q": "A graph rises until x = 2, reaches y = 7, then falls. What is true at x = 2?",
+   "right": "Relative maximum of 7",
+   "wrong": [
+    [
+     "Relative minimum of 7",
+     "A minimum is a valley: falling, then rising."
+    ],
+    [
+     "Relative maximum of 2",
+     "The value of the max is the y-value, 7."
+    ],
+    [
+     "A zero of the function",
+     "A zero is where y = 0."
+    ]
+   ],
+   "exp": "Increasing then decreasing makes a hilltop; its value is y = 7."
+  }
+ ],
+ "Relative minimum": [
+  {
+   "q": "Where is the relative minimum of f(x) = x² + 4x + 1?",
+   "right": "(−2, −3)",
+   "wrong": [
+    [
+     "(−2, 13)",
+     "4x at x = −2 is −8, not +8: 4 − 8 + 1 = −3."
+    ],
+    [
+     "(−2, 1)",
+     "f(−2) = 4 − 8 + 1 = −3."
+    ],
+    [
+     "(0, 1)",
+     "That's the y-intercept, not the lowest point."
+    ]
+   ],
+   "exp": "x = −4/2 = −2; f(−2) = 4 − 8 + 1 = −3."
+  }
+ ],
+ "Point of inflection": [
+  {
+   "q": "For y = (x − 1)³ + 2, where is the point of inflection?",
+   "right": "(1, 2)",
+   "wrong": [
+    [
+     "(−1, 2)",
+     "x − 1 = 0 at x = 1; the shift is right, not left."
+    ],
+    [
+     "(1, −2)",
+     "The + 2 moves it up to y = 2."
+    ],
+    [
+     "(0, 0)",
+     "The basic cubic's (0, 0) moved right 1 and up 2."
+    ]
+   ],
+   "exp": "The cubic's bend point moves with the shift: right 1, up 2."
+  }
+ ],
+ "Increasing and decreasing intervals": [
+  {
+   "q": "f(x) = −(x − 3)² + 1 is increasing on which interval?",
+   "right": "(−∞, 3)",
+   "wrong": [
+    [
+     "(−∞, −3)",
+     "(x − 3) puts the vertex at x = +3."
+    ],
+    [
+     "(3, ∞)",
+     "It opens down, so it falls after the vertex."
+    ],
+    [
+     "(−∞, 1)",
+     "Intervals use x-values; 1 is the y of the vertex."
+    ]
+   ],
+   "exp": "Downward parabola, vertex at x = 3: rises on (−∞, 3), falls on (3, ∞)."
+  }
+ ],
+ "Removable discontinuity (hole)": [
+  {
+   "q": "f(x) = (x² − 9)/(x − 3). What kind of discontinuity is at x = 3?",
+   "right": "Removable (a hole)",
+   "wrong": [
+    [
+     "Infinite (vertical asymptote)",
+     "x − 3 cancels, so the graph doesn't blow up there."
+    ],
+    [
+     "Jump",
+     "A jump needs two different heights on each side."
+    ],
+    [
+     "None; it is continuous",
+     "f(3) is undefined, so it can't be continuous there."
+    ]
+   ],
+   "exp": "(x − 3)(x + 3)/(x − 3) = x + 3, so there's a hole at (3, 6)."
+  }
+ ],
+ "Jump discontinuity": [
+  {
+   "q": "f(x) = x + 1 for x < 2 and f(x) = x − 4 for x ≥ 2. What happens at x = 2?",
+   "right": "A jump discontinuity",
+   "wrong": [
+    [
+     "A removable discontinuity",
+     "The two pieces head to different heights, 3 and −2."
+    ],
+    [
+     "An infinite discontinuity",
+     "Neither piece blows up near x = 2."
+    ],
+    [
+     "It is continuous at x = 2",
+     "The left piece approaches 3, the right gives −2."
+    ]
+   ],
+   "exp": "Left: 2 + 1 = 3. Right: 2 − 4 = −2. Different heights: a jump."
+  }
+ ],
+ "Infinite discontinuity": [
+  {
+   "q": "f(x) = x/(x² + 6x + 9). Classify the discontinuity at x = −3.",
+   "right": "Infinite discontinuity",
+   "wrong": [
+    [
+     "Removable discontinuity",
+     "(x + 3)² doesn't cancel with x, so it's an asymptote."
+    ],
+    [
+     "Jump discontinuity",
+     "Near −3 the graph blows up; it doesn't jump between heights."
+    ],
+    [
+     "No discontinuity",
+     "x = −3 makes the denominator 0."
+    ]
+   ],
+   "exp": "x² + 6x + 9 = (x + 3)², which doesn't cancel. Vertical asymptote at x = −3."
+  }
+ ],
+ "Interval of continuity": [
+  {
+   "q": "On what intervals is f(x) = −x³ + x² continuous?",
+   "right": "(−∞, ∞)",
+   "wrong": [
+    [
+     "(−∞, 0) ∪ (0, ∞)",
+     "There's no denominator; a polynomial has no breaks."
+    ],
+    [
+     "[0, ∞)",
+     "Polynomials are defined for every real x."
+    ],
+    [
+     "(−∞, 1]",
+     "Nothing breaks the graph at 1."
+    ]
+   ],
+   "exp": "Every polynomial is continuous everywhere."
+  }
+ ],
+ "End behavior": [
+  {
+   "q": "Describe the end behavior of f(x) = −2x³ + 3x².",
+   "right": "Left up, right down",
+   "wrong": [
+    [
+     "Left down, right up",
+     "The leading coefficient −2 is negative, which flips the basic cubic."
+    ],
+    [
+     "Both ends up",
+     "An odd degree sends the two ends opposite ways."
+    ],
+    [
+     "Both ends down",
+     "Odd degree: the ends go opposite ways."
+    ]
+   ],
+   "exp": "Odd degree with negative leading coefficient: as x → −∞, f → ∞; as x → ∞, f → −∞."
+  }
+ ],
+ "Even-degree end behavior": [
+  {
+   "q": "Which function has both ends pointing down?",
+   "right": "f(x) = −3x⁴ + x³",
+   "wrong": [
+    [
+     "f(x) = 3x⁴ − x³",
+     "Positive leading coefficient: both ends up."
+    ],
+    [
+     "f(x) = −3x³ + x⁴",
+     "The leading term is x⁴ (highest power), positive."
+    ],
+    [
+     "f(x) = −x⁵ + 2",
+     "Odd degree: the ends go opposite ways."
+    ]
+   ],
+   "exp": "Leading term −3x⁴: even degree, negative, so both ends down."
+  }
+ ],
+ "Odd-degree end behavior": [
+  {
+   "q": "As x → −∞, what does f(x) = 4x³ − 7x² + 1 do?",
+   "right": "f(x) → −∞",
+   "wrong": [
+    [
+     "f(x) → ∞",
+     "Odd degree, positive leading coefficient: the left end goes down."
+    ],
+    [
+     "f(x) → −7",
+     "The −7x² term doesn't control the ends; the leading term does."
+    ],
+    [
+     "f(x) → 0",
+     "Polynomials don't level off."
+    ]
+   ],
+   "exp": "4x³ is very negative when x is very negative."
+  }
+ ],
+ "Even function": [
+  {
+   "q": "Which function is even?",
+   "right": "f(x) = 2x⁴ − x² + 5",
+   "wrong": [
+    [
+     "f(x) = x³ + x",
+     "f(−x) = −x³ − x = −f(x): that's odd."
+    ],
+    [
+     "f(x) = x² + x",
+     "f(−x) = x² − x, which is neither f(x) nor −f(x)."
+    ],
+    [
+     "f(x) = x⁴ + x² − 3x",
+     "The −3x term is an odd power, so f(−x) ≠ f(x)."
+    ]
+   ],
+   "exp": "Only even powers (and a constant): f(−x) = f(x)."
+  }
+ ],
+ "Odd function": [
+  {
+   "q": "Which function is odd?",
+   "right": "f(x) = 5x³ − x",
+   "wrong": [
+    [
+     "f(x) = 5x³ − 1",
+     "The constant −1 breaks it: f(−x) = −5x³ − 1 ≠ −f(x)."
+    ],
+    [
+     "f(x) = x² − x",
+     "Mixed even and odd powers: neither."
+    ],
+    [
+     "f(x) = |x|",
+     "|−x| = |x|: that's even."
+    ]
+   ],
+   "exp": "Only odd powers and no constant: f(−x) = −5x³ + x = −f(x)."
+  }
+ ],
+ "Neither even nor odd": [
+  {
+   "q": "f(x) = x³ + 2. Even, odd, or neither?",
+   "right": "Neither",
+   "wrong": [
+    [
+     "Odd",
+     "f(−x) = −x³ + 2, but −f(x) = −x³ − 2."
+    ],
+    [
+     "Even",
+     "f(−x) = −x³ + 2 ≠ x³ + 2."
+    ],
+    [
+     "Both even and odd",
+     "Only f(x) = 0 is both."
+    ]
+   ],
+   "exp": "The x³ is odd and the constant is even, so the function is neither."
+  }
+ ],
+ "Average rate of change": [
+  {
+   "q": "Find the average rate of change of f(x) = x² − 2x on [−1, 3].",
+   "right": "0",
+   "wrong": [
+    [
+     "2",
+     "f(3) = 3 and f(−1) = 3; the change is 3 − 3 = 0."
+    ],
+    [
+     "3/4",
+     "Divide the change in y by the change in x, 4."
+    ],
+    [
+     "−1",
+     "f(−1) = 1 + 2 = 3, not −1."
+    ]
+   ],
+   "exp": "f(3) = 9 − 6 = 3; f(−1) = 1 + 2 = 3. (3 − 3)/(3 − (−1)) = 0."
+  }
+ ],
+ "Linear parent f(x) = x": [
+  {
+   "q": "Which parent function has domain and range both (−∞, ∞) and is a straight line?",
+   "right": "f(x) = x",
+   "wrong": [
+    [
+     "f(x) = |x|",
+     "|x| is a V and its range is y ≥ 0."
+    ],
+    [
+     "f(x) = 1/x",
+     "1/x excludes 0 from domain and range."
+    ],
+    [
+     "f(x) = √x",
+     "√x starts at 0 and only goes right."
+    ]
+   ],
+   "exp": "The line y = x covers every x and every y."
+  }
+ ],
+ "Absolute value parent f(x) = ∣x∣": [
+  {
+   "q": "What is the range of f(x) = |x|?",
+   "right": "[0, ∞)",
+   "wrong": [
+    [
+     "(−∞, ∞)",
+     "|x| is never negative."
+    ],
+    [
+     "(0, ∞)",
+     "|0| = 0, so 0 is included: bracket."
+    ],
+    [
+     "(−∞, 0]",
+     "The V opens up."
+    ]
+   ],
+   "exp": "The lowest point is the vertex, y = 0."
+  }
+ ],
+ "Quadratic parent f(x) = x²": [
+  {
+   "q": "Which point is on the parent f(x) = x²?",
+   "right": "(−3, 9)",
+   "wrong": [
+    [
+     "(−3, −9)",
+     "(−3)² = +9."
+    ],
+    [
+     "(3, 6)",
+     "3² = 9, not 3·2."
+    ],
+    [
+     "(9, 3)",
+     "That's on √x, the inverse."
+    ]
+   ],
+   "exp": "(−3)² = 9."
+  }
+ ],
+ "Cubic parent f(x) = x³": [
+  {
+   "q": "Which is true of f(x) = x³?",
+   "right": "Its range is all real numbers",
+   "wrong": [
+    [
+     "Its range is [0, ∞)",
+     "Negative inputs give negative outputs: (−2)³ = −8."
+    ],
+    [
+     "It is an even function",
+     "(−x)³ = −x³: it's odd."
+    ],
+    [
+     "It has a turning point at the origin",
+     "It flattens at (0, 0) but keeps rising; it never turns."
+    ]
+   ],
+   "exp": "x³ takes every real value."
+  }
+ ],
+ "Square root parent f(x) = √x": [
+  {
+   "q": "What is the domain of f(x) = √x?",
+   "right": "[0, ∞)",
+   "wrong": [
+    [
+     "(−∞, ∞)",
+     "Square roots of negatives aren't real."
+    ],
+    [
+     "(0, ∞)",
+     "√0 = 0 works: bracket."
+    ],
+    [
+     "(−∞, 0]",
+     "Only nonnegative x work."
+    ]
+   ],
+   "exp": "x ≥ 0."
+  }
+ ],
+ "Cube root parent f(x) = ∛x": [
+  {
+   "q": "Which is in the domain of ∛x but not of √x?",
+   "right": "x = −8",
+   "wrong": [
+    [
+     "x = 8",
+     "8 works in both."
+    ],
+    [
+     "x = 0",
+     "0 works in both."
+    ],
+    [
+     "x = 16",
+     "16 works in both."
+    ]
+   ],
+   "exp": "∛(−8) = −2, but √(−8) isn't real."
+  }
+ ],
+ "Reciprocal parent f(x) = 1/x": [
+  {
+   "q": "What are the asymptotes of f(x) = 1/x?",
+   "right": "x = 0 and y = 0",
+   "wrong": [
+    [
+     "x = 1 and y = 1",
+     "1/x can never have input 0 or output 0."
+    ],
+    [
+     "Only x = 0",
+     "As x gets huge, 1/x approaches 0: y = 0 too."
+    ],
+    [
+     "y = x",
+     "That's a line of symmetry, not an asymptote."
+    ]
+   ],
+   "exp": "Vertical asymptote x = 0, horizontal asymptote y = 0."
+  }
+ ],
+ "Greatest integer parent f(x) = ⟦x⟧": [
+  {
+   "q": "What is ⟦−2.5⟧?",
+   "right": "−3",
+   "wrong": [
+    [
+     "−2",
+     "Round down: −3 is below −2.5; −2 is above it."
+    ],
+    [
+     "−2.5",
+     "The output must be an integer."
+    ],
+    [
+     "3",
+     "The sign stays negative."
+    ]
+   ],
+   "exp": "The greatest integer ≤ −2.5 is −3."
+  }
+ ],
+ "Vertical shift": [
+  {
+   "q": "How does g(x) = √x − 4 compare with f(x) = √x?",
+   "right": "Shifted down 4",
+   "wrong": [
+    [
+     "Shifted right 4",
+     "That would be √(x − 4), with the 4 inside."
+    ],
+    [
+     "Shifted left 4",
+     "The − 4 is outside the root."
+    ],
+    [
+     "Shifted up 4",
+     "− 4 moves down."
+    ]
+   ],
+   "exp": "Subtracting outside the function lowers every output by 4."
+  }
+ ],
+ "Horizontal shift": [
+  {
+   "q": "How does g(x) = |x + 5| compare with f(x) = |x|?",
+   "right": "Shifted left 5",
+   "wrong": [
+    [
+     "Shifted right 5",
+     "Inside, + 5 moves left: the vertex is where x + 5 = 0, at x = −5."
+    ],
+    [
+     "Shifted up 5",
+     "The 5 is inside the absolute value."
+    ],
+    [
+     "Shifted down 5",
+     "Inside the bars it's horizontal."
+    ]
+   ],
+   "exp": "Vertex moves to x = −5."
+  }
+ ],
+ "Reflection across the x-axis": [
+  {
+   "q": "g(x) = −(x − 1)³. Which transformations of x³?",
+   "right": "Right 1, reflected across the x-axis",
+   "wrong": [
+    [
+     "Left 1, reflected across the x-axis",
+     "x − 1 inside moves right."
+    ],
+    [
+     "Right 1, reflected across the y-axis",
+     "The minus is outside: that flips across the x-axis."
+    ],
+    [
+     "Down 1, reflected",
+     "The 1 is inside: horizontal."
+    ]
+   ],
+   "exp": "Minus outside: x-axis flip. x − 1 inside: right 1."
+  }
+ ],
+ "Reflection across the y-axis": [
+  {
+   "q": "Which function reflects f(x) = √x across the y-axis?",
+   "right": "g(x) = √(−x)",
+   "wrong": [
+    [
+     "g(x) = −√x",
+     "A minus outside flips across the x-axis."
+    ],
+    [
+     "g(x) = √x − 1",
+     "That shifts down."
+    ],
+    [
+     "g(x) = 1/√x",
+     "That's a reciprocal, not a reflection."
+    ]
+   ],
+   "exp": "Replacing x with −x mirrors left to right."
+  }
+ ],
+ "Vertical stretch or compression": [
+  {
+   "q": "How does g(x) = (1/2)|x| compare with |x|?",
+   "right": "Vertical compression by 1/2",
+   "wrong": [
+    [
+     "Vertical stretch by 2",
+     "Multiplying outputs by 1/2 makes it flatter."
+    ],
+    [
+     "Horizontal shift of 1/2",
+     "Nothing is added inside."
+    ],
+    [
+     "Reflection across the x-axis",
+     "1/2 is positive; nothing flips."
+    ]
+   ],
+   "exp": "Outputs are halved: a flatter V."
+  }
+ ],
+ "Horizontal stretch or compression": [
+  {
+   "q": "f(x) = x³. Which function is f compressed horizontally by a factor of 1/2?",
+   "right": "g(x) = (2x)³",
+   "wrong": [
+    [
+     "g(x) = 2x³",
+     "2 outside is a vertical stretch."
+    ],
+    [
+     "g(x) = ((1/2)x)³",
+     "b = 1/2 stretches horizontally by 2."
+    ],
+    [
+     "g(x) = (x − 2)³",
+     "That's a shift right 2."
+    ]
+   ],
+   "exp": "f(2x): inputs reach the same outputs twice as fast, so the graph squeezes by 1/2."
+  }
+ ],
+ "Order of transformations": [
+  {
+   "q": "g(x) = −2(x + 1)² + 3. Describe it compared with x².",
+   "right": "Left 1, stretched 2, flipped, up 3",
+   "wrong": [
+    [
+     "Right 1, stretched 2, flipped, up 3",
+     "x + 1 inside moves left."
+    ],
+    [
+     "Left 1, compressed 1/2, up 3",
+     "|a| = 2 > 1 stretches, and the minus flips."
+    ],
+    [
+     "Left 1, stretched 2, down 3",
+     "+ 3 outside moves up."
+    ]
+   ],
+   "exp": "Vertex moves to (−1, 3); a = −2 stretches by 2 and flips."
+  }
+ ],
+ "Piecewise function": [
+  {
+   "q": "f(x) = 4 − x if x ≤ 1; x² + 2 if x > 1. What is f(1)?",
+   "right": "3",
+   "wrong": [
+    [
+     "6",
+     "x = 1 belongs to the first piece (x ≤ 1)."
+    ],
+    [
+     "4",
+     "4 − 1 = 3."
+    ],
+    [
+     "Undefined",
+     "Every x has exactly one piece."
+    ]
+   ],
+   "exp": "1 ≤ 1, so use 4 − x: 4 − 1 = 3."
+  }
+ ],
+ "Graphing a piecewise function": [
+  {
+   "q": "f(x) = x + 3 for x < −1 and −2x for x ≥ −1. What happens at x = −1?",
+   "right": "The pieces meet at (−1, 2)",
+   "wrong": [
+    [
+     "A jump from 2 to −2",
+     "−2(−1) = +2, so both pieces give 2."
+    ],
+    [
+     "A hole at (−1, 2)",
+     "The ≥ piece includes x = −1, so the point is filled."
+    ],
+    [
+     "An open dot only at (−1, 2)",
+     "The second piece puts a closed dot there."
+    ]
+   ],
+   "exp": "Left: −1 + 3 = 2 (open). Right: −2(−1) = 2 (closed). They meet: continuous at −1."
+  }
+ ],
+ "Function operations": [
+  {
+   "q": "h(x) = 3x − 2 and g(x) = x + 4. Find (h − g)(x).",
+   "right": "2x − 6",
+   "wrong": [
+    [
+     "2x + 2",
+     "−(x + 4) = −x − 4, so −2 − 4 = −6."
+    ],
+    [
+     "4x + 2",
+     "Subtract, don't add, the x terms: 3x − x."
+    ],
+    [
+     "2x − 2",
+     "The minus reaches the + 4 too."
+    ]
+   ],
+   "exp": "3x − 2 − (x + 4) = 3x − 2 − x − 4 = 2x − 6."
+  }
+ ],
+ "Composition": [
+  {
+   "q": "f(x) = 2x + 1 and g(x) = x² − 3. Find f(g(2)).",
+   "right": "3",
+   "wrong": [
+    [
+     "22",
+     "That's g(f(2)): f(2) = 5, g(5) = 22. Work inside out: g first."
+    ],
+    [
+     "1",
+     "g(2) = 4 − 3 = 1, then f(1) = 3."
+    ],
+    [
+     "−3",
+     "g(2) = 2² − 3 = 1, not −3."
+    ]
+   ],
+   "exp": "g(2) = 1; f(1) = 2(1) + 1 = 3."
+  }
+ ],
+ "Composing expressions": [
+  {
+   "q": "f(x) = x² + 1 and g(x) = x + 2. Find (f ∘ g)(x).",
+   "right": "x² + 4x + 5",
+   "wrong": [
+    [
+     "x² + 3",
+     "That's g(f(x)) = (x² + 1) + 2."
+    ],
+    [
+     "x² + 5",
+     "(x + 2)² = x² + 4x + 4; don't drop the middle."
+    ],
+    [
+     "x³ + 2x² + x + 2",
+     "Composition plugs in; it doesn't multiply."
+    ]
+   ],
+   "exp": "(x + 2)² + 1 = x² + 4x + 4 + 1."
+  }
+ ],
+ "Inverse function": [
+  {
+   "q": "If f(3) = 10, what must be true?",
+   "right": "f⁻¹(10) = 3",
+   "wrong": [
+    [
+     "f⁻¹(3) = 10",
+     "The inverse swaps: input 10 gives output 3."
+    ],
+    [
+     "f⁻¹(10) = 1/10",
+     "f⁻¹ is not a reciprocal."
+    ],
+    [
+     "f(10) = 3",
+     "That's a statement about f, not its inverse."
+    ]
+   ],
+   "exp": "f takes 3 to 10, so f⁻¹ takes 10 back to 3."
+  }
+ ],
+ "Finding an inverse": [
+  {
+   "q": "Find the inverse of h(x) = (x − 6)/5.",
+   "right": "h⁻¹(x) = 5x + 6",
+   "wrong": [
+    [
+     "h⁻¹(x) = 5x − 6",
+     "Solve x = (y − 6)/5: multiply by 5, then ADD 6."
+    ],
+    [
+     "h⁻¹(x) = (x + 6)/5",
+     "Undo the steps in reverse order: ×5 first, then + 6."
+    ],
+    [
+     "h⁻¹(x) = 5/(x − 6)",
+     "That's the reciprocal, not the inverse."
+    ]
+   ],
+   "exp": "x = (y − 6)/5 → 5x = y − 6 → y = 5x + 6."
+  }
+ ],
+ "Graph of an inverse": [
+  {
+   "q": "(−1, 4) is on the graph of f. Which point is on f⁻¹?",
+   "right": "(4, −1)",
+   "wrong": [
+    [
+     "(−4, 1)",
+     "Swap the coordinates; don't change signs."
+    ],
+    [
+     "(1, −4)",
+     "That reflects through the origin."
+    ],
+    [
+     "(−1, −4)",
+     "That's a reflection across the x-axis."
+    ]
+   ],
+   "exp": "Swap x and y."
+  }
+ ],
+ "One-to-one function": [
+  {
+   "q": "Which function has an inverse that is also a function?",
+   "right": "f(x) = 2x³ + 1",
+   "wrong": [
+    [
+     "f(x) = x² − 4",
+     "f(2) = f(−2): it fails the horizontal line test."
+    ],
+    [
+     "f(x) = |x|",
+     "|3| = |−3|: outputs repeat."
+    ],
+    [
+     "f(x) = x² + 2x + 1",
+     "That's (x + 1)²: f(0) = f(−2) = 1."
+    ]
+   ],
+   "exp": "A cubic like 2x³ + 1 never repeats an output."
+  }
+ ],
+ "Verifying inverses": [
+  {
+   "q": "Are f(x) = 2x + 4 and g(x) = x/2 − 2 inverses?",
+   "right": "Yes: both compositions give x",
+   "wrong": [
+    [
+     "No: f(g(x)) = x + 2",
+     "f(g(x)) = 2(x/2 − 2) + 4 = x − 4 + 4 = x."
+    ],
+    [
+     "Only one way: g(f(x)) ≠ x",
+     "g(f(x)) = (2x + 4)/2 − 2 = x + 2 − 2 = x."
+    ],
+    [
+     "No: g(x) should be 1/(2x + 4)",
+     "An inverse isn't a reciprocal."
+    ]
+   ],
+   "exp": "f(g(x)) = x − 4 + 4 = x and g(f(x)) = x + 2 − 2 = x."
+  }
+ ]
+}

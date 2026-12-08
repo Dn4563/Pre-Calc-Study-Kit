@@ -1,0 +1,75 @@
+{
+  "id": "precalc",
+  "name": "Pre-Calculus Honors",
+  "tagline": "Every rule retaught with why it works and a worked example, then practice and a mock midterm. Progress in each unit is saved in this browser.",
+  "hub": "https://dn4563.github.io/Study-Hub-by-David/",
+  "accent": "#3B5BA9",
+  "accentDark": "#9DB4F0",
+  "examTab": "Practice",
+  "units": [
+    {
+      "id": "u0",
+      "dir": "unit-00-formulas",
+      "label": "Formulas",
+      "title": "Formula Sheet",
+      "blurb": "Every formula from Units 1–4 in one place: factoring patterns, exponent rules, the quadratic formula, function rules, polynomial theorems, exponential models and log rules. The cheat sheet prints as the full formula sheet.",
+      "learnMix": true
+    },
+    {
+      "id": "u1",
+      "dir": "unit-01-fundamentals",
+      "label": "Unit 1",
+      "title": "Fundamental Skills",
+      "blurb": "Exponent rules, polynomials, factoring, rational expressions, radicals, complex numbers, and solving equations and inequalities.",
+      "learnMix": true
+    },
+    {
+      "id": "u2",
+      "dir": "unit-02-functions",
+      "label": "Unit 2",
+      "title": "Functions and Their Graphs",
+      "blurb": "Domain and range, key features, continuity, end behavior, symmetry, rate of change, parent functions and transformations, piecewise functions, composition and inverses.",
+      "learnMix": true,
+      "recall": true
+    },
+    {
+      "id": "u3",
+      "dir": "unit-03-polynomials",
+      "label": "Unit 3",
+      "title": "Power, Polynomial and Rational Functions",
+      "blurb": "Power functions, polynomial graphs and multiplicity, long and synthetic division, the Remainder and Factor Theorems, finding all zeros, rational functions and asymptotes, and nonlinear inequalities.",
+      "learnMix": true,
+      "recall": true
+    },
+    {
+      "id": "u4",
+      "dir": "unit-04-exponentials",
+      "label": "Unit 4",
+      "title": "Exponential and Logarithmic Functions",
+      "blurb": "Exponential graphs, growth and decay, half-life, compound and continuous interest, logistic growth, logarithms and their properties, and solving exponential and log equations.",
+      "learnMix": true,
+      "recall": true
+    }
+  ],
+  "midterm": {
+    "date": "2026-12-16",
+    "time": "8 A.M.",
+    "mins": 120,
+    "mc": 85,
+    "units": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+    ],
+    "mcPer": {
+      "u1": 25,
+      "u2": 25,
+      "u3": 25,
+      "u4": 10
+    },
+    "format": "85 questions: 25 each from Units 1, 2 and 3, and 10 multiple choice from Unit 4",
+    "note": "Practice it on paper with a calculator, the way you'll take it. The Formula Sheet tab has every formula from all four units, and the class review (Pre-Calculus Midterm Review) has its own answer key.",
+    "verify": "Date, 8 A.M. start and the per-unit counts are from David (Dec 8). Length (2 hours) is a placeholder: VERIFY. VERIFY whether Units 1–3 are multiple choice or show-your-work; the mock uses multiple choice. Unit 4 bank covers what the class review covers (exponential graphs, growth and decay, interest): VERIFY whether logs are on it."
+  }
+}

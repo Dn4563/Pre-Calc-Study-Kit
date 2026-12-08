@@ -1,0 +1,747 @@
+{
+ "sections": [
+  {
+   "name": "Practice Set A",
+   "mode": "practice",
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "A1-1",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify (3x⁻²y)² · 2x⁵ with positive exponents.",
+     "options": [
+      "6xy²",
+      "18x⁹y²",
+      "18xy²",
+      "18y²/x"
+     ],
+     "ans": 2,
+     "exp": "(3x⁻²y)² = 9x⁻⁴y². Times 2x⁵: 18x⁻⁴⁺⁵y² = 18xy².",
+     "why": [
+      "(3)² = 9, then 9·2 = 18.",
+      "(x⁻²)² = x⁻⁴, and x⁻⁴·x⁵ = x¹.",
+      "",
+      "−4 + 5 = +1, so x stays on top."
+     ]
+    },
+    {
+     "id": "A1-2",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify (4a³b⁻¹)/(12a⁻²b³).",
+     "options": [
+      "a/(3b²)",
+      "3a⁵/b⁴",
+      "a⁵/(3b⁴)",
+      "a⁵/(3b⁻⁴)"
+     ],
+     "ans": 2,
+     "exp": "4/12 = 1/3. a³⁺² = a⁵. b⁻¹⁻³ = b⁻⁴. Answer a⁵/(3b⁴).",
+     "why": [
+      "Subtract exponents: a³⁻⁽⁻²⁾ = a⁵ and b⁻¹⁻³ = b⁻⁴.",
+      "4/12 = 1/3, so the 3 goes on the bottom.",
+      "",
+      "b⁻⁴ moves down as b⁴; it doesn't stay negative."
+     ]
+    },
+    {
+     "id": "A1-3",
+     "type": "mcq",
+     "skill": "Polynomials",
+     "topic": "Polynomials",
+     "stem": "Multiply (2x + 1)(x² − 3x + 2).",
+     "options": [
+      "2x³ − 6x² + 4x + 2",
+      "2x³ − 5x² + 7x + 2",
+      "2x³ − 5x² + x + 2",
+      "2x³ − 7x² + x + 2"
+     ],
+     "ans": 2,
+     "exp": "2x(x² − 3x + 2) = 2x³ − 6x² + 4x; 1(…) = x² − 3x + 2. Sum: 2x³ − 5x² + x + 2.",
+     "why": [
+      "You forgot the +1 times the x² and x terms.",
+      "x terms: 4x − 3x = x.",
+      "",
+      "x² terms: −6x² + x² = −5x²."
+     ]
+    },
+    {
+     "id": "A1-4",
+     "type": "mcq",
+     "skill": "Factoring",
+     "topic": "Factoring",
+     "stem": "Factor completely: 2x³ + 16.",
+     "options": [
+      "2(x + 2)(x² − 2x + 4)",
+      "2(x + 2)³",
+      "2(x + 2)(x² + 2x + 4)",
+      "2(x − 2)(x² + 2x + 4)"
+     ],
+     "ans": 0,
+     "exp": "2(x³ + 8) = 2(x + 2)(x² − 2x + 4).",
+     "why": [
+      "",
+      "x³ + 8 is a sum of cubes, not a perfect cube of a binomial.",
+      "Sum of cubes: the trinomial's middle sign is Opposite (−).",
+      "That's the difference-of-cubes pattern; x³ + 8 is a sum."
+     ]
+    },
+    {
+     "id": "A1-5",
+     "type": "mcq",
+     "skill": "Factoring",
+     "topic": "Factoring",
+     "stem": "Factor 5x² + 13x − 6.",
+     "options": [
+      "(5x + 2)(x − 3)",
+      "(5x − 2)(x + 3)",
+      "(5x − 3)(x + 2)",
+      "(5x + 3)(x − 2)"
+     ],
+     "ans": 1,
+     "exp": "ac = −30: 15 and −2. 5x² + 15x − 2x − 6 = 5x(x + 3) − 2(x + 3).",
+     "why": [
+      "That gives −15x + 2x = −13x.",
+      "",
+      "That gives 10x − 3x = 7x.",
+      "That gives −10x + 3x = −7x."
+     ]
+    },
+    {
+     "id": "A1-6",
+     "type": "mcq",
+     "skill": "Rational expressions",
+     "topic": "Rational expressions",
+     "stem": "Simplify (x² − x − 6)/(x² − 9).",
+     "options": [
+      "(x − 2)/(x − 3)",
+      "(x + 2)/(x + 3)",
+      "(x + 2)/(x − 3)",
+      "(−x − 6)/(−9)"
+     ],
+     "ans": 1,
+     "exp": "(x − 3)(x + 2)/((x − 3)(x + 3)) = (x + 2)/(x + 3), x ≠ ±3.",
+     "why": [
+      "x² − x − 6 = (x − 3)(x + 2); the x − 3 cancels.",
+      "",
+      "The bottom is (x − 3)(x + 3); after cancelling, x + 3 is left.",
+      "Factor first; you can't cancel x² terms."
+     ]
+    },
+    {
+     "id": "A1-7",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Simplify 3√20 − √45.",
+     "options": [
+      "3√5",
+      "2√25",
+      "9√5",
+      "√5"
+     ],
+     "ans": 0,
+     "exp": "6√5 − 3√5 = 3√5.",
+     "why": [
+      "",
+      "√a − √b isn't √(a − b). Simplify each first.",
+      "3√20 = 3·2√5 = 6√5; √45 = 3√5; 6 − 3 = 3.",
+      "3√20 = 6√5, not 4√5."
+     ]
+    },
+    {
+     "id": "A1-8",
+     "type": "mcq",
+     "skill": "Rational exponents",
+     "topic": "Rational exponents",
+     "stem": "Evaluate (−8)²ᐟ³.",
+     "options": [
+      "−4",
+      "4",
+      "Not a real number",
+      "16/3"
+     ],
+     "ans": 1,
+     "exp": "∛(−8) = −2; (−2)² = 4.",
+     "why": [
+      "Cube root first: ∛(−8) = −2, and (−2)² = +4.",
+      "",
+      "Odd roots of negatives are real: ∛(−8) = −2.",
+      "The exponent means a root and a power, not multiplication."
+     ]
+    },
+    {
+     "id": "A1-9",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify (2 − i)².",
+     "options": [
+      "4 + 1 = 5",
+      "5 − 4i",
+      "3 + 4i",
+      "3 − 4i"
+     ],
+     "ans": 3,
+     "exp": "4 − 4i + i² = 4 − 4i − 1 = 3 − 4i.",
+     "why": [
+      "(a − b)² = a² − 2ab + b², and i² = −1: 4 − 4i − 1.",
+      "(−i)² = i² = −1, so 4 − 1 = 3.",
+      "The middle term is −2(2)(i) = −4i.",
+      ""
+     ]
+    },
+    {
+     "id": "A1-10",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify i¹⁵ + i²⁰.",
+     "options": [
+      "1 − i",
+      "−1 + i",
+      "i + 1",
+      "0"
+     ],
+     "ans": 0,
+     "exp": "i¹⁵ = i³ = −i; i²⁰ = i⁰ = 1. Sum 1 − i.",
+     "why": [
+      "",
+      "i¹⁵: 15 = 12 + 3, so −i. i²⁰ = 1.",
+      "i¹⁵ = i³ = −i, not i.",
+      "i¹⁵ = −i and i²⁰ = 1; they don't cancel."
+     ]
+    },
+    {
+     "id": "A1-11",
+     "type": "mcq",
+     "skill": "Quadratics",
+     "topic": "Quadratics",
+     "stem": "Solve x² + 4x + 13 = 0.",
+     "options": [
+      "x = −2 ± 3",
+      "x = 2 ± 3i",
+      "x = −2 ± 3i",
+      "x = −4 ± 6i"
+     ],
+     "ans": 2,
+     "exp": "x = (−4 ± √(−36))/2 = (−4 ± 6i)/2 = −2 ± 3i.",
+     "why": [
+      "b² − 4ac = 16 − 52 = −36, so √(−36) = 6i.",
+      "−b/(2a) = −4/2 = −2.",
+      "",
+      "Divide everything by 2a = 2."
+     ]
+    },
+    {
+     "id": "A1-12",
+     "type": "mcq",
+     "skill": "Radical equations",
+     "topic": "Radical equations",
+     "stem": "Solve √(x + 7) = x − 5.",
+     "options": [
+      "x = 2",
+      "x = 9",
+      "x = 9 or x = 2",
+      "x = 18"
+     ],
+     "ans": 1,
+     "exp": "x² − 11x + 18 = 0 → x = 9 or 2. √16 = 4 = 9 − 5 ✓. √9 = 3 ≠ −3 ✗.",
+     "why": [
+      "Check: √9 = 3 but 2 − 5 = −3. Extraneous.",
+      "",
+      "x = 2 fails the check.",
+      "Squaring gives x + 7 = x² − 10x + 25 → x² − 11x + 18 = 0 → 9 or 2."
+     ]
+    },
+    {
+     "id": "A1-13",
+     "type": "mcq",
+     "skill": "Rational equations",
+     "topic": "Rational equations",
+     "stem": "Solve x/(x − 3) − 3/(x − 3) = 2.",
+     "options": [
+      "x = 3 (it checks)",
+      "x = 9",
+      "x = −3",
+      "No solution"
+     ],
+     "ans": 3,
+     "exp": "x − 3 = 2x − 6 → x = 3, which is excluded. No solution.",
+     "why": [
+      "x = 3 makes the denominator 0: it's excluded.",
+      "Multiply by x − 3: x − 3 = 2(x − 3) → x = 3.",
+      "Clearing gives x − 3 = 2x − 6 → x = 3.",
+      ""
+     ]
+    },
+    {
+     "id": "A1-14",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve |5 − x| < 2.",
+     "options": [
+      "3 < x < 7",
+      "x < 3 or x > 7",
+      "−7 < x < −3",
+      "x < 7"
+     ],
+     "ans": 0,
+     "exp": "−2 < 5 − x < 2 → −7 < −x < −3 → 7 > x > 3.",
+     "why": [
+      "",
+      "< means within: one piece between.",
+      "−2 < 5 − x < 2 → −7 < −x < −3 → flip: 3 < x < 7.",
+      "There's also x > 3."
+     ]
+    },
+    {
+     "id": "A1-15",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Which interval is the solution of −2(x − 1) > 8?",
+     "options": [
+      "(−3, ∞)",
+      "(−∞, −3]",
+      "(5, ∞)",
+      "(−∞, −3)"
+     ],
+     "ans": 3,
+     "exp": "x − 1 < −4 → x < −3.",
+     "why": [
+      "Dividing by −2 flips: x − 1 < −4, so x < −3.",
+      "> is strict: −3 is not included.",
+      "x − 1 < −4 gives x < −3.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show your work",
+   "mode": "practice",
+   "tips": [
+    "Write every step on paper, as you would on the test, then open the worked solution and mark yourself.",
+    "Parts with a single number or short answer check themselves when you type it."
+   ],
+   "questions": [
+    {
+     "id": "W1",
+     "type": "frq",
+     "topic": "Exponents",
+     "title": "Exponents",
+     "stem": "Simplify. Use only positive exponents.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(2x³y⁻¹)⁻²",
+       "model": "Each factor to the −2: 2⁻² x⁻⁶ y² = y²/(4x⁶)."
+      },
+      {
+       "k": "b",
+       "prompt": "(5a²b)⁰ + 2⁻³",
+       "model": "Anything (nonzero) to the 0 is 1; 2⁻³ = 1/8. Total 9/8.",
+       "accept": [
+        "9/8",
+        "1.125"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "type": "frq",
+     "topic": "Factoring",
+     "title": "Factoring",
+     "stem": "Factor completely.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "x⁴ − 81",
+       "model": "Difference of squares twice: (x² − 9)(x² + 9) = (x − 3)(x + 3)(x² + 9). x² + 9 is prime."
+      },
+      {
+       "k": "b",
+       "prompt": "64x³ − 27",
+       "model": "a = 4x, b = 3: (4x − 3)(16x² + 12x + 9)."
+      },
+      {
+       "k": "c",
+       "prompt": "x³ + 3x² − 4x − 12",
+       "model": "Grouping: x²(x + 3) − 4(x + 3) = (x + 3)(x² − 4) = (x + 3)(x − 2)(x + 2)."
+      }
+     ]
+    },
+    {
+     "id": "W3",
+     "type": "frq",
+     "topic": "Rational expressions",
+     "title": "Rational expressions",
+     "stem": "Simplify and state the excluded values.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(x² − 2x)/(x² − 4) ÷ x/(x + 2)",
+       "model": "Flip and factor: x(x − 2)/((x − 2)(x + 2)) · (x + 2)/x = 1. Excluded: x ≠ 2, −2, 0."
+      },
+      {
+       "k": "b",
+       "prompt": "1/(x − 1) + 2/(x² − 1)",
+       "model": "LCD (x − 1)(x + 1): (x + 1 + 2)/((x − 1)(x + 1)) = (x + 3)/((x − 1)(x + 1)), x ≠ ±1."
+      }
+     ]
+    },
+    {
+     "id": "W4",
+     "type": "frq",
+     "topic": "Radicals",
+     "title": "Radicals",
+     "stem": "Simplify.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "√(75x⁵) (x ≥ 0)",
+       "model": "√(25·3·x⁴·x) = 5x²√(3x)."
+      },
+      {
+       "k": "b",
+       "prompt": "2/(√5 − √3)",
+       "model": "Multiply by the conjugate: 2(√5 + √3)/(5 − 3) = √5 + √3."
+      }
+     ]
+    },
+    {
+     "id": "W5",
+     "type": "frq",
+     "topic": "Complex numbers",
+     "title": "Complex numbers",
+     "stem": "Write in a + bi form.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(4 − 5i)(2 + 3i)",
+       "model": "8 + 12i − 10i − 15i² = 8 + 2i + 15 = 23 + 2i.",
+       "accept": [
+        "23+2i",
+        "23 + 2i"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "(5 + i)/(2 − 3i)",
+       "model": "Times (2 + 3i)/(2 + 3i): (10 + 15i + 2i + 3i²)/(4 + 9) = (7 + 17i)/13 = 7/13 + (17/13)i."
+      }
+     ]
+    },
+    {
+     "id": "W6",
+     "type": "frq",
+     "topic": "Quadratic equations",
+     "title": "Quadratic equations",
+     "stem": "Solve.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "6x² − x − 2 = 0 (factor)",
+       "model": "ac = −12: −4 and 3. 6x² − 4x + 3x − 2 = 2x(3x − 2) + (3x − 2) = (2x + 1)(3x − 2). x = −1/2 or 2/3."
+      },
+      {
+       "k": "b",
+       "prompt": "x² − 6x + 2 = 0 (complete the square)",
+       "model": "x² − 6x + 9 = 7 → (x − 3)² = 7 → x = 3 ± √7."
+      }
+     ]
+    },
+    {
+     "id": "W7",
+     "type": "frq",
+     "topic": "Radical and rational equations",
+     "title": "Radical and rational equations",
+     "stem": "Solve. Check for extraneous solutions.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "√(2x + 3) + 3 = x",
+       "model": "√(2x + 3) = x − 3 → 2x + 3 = x² − 6x + 9 → x² − 8x + 6 = 0 → x = 4 ± √10. Check: x = 4 + √10 ≈ 7.16 works; x = 4 − √10 ≈ 0.84 makes x − 3 negative, extraneous. x = 4 + √10."
+      },
+      {
+       "k": "b",
+       "prompt": "4/(x + 2) = 2x/(x + 2) − 1",
+       "model": "x ≠ −2. Multiply by x + 2: 4 = 2x − (x + 2) → 4 = x − 2 → x = 6. Check: 4/8 = 12/8 − 1 ✓.",
+       "accept": [
+        "6",
+        "x=6",
+        "x = 6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W8",
+     "type": "frq",
+     "topic": "Inequalities",
+     "title": "Inequalities",
+     "stem": "Solve; write the answer in interval notation.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "−3 ≤ (2x − 1)/3 < 5",
+       "model": "Multiply by 3: −9 ≤ 2x − 1 < 15 → −8 ≤ 2x < 16 → −4 ≤ x < 8. [−4, 8).",
+       "accept": [
+        "[-4,8)",
+        "[−4, 8)",
+        "[-4, 8)"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "2|x + 4| − 1 ≥ 7",
+       "model": "|x + 4| ≥ 4 → x + 4 ≤ −4 or x + 4 ≥ 4 → x ≤ −8 or x ≥ 0. (−∞, −8] ∪ [0, ∞)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit test practice",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, no notes, paper and a calculator.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "AM-1",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify (3a²b⁻³)⁻².",
+     "options": [
+      "9a⁴/b⁶",
+      "−9a⁴b⁶",
+      "b⁶/(9a⁴)",
+      "b⁶/(6a⁴)"
+     ],
+     "ans": 2,
+     "exp": "3⁻² a⁻⁴ b⁶ = b⁶/(9a⁴).",
+     "why": [
+      "A −2 power flips everything: 3⁻² = 1/9.",
+      "Negative exponents give reciprocals, not negatives.",
+      "",
+      "3² = 9, not 6."
+     ]
+    },
+    {
+     "id": "AM-2",
+     "type": "mcq",
+     "skill": "Factoring",
+     "topic": "Factoring",
+     "stem": "Factor 16x² − 24x + 9.",
+     "options": [
+      "(4x − 3)²",
+      "(4x + 3)²",
+      "(4x − 3)(4x + 3)",
+      "(8x − 3)²"
+     ],
+     "ans": 0,
+     "exp": "Perfect square: (4x)² − 2(4x)(3) + 3².",
+     "why": [
+      "",
+      "The middle term is negative.",
+      "That gives 16x² − 9 with no middle term.",
+      "√(16x²) = 4x."
+     ]
+    },
+    {
+     "id": "AM-3",
+     "type": "mcq",
+     "skill": "Rational expressions",
+     "topic": "Rational expressions",
+     "stem": "Simplify 2/x − 3/(x + 1).",
+     "options": [
+      "−1/(x(x + 1))",
+      "(5x + 2)/(x(x + 1))",
+      "(2 − x)/(x(x + 1))",
+      "(x + 2)/(x(x + 1))"
+     ],
+     "ans": 2,
+     "exp": "(2(x + 1) − 3x)/(x(x + 1)) = (2 − x)/(x(x + 1)).",
+     "why": [
+      "Multiply each numerator by the missing factor first.",
+      "2(x + 1) − 3x = 2x + 2 − 3x = −x + 2.",
+      "",
+      "2x − 3x = −x, not +x."
+     ]
+    },
+    {
+     "id": "AM-4",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Rationalize 3/(2 + √5).",
+     "options": [
+      "−6 + 3√5",
+      "6 − 3√5",
+      "(6 − 3√5)/9",
+      "3/7"
+     ],
+     "ans": 0,
+     "exp": "3(2 − √5)/(4 − 5) = −(6 − 3√5) = −6 + 3√5.",
+     "why": [
+      "",
+      "Denominator 4 − 5 = −1 flips the signs.",
+      "(2 + √5)(2 − √5) = 4 − 5 = −1.",
+      "Multiply by the conjugate; don't square parts."
+     ]
+    },
+    {
+     "id": "AM-5",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify (3 + 2i)(3 − 2i) + i².",
+     "options": [
+      "14",
+      "12",
+      "13",
+      "5 + i²"
+     ],
+     "ans": 1,
+     "exp": "13 + (−1) = 12.",
+     "why": [
+      "(3 + 2i)(3 − 2i) = 13, plus i² = −1.",
+      "",
+      "Add i² = −1 too.",
+      "9 − 4i² = 9 + 4 = 13."
+     ]
+    },
+    {
+     "id": "AM-6",
+     "type": "mcq",
+     "skill": "Quadratics",
+     "topic": "Quadratics",
+     "stem": "Which describes the solutions of 3x² − 2x + 4 = 0?",
+     "options": [
+      "Two real solutions",
+      "Two complex solutions",
+      "One real solution",
+      "Two real, rational solutions"
+     ],
+     "ans": 1,
+     "exp": "b² − 4ac = 4 − 48 = −44 < 0.",
+     "why": [
+      "Discriminant 4 − 48 = −44 < 0.",
+      "",
+      "That needs a discriminant of 0.",
+      "The discriminant is negative."
+     ]
+    },
+    {
+     "id": "AM-7",
+     "type": "mcq",
+     "skill": "Rational equations",
+     "topic": "Rational equations",
+     "stem": "Solve 3/(x − 1) = 2/(x + 2).",
+     "options": [
+      "x = 8",
+      "x = −4",
+      "x = 1",
+      "x = −8"
+     ],
+     "ans": 3,
+     "exp": "3x + 6 = 2x − 2 → x = −8. Check: 3/(−9) = −1/3, 2/(−6) = −1/3 ✓.",
+     "why": [
+      "Cross-multiply: 3(x + 2) = 2(x − 1) → 3x + 6 = 2x − 2.",
+      "3x + 6 = 2x − 2 → x = −8.",
+      "x = 1 is excluded.",
+      ""
+     ]
+    },
+    {
+     "id": "AM-8",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve −4 < 2 − 3x ≤ 8.",
+     "options": [
+      "−2 < x ≤ 2",
+      "−2 ≤ x < 2",
+      "2 < x ≤ −2",
+      "x < −2 or x ≥ 2"
+     ],
+     "ans": 1,
+     "exp": "−6 < −3x ≤ 6 → 2 > x ≥ −2.",
+     "why": [
+      "Dividing by −3 flips: the ≤ and < swap ends.",
+      "",
+      "Write it in order from smallest.",
+      "An \"and\" inequality is one piece."
+     ]
+    },
+    {
+     "id": "AM-9",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Evaluate 81⁻³ᐟ⁴.",
+     "options": [
+      "27",
+      "−27",
+      "1/12",
+      "1/27"
+     ],
+     "ans": 3,
+     "exp": "⁴√81 = 3; 3³ = 27; reciprocal 1/27.",
+     "why": [
+      "Negative exponent: reciprocal.",
+      "Negative exponents don't make negatives.",
+      "⁴√81 = 3, 3³ = 27.",
+      ""
+     ]
+    },
+    {
+     "id": "AM-10",
+     "type": "mcq",
+     "skill": "Absolute value",
+     "topic": "Absolute value",
+     "stem": "Solve |2x + 5| = 3x.",
+     "options": [
+      "x = 5",
+      "x = 5 or x = −1",
+      "x = −1",
+      "x = 1"
+     ],
+     "ans": 0,
+     "exp": "x = 5 ✓ (15 = 15). x = −1 ✗ (3 ≠ −3).",
+     "why": [
+      "",
+      "x = −1 gives |3| = −3, false. Check both.",
+      "3x = −3 is negative; an absolute value can't equal it.",
+      "2x + 5 = 3x gives x = 5; 2x + 5 = −3x gives x = −1."
+     ]
+    }
+   ]
+  }
+ ]
+}

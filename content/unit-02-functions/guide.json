@@ -1,0 +1,280 @@
+{
+ "flows": [
+  {
+   "id": "W1",
+   "deck": 1,
+   "title": "Finding the domain",
+   "steps": [
+    "Start with all real numbers",
+    "Denominator? Set it ≠ 0 and remove those x",
+    "Even root? Set the inside ≥ 0",
+    "Both? Apply both rules",
+    "Write it in interval notation"
+   ]
+  },
+  {
+   "id": "W2",
+   "deck": 1,
+   "title": "Worked example: describe f(x) = x² − 4x + 3",
+   "steps": [
+    "Zeros: (x − 1)(x − 3) = 0 → x = 1, 3",
+    "y-intercept: f(0) = 3",
+    "Vertex x = −b/(2a) = 2; f(2) = −1 → relative min (2, −1)",
+    "Decreasing (−∞, 2), increasing (2, ∞)",
+    "Domain (−∞, ∞); range [−1, ∞)"
+   ]
+  },
+  {
+   "id": "W3",
+   "deck": 2,
+   "title": "Classifying a discontinuity in a fraction",
+   "steps": [
+    "Factor the top and bottom",
+    "Find the x-values that make the bottom 0",
+    "Factor cancels → removable (hole); plug x into the simplified form for the hole's y",
+    "Factor doesn't cancel → infinite (vertical asymptote)",
+    "Piecewise pieces meeting at different heights → jump"
+   ]
+  },
+  {
+   "id": "W4",
+   "deck": 2,
+   "title": "Even, odd or neither: f(x) = x⁵ − 2x³",
+   "steps": [
+    "Plug in −x: (−x)⁵ − 2(−x)³",
+    "= −x⁵ + 2x³",
+    "Compare with −f(x) = −x⁵ + 2x³",
+    "Equal → odd (origin symmetry)"
+   ]
+  },
+  {
+   "id": "W5",
+   "deck": 3,
+   "title": "Worked example: graph g(x) = −2√(x + 3) + 1",
+   "steps": [
+    "Parent √x, key points (0, 0), (1, 1), (4, 2)",
+    "Left 3: (−3, 0), (−2, 1), (1, 2)",
+    "Stretch by 2 and flip: (−3, 0), (−2, −2), (1, −4)",
+    "Up 1: (−3, 1), (−2, −1), (1, −3)",
+    "Domain [−3, ∞); range (−∞, 1]"
+   ]
+  },
+  {
+   "id": "W6",
+   "deck": 4,
+   "title": "Worked example: inverse of f(x) = ∛(x − 2) + 5",
+   "steps": [
+    "y = ∛(x − 2) + 5",
+    "Swap: x = ∛(y − 2) + 5",
+    "x − 5 = ∛(y − 2)",
+    "Cube: (x − 5)³ = y − 2",
+    "f⁻¹(x) = (x − 5)³ + 2"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "The parent functions",
+   "deck": 3,
+   "rows": [
+    [
+     "Parent",
+     "Shape",
+     "Domain",
+     "Range"
+    ],
+    [
+     "x",
+     "line",
+     "all reals",
+     "all reals"
+    ],
+    [
+     "|x|",
+     "V",
+     "all reals",
+     "[0, ∞)"
+    ],
+    [
+     "x²",
+     "U (parabola)",
+     "all reals",
+     "[0, ∞)"
+    ],
+    [
+     "x³",
+     "S curve",
+     "all reals",
+     "all reals"
+    ],
+    [
+     "√x",
+     "half parabola, right",
+     "[0, ∞)",
+     "[0, ∞)"
+    ],
+    [
+     "∛x",
+     "sideways S",
+     "all reals",
+     "all reals"
+    ],
+    [
+     "1/x",
+     "two branches",
+     "x ≠ 0",
+     "y ≠ 0"
+    ],
+    [
+     "⟦x⟧",
+     "staircase",
+     "all reals",
+     "integers"
+    ]
+   ]
+  },
+  {
+   "title": "Transformations of y = f(x)",
+   "deck": 3,
+   "rows": [
+    [
+     "Change",
+     "Effect"
+    ],
+    [
+     "f(x) + k",
+     "up k (down if k < 0)"
+    ],
+    [
+     "f(x − h)",
+     "right h (left if h < 0)"
+    ],
+    [
+     "−f(x)",
+     "reflect across the x-axis"
+    ],
+    [
+     "f(−x)",
+     "reflect across the y-axis"
+    ],
+    [
+     "a·f(x), |a| > 1",
+     "vertical stretch by a"
+    ],
+    [
+     "a·f(x), 0 < |a| < 1",
+     "vertical compression by a"
+    ],
+    [
+     "f(bx), |b| > 1",
+     "horizontal compression by 1/b"
+    ],
+    [
+     "f(bx), 0 < |b| < 1",
+     "horizontal stretch by 1/b"
+    ]
+   ]
+  },
+  {
+   "title": "Discontinuities",
+   "deck": 2,
+   "rows": [
+    [
+     "Type",
+     "Looks like",
+     "Comes from"
+    ],
+    [
+     "Removable",
+     "a hole",
+     "a factor that cancels"
+    ],
+    [
+     "Jump",
+     "a step",
+     "pieces meeting at different heights"
+    ],
+    [
+     "Infinite",
+     "a vertical asymptote",
+     "a denominator factor that doesn't cancel"
+    ]
+   ]
+  },
+  {
+   "title": "End behavior of polynomials",
+   "deck": 2,
+   "rows": [
+    [
+     "Leading term",
+     "Left end",
+     "Right end"
+    ],
+    [
+     "Even degree, a > 0",
+     "up",
+     "up"
+    ],
+    [
+     "Even degree, a < 0",
+     "down",
+     "down"
+    ],
+    [
+     "Odd degree, a > 0",
+     "down",
+     "up"
+    ],
+    [
+     "Odd degree, a < 0",
+     "up",
+     "down"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Functions",
+   "kind": "list",
+   "items": [
+    "Function: each x has one y (vertical line test)",
+    "Domain: no 0 denominators, no negatives under even roots",
+    "Zeros: solve f(x) = 0; y-intercept: f(0)",
+    "Average rate of change: (f(b) − f(a))/(b − a)"
+   ]
+  },
+  {
+   "title": "Symmetry and ends",
+   "kind": "list",
+   "items": [
+    "Even: f(−x) = f(x), y-axis symmetry",
+    "Odd: f(−x) = −f(x), origin symmetry",
+    "Polynomial ends follow the leading term",
+    "Even degree: ends match; odd degree: ends opposite"
+   ]
+  },
+  {
+   "title": "Transformations",
+   "kind": "list",
+   "items": [
+    "g(x) = a·f(b(x − h)) + k",
+    "h: right (x − h), left (x + h)",
+    "k: up or down",
+    "a: vertical stretch/compress; negative flips over x-axis",
+    "b: horizontal compress by 1/b; negative flips over y-axis"
+   ]
+  },
+  {
+   "title": "Composition and inverses",
+   "kind": "list",
+   "items": [
+    "(f ∘ g)(x) = f(g(x)): inside first",
+    "Inverse: swap x and y, solve for y",
+    "f⁻¹ is not 1/f",
+    "Inverses reflect across y = x; check f(g(x)) = g(f(x)) = x",
+    "Horizontal line test: one-to-one ⇔ the inverse is a function"
+   ]
+  }
+ ]
+}

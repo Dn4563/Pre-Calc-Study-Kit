@@ -1,0 +1,1367 @@
+{
+ "Product rule": [
+  {
+   "q": "Simplify 2x⁵ · 3x².",
+   "right": "6x⁷",
+   "wrong": [
+    [
+     "5x⁷",
+     "Multiply the coefficients (2·3 = 6); don't add them."
+    ],
+    [
+     "6x¹⁰",
+     "Add exponents when multiplying (5 + 2 = 7); multiplying them is the power rule."
+    ],
+    [
+     "5x¹⁰",
+     "Two mistakes: coefficients get multiplied and exponents get added."
+    ]
+   ],
+   "exp": "Coefficients multiply: 2·3 = 6. Same base x: add exponents, 5 + 2 = 7. Answer 6x⁷."
+  }
+ ],
+ "Quotient rule": [
+  {
+   "q": "Simplify 12y⁹ / (4y³).",
+   "right": "3y⁶",
+   "wrong": [
+    [
+     "3y³",
+     "Subtract exponents (9 − 3 = 6); dividing them gives 3, which is wrong."
+    ],
+    [
+     "8y⁶",
+     "Divide the coefficients (12 ÷ 4 = 3); don't subtract them."
+    ],
+    [
+     "3y¹²",
+     "Dividing powers subtracts exponents; it doesn't add them."
+    ]
+   ],
+   "exp": "12 ÷ 4 = 3. Same base y: 9 − 3 = 6. Answer 3y⁶."
+  }
+ ],
+ "Power of a power": [
+  {
+   "q": "Simplify (y⁴)³.",
+   "right": "y¹²",
+   "wrong": [
+    [
+     "y⁷",
+     "That adds the exponents. A power of a power multiplies: 4·3 = 12."
+    ],
+    [
+     "y⁶⁴",
+     "That raises 4 to the 3rd power. Multiply 4·3 instead."
+    ],
+    [
+     "3y⁴",
+     "The 3 is an exponent on the whole power, not a coefficient."
+    ]
+   ],
+   "exp": "Three groups of y⁴ is 4 + 4 + 4 = 12 copies of y: y¹²."
+  }
+ ],
+ "Power of a product": [
+  {
+   "q": "Simplify (−3x²y)².",
+   "right": "9x⁴y²",
+   "wrong": [
+    [
+     "−9x⁴y²",
+     "(−3)² = (−3)(−3) = +9. An even power of a negative is positive."
+    ],
+    [
+     "−3x⁴y²",
+     "The 2 applies to the −3 too: (−3)² = 9."
+    ],
+    [
+     "9x⁴y",
+     "The exponent goes to every factor, y included: y²."
+    ]
+   ],
+   "exp": "Every factor gets the power: (−3)² = 9, (x²)² = x⁴, y². Answer 9x⁴y²."
+  }
+ ],
+ "Power of a quotient": [
+  {
+   "q": "Simplify (2a/b³)³.",
+   "right": "8a³/b⁹",
+   "wrong": [
+    [
+     "2a³/b⁹",
+     "The coefficient 2 is cubed too: 2³ = 8."
+    ],
+    [
+     "8a³/b⁶",
+     "Power of a power multiplies: (b³)³ = b⁹, not b⁶."
+    ],
+    [
+     "6a³/b⁹",
+     "2³ means 2·2·2 = 8, not 2·3."
+    ]
+   ],
+   "exp": "Top: (2a)³ = 8a³. Bottom: (b³)³ = b⁹. Answer 8a³/b⁹."
+  }
+ ],
+ "Zero exponent": [
+  {
+   "q": "Simplify 4x⁰ + (4x)⁰.",
+   "right": "5",
+   "wrong": [
+    [
+     "2",
+     "Only (4x)⁰ is 1. In 4x⁰ the exponent is on x alone, so it's 4·1 = 4."
+    ],
+    [
+     "8",
+     "(4x)⁰ is 1, not 4: the whole product is to the 0 power."
+    ],
+    [
+     "0",
+     "A zero exponent gives 1, not 0."
+    ]
+   ],
+   "exp": "4x⁰ = 4·1 = 4, and (4x)⁰ = 1. Total 5."
+  }
+ ],
+ "Negative exponent": [
+  {
+   "q": "Write 3x⁻² with only positive exponents.",
+   "right": "3/x²",
+   "wrong": [
+    [
+     "1/(3x²)",
+     "The −2 is only on x. The 3 stays on top."
+    ],
+    [
+     "−3x²",
+     "A negative exponent means reciprocal, not a negative number."
+    ],
+    [
+     "1/(9x²)",
+     "Only x moves to the bottom; the 3 isn't squared."
+    ]
+   ],
+   "exp": "Only x has the negative exponent, so only x moves down: 3x⁻² = 3/x²."
+  }
+ ],
+ "Like terms": [
+  {
+   "q": "Simplify 4x² − 3x + 2x² + 7x.",
+   "right": "6x² + 4x",
+   "wrong": [
+    [
+     "10x³",
+     "x² and x are not like terms, and adding never changes exponents."
+    ],
+    [
+     "6x⁴ + 4x²",
+     "Adding like terms keeps the exponent; only the coefficients add."
+    ],
+    [
+     "6x² − 10x",
+     "−3x + 7x = +4x."
+    ]
+   ],
+   "exp": "x² terms: 4 + 2 = 6. x terms: −3 + 7 = 4. Answer 6x² + 4x."
+  }
+ ],
+ "Simplifying with several rules": [
+  {
+   "q": "Simplify (x²y⁻³)⁻² with positive exponents.",
+   "right": "y⁶/x⁴",
+   "wrong": [
+    [
+     "x⁴/y⁶",
+     "Multiply each exponent by −2: x⁻⁴ and y⁶. The x goes to the bottom."
+    ],
+    [
+     "x⁴y⁶",
+     "x²˙⁻² = x⁻⁴, which moves to the denominator."
+    ],
+    [
+     "1/(x⁴y⁶)",
+     "(y⁻³)⁻² = y⁶ stays on top."
+    ]
+   ],
+   "exp": "(x²)⁻² = x⁻⁴ and (y⁻³)⁻² = y⁶. So x⁻⁴y⁶ = y⁶/x⁴."
+  }
+ ],
+ "Polynomial": [
+  {
+   "q": "Which is a polynomial?",
+   "right": "5x³ − x/2 + 1",
+   "wrong": [
+    [
+     "4x⁻² + x + 10",
+     "x⁻² = 1/x² puts a variable in a denominator."
+    ],
+    [
+     "√x + 3",
+     "√x = x¹ᐟ² is a fractional exponent."
+    ],
+    [
+     "3/x − 2",
+     "x in a denominator is a negative exponent."
+    ]
+   ],
+   "exp": "x/2 is just (1/2)·x, a fine coefficient. The others have negative or fractional powers of x."
+  }
+ ],
+ "Degree of a polynomial": [
+  {
+   "q": "What is the degree of 3x²y⁴ − 7x⁵ + 2?",
+   "right": "6",
+   "wrong": [
+    [
+     "5",
+     "The term 3x²y⁴ has degree 2 + 4 = 6, which beats 5."
+    ],
+    [
+     "4",
+     "Add the exponents in a term: x²y⁴ has degree 6."
+    ],
+    [
+     "8",
+     "Don't add across different terms."
+    ]
+   ],
+   "exp": "Term degrees: 6, 5 and 0. The highest is 6."
+  }
+ ],
+ "Distributive property": [
+  {
+   "q": "Expand −3x(2x² − x + 4).",
+   "right": "−6x³ + 3x² − 12x",
+   "wrong": [
+    [
+     "−6x³ − 3x² − 12x",
+     "−3x times −x is +3x²: a negative times a negative."
+    ],
+    [
+     "−6x² + 3x − 12",
+     "x times x² is x³: multiply the x's too."
+    ],
+    [
+     "−6x³ + 3x² + 4",
+     "The −3x multiplies the 4 too."
+    ]
+   ],
+   "exp": "−3x·2x² = −6x³, −3x·(−x) = +3x², −3x·4 = −12x."
+  }
+ ],
+ "Multiplying two binomials (FOIL)": [
+  {
+   "q": "Multiply (2x − 3)(x + 4).",
+   "right": "2x² + 5x − 12",
+   "wrong": [
+    [
+     "2x² − 12",
+     "You skipped the Outer and Inner terms: 8x − 3x = 5x."
+    ],
+    [
+     "2x² + 11x − 12",
+     "Inner is −3·x = −3x, so 8x − 3x = 5x."
+    ],
+    [
+     "2x² + 5x + 12",
+     "Last: −3·4 = −12."
+    ]
+   ],
+   "exp": "F 2x², O 8x, I −3x, L −12. Middle: 8x − 3x = 5x."
+  }
+ ],
+ "Squaring a binomial": [
+  {
+   "q": "Expand (3x − 2)².",
+   "right": "9x² − 12x + 4",
+   "wrong": [
+    [
+     "9x² + 4",
+     "Squaring a binomial has a middle term: 2·(3x)(−2) = −12x."
+    ],
+    [
+     "9x² − 12x − 4",
+     "The last term is (−2)² = +4."
+    ],
+    [
+     "3x² − 12x + 4",
+     "(3x)² = 9x²: square the 3 too."
+    ]
+   ],
+   "exp": "a = 3x, b = −2: a² = 9x², 2ab = −12x, b² = 4."
+  }
+ ],
+ "Multiplying polynomials": [
+  {
+   "q": "Multiply (x − 2)(x² + 3x − 1).",
+   "right": "x³ + x² − 7x + 2",
+   "wrong": [
+    [
+     "x³ + 3x² − x − 2",
+     "You only multiplied −2 by the last term. It multiplies all three."
+    ],
+    [
+     "x³ + x² − 5x + 2",
+     "x terms: −x − 6x = −7x."
+    ],
+    [
+     "x³ + 5x² − 7x + 2",
+     "x² terms: 3x² − 2x² = x²."
+    ]
+   ],
+   "exp": "x·(…) = x³ + 3x² − x. −2·(…) = −2x² − 6x + 2. Combine: x³ + x² − 7x + 2."
+  }
+ ],
+ "Greatest common factor (GCF)": [
+  {
+   "q": "Factor out the GCF: 8x⁴y − 12x²y³.",
+   "right": "4x²y(2x² − 3y²)",
+   "wrong": [
+    [
+     "4xy(2x³ − 3xy²)",
+     "Both terms have at least x², so take out x², not x."
+    ],
+    [
+     "2x²y(4x² − 6y²)",
+     "4 divides both 8 and 12; 2 is not the greatest."
+    ],
+    [
+     "4x²y³(2x² − 3)",
+     "The first term has only y¹, so take out y, not y³."
+    ]
+   ],
+   "exp": "GCF of 8 and 12 is 4; lowest powers are x² and y¹. 8x⁴y ÷ 4x²y = 2x²; 12x²y³ ÷ 4x²y = 3y²."
+  }
+ ],
+ "Factoring by grouping": [
+  {
+   "q": "Factor x³ − 5x² − 4x + 20.",
+   "right": "(x − 5)(x − 2)(x + 2)",
+   "wrong": [
+    [
+     "(x − 5)(x² + 4)",
+     "From the second pair take out −4: −4(x − 5). Then x² − 4 still factors."
+    ],
+    [
+     "(x − 5)(x − 4)",
+     "Grouping gives x²(x − 5) − 4(x − 5) = (x − 5)(x² − 4)."
+    ],
+    [
+     "(x + 5)(x − 2)(x + 2)",
+     "The common binomial is x − 5."
+    ]
+   ],
+   "exp": "x²(x − 5) − 4(x − 5) = (x − 5)(x² − 4) = (x − 5)(x − 2)(x + 2)."
+  }
+ ],
+ "Factoring x² + bx + c": [
+  {
+   "q": "Factor x² − x − 20.",
+   "right": "(x − 5)(x + 4)",
+   "wrong": [
+    [
+     "(x + 5)(x − 4)",
+     "That expands to x² + x − 20; the middle sign is wrong."
+    ],
+    [
+     "(x − 10)(x + 2)",
+     "−10·2 = −20 but −10 + 2 = −8, not −1."
+    ],
+    [
+     "(x − 5)(x − 4)",
+     "That gives +20; c is −20, so the signs differ."
+    ]
+   ],
+   "exp": "Need product −20 and sum −1: −5 and 4."
+  }
+ ],
+ "Factoring ax² + bx + c (ac method)": [
+  {
+   "q": "Factor 3x² − 10x − 8.",
+   "right": "(3x + 2)(x − 4)",
+   "wrong": [
+    [
+     "(3x − 2)(x + 4)",
+     "That expands to 3x² + 10x − 8: the middle sign is flipped."
+    ],
+    [
+     "(3x + 4)(x − 2)",
+     "That gives −6x + 4x = −2x, not −10x."
+    ],
+    [
+     "(3x − 4)(x + 2)",
+     "That gives 6x − 4x = +2x."
+    ]
+   ],
+   "exp": "ac = −24; −12 and 2 add to −10. 3x² − 12x + 2x − 8 = 3x(x − 4) + 2(x − 4) = (3x + 2)(x − 4)."
+  }
+ ],
+ "Perfect square trinomial": [
+  {
+   "q": "Factor 4x² + 12x + 9.",
+   "right": "(2x + 3)²",
+   "wrong": [
+    [
+     "(4x + 3)²",
+     "√(4x²) = 2x, not 4x."
+    ],
+    [
+     "(2x + 9)²",
+     "√9 = 3; (2x + 9)² would end in 81."
+    ],
+    [
+     "(2x − 3)²",
+     "The middle term is +12x, so the sign is +."
+    ]
+   ],
+   "exp": "√(4x²) = 2x, √9 = 3, and 2·2x·3 = 12x matches. So (2x + 3)²."
+  }
+ ],
+ "Difference of squares": [
+  {
+   "q": "Factor 9x² − 16y².",
+   "right": "(3x − 4y)(3x + 4y)",
+   "wrong": [
+    [
+     "(3x − 4y)²",
+     "That squares to 9x² − 24xy + 16y², which has a middle term."
+    ],
+    [
+     "(9x − 16y)(9x + 16y)",
+     "Take square roots first: √(9x²) = 3x, √(16y²) = 4y."
+    ],
+    [
+     "(3x + 4y)²",
+     "A difference of squares has one + and one − factor."
+    ]
+   ],
+   "exp": "a = 3x, b = 4y: (3x − 4y)(3x + 4y)."
+  }
+ ],
+ "Sum of squares": [
+  {
+   "q": "Which one cannot be factored over the real numbers?",
+   "right": "x² + 25",
+   "wrong": [
+    [
+     "x² − 25",
+     "That's a difference of squares: (x − 5)(x + 5)."
+    ],
+    [
+     "x³ + 27",
+     "A sum of cubes does factor: (x + 3)(x² − 3x + 9)."
+    ],
+    [
+     "x² + 10x + 25",
+     "Perfect square: (x + 5)²."
+    ]
+   ],
+   "exp": "A sum of two squares is prime over the reals."
+  }
+ ],
+ "Sum of cubes": [
+  {
+   "q": "Factor 27x³ + 1.",
+   "right": "(3x + 1)(9x² − 3x + 1)",
+   "wrong": [
+    [
+     "(3x + 1)(9x² + 3x + 1)",
+     "The middle sign in the trinomial is Opposite: −3x."
+    ],
+    [
+     "(3x + 1)³",
+     "That would have x² and x terms when expanded."
+    ],
+    [
+     "(3x + 1)(9x² − 6x + 1)",
+     "The middle term is −ab = −3x, not −2ab."
+    ]
+   ],
+   "exp": "a = 3x, b = 1: (a + b)(a² − ab + b²) = (3x + 1)(9x² − 3x + 1)."
+  }
+ ],
+ "Difference of cubes": [
+  {
+   "q": "Factor 8x³ − 125.",
+   "right": "(2x − 5)(4x² + 10x + 25)",
+   "wrong": [
+    [
+     "(2x − 5)(4x² − 10x + 25)",
+     "In a difference of cubes the middle sign is Opposite: +10x."
+    ],
+    [
+     "(2x − 5)(4x² + 20x + 25)",
+     "The middle term is ab = 10x, not 2ab."
+    ],
+    [
+     "(2x + 5)(4x² − 10x + 25)",
+     "That is the sum-of-cubes pattern; this is a difference."
+    ]
+   ],
+   "exp": "a = 2x, b = 5: (2x − 5)(4x² + 10x + 25)."
+  }
+ ],
+ "Factoring completely": [
+  {
+   "q": "Factor completely: 3x³ − 12x.",
+   "right": "3x(x − 2)(x + 2)",
+   "wrong": [
+    [
+     "3x(x² − 4)",
+     "x² − 4 is a difference of squares and still factors."
+    ],
+    [
+     "3(x³ − 4x)",
+     "Every term also shares an x: take out 3x."
+    ],
+    [
+     "(3x² − 6x)(x + 2)",
+     "3x² − 6x still has the common factor 3x."
+    ]
+   ],
+   "exp": "GCF 3x: 3x(x² − 4) = 3x(x − 2)(x + 2)."
+  }
+ ],
+ "Excluded values": [
+  {
+   "q": "What values are excluded from (x − 2)/(x² − 5x + 6)?",
+   "right": "x ≠ 2 and x ≠ 3",
+   "wrong": [
+    [
+     "x ≠ 3 only",
+     "x − 2 cancels later, but x = 2 still makes the original denominator 0."
+    ],
+    [
+     "x ≠ −2 and x ≠ −3",
+     "Set x² − 5x + 6 = (x − 2)(x − 3) = 0: x = 2 or 3."
+    ],
+    [
+     "x ≠ 2 only",
+     "x = 3 also makes the denominator 0."
+    ]
+   ],
+   "exp": "x² − 5x + 6 = (x − 2)(x − 3) = 0 when x = 2 or x = 3."
+  }
+ ],
+ "Simplifying a rational expression": [
+  {
+   "q": "Simplify (x² + 5x)/(x² − 25).",
+   "right": "x/(x − 5)",
+   "wrong": [
+    [
+     "5x/(−25)",
+     "You cancelled terms (x² with x²), not factors. Factor first."
+    ],
+    [
+     "(x + 5)/(x − 5)",
+     "x² + 5x = x(x + 5), so the top leaves x, not x + 5."
+    ],
+    [
+     "1/(x − 5)",
+     "The x on top doesn't cancel; only x + 5 does."
+    ]
+   ],
+   "exp": "x(x + 5)/((x − 5)(x + 5)) = x/(x − 5), with x ≠ ±5."
+  }
+ ],
+ "Multiplying rational expressions": [
+  {
+   "q": "Simplify ((x² − 9)/(2x))·(4x²/(x + 3)).",
+   "right": "2x(x − 3)",
+   "wrong": [
+    [
+     "2x(x + 3)",
+     "x² − 9 = (x − 3)(x + 3); the x + 3 cancels, leaving x − 3."
+    ],
+    [
+     "(x − 3)/(2x)",
+     "4x²/(2x) = 2x lands on top, not the bottom."
+    ],
+    [
+     "2(x − 3)",
+     "4x² ÷ 2x = 2x, so an x is left."
+    ]
+   ],
+   "exp": "(x − 3)(x + 3)/(2x) · 4x²/(x + 3) = (x − 3)·2x."
+  }
+ ],
+ "Dividing rational expressions": [
+  {
+   "q": "Simplify ((x + 2)/x) ÷ ((x² − 4)/x²).",
+   "right": "x/(x − 2)",
+   "wrong": [
+    [
+     "(x − 2)/x",
+     "After flipping, x²/x leaves x on top and x − 2 on the bottom."
+    ],
+    [
+     "(x + 2)²/x³",
+     "Flip the second fraction before multiplying."
+    ],
+    [
+     "x(x − 2)",
+     "x² − 4 goes to the bottom after flipping."
+    ]
+   ],
+   "exp": "((x + 2)/x)·(x²/((x − 2)(x + 2))) = x/(x − 2)."
+  }
+ ],
+ "Least common denominator (LCD)": [
+  {
+   "q": "What is the LCD of 3/(x² − 4) and 1/(x² + 2x)?",
+   "right": "x(x − 2)(x + 2)",
+   "wrong": [
+    [
+     "(x² − 4)(x² + 2x)",
+     "That's a common denominator but repeats x + 2."
+    ],
+    [
+     "(x − 2)(x + 2)",
+     "The second denominator x(x + 2) also needs x."
+    ],
+    [
+     "x(x + 2)",
+     "The first denominator also needs x − 2."
+    ]
+   ],
+   "exp": "x² − 4 = (x − 2)(x + 2); x² + 2x = x(x + 2). Take each factor once: x(x − 2)(x + 2)."
+  }
+ ],
+ "Adding rational expressions": [
+  {
+   "q": "Simplify 3/(x − 1) − 2/(x + 1).",
+   "right": "(x + 5)/((x − 1)(x + 1))",
+   "wrong": [
+    [
+     "1/((x − 1)(x + 1))",
+     "You subtracted 3 − 2 without first multiplying by the missing factors."
+    ],
+    [
+     "(x + 1)/((x − 1)(x + 1))",
+     "−2(x − 1) = −2x + 2: the minus reaches both terms."
+    ],
+    [
+     "(5x + 1)/((x − 1)(x + 1))",
+     "3(x + 1) − 2(x − 1) = 3x + 3 − 2x + 2 = x + 5."
+    ]
+   ],
+   "exp": "3(x + 1) − 2(x − 1) = x + 5 over (x − 1)(x + 1)."
+  }
+ ],
+ "Complex fraction": [
+  {
+   "q": "Simplify (1/x − 1/2)/(x − 2).",
+   "right": "−1/(2x)",
+   "wrong": [
+    [
+     "1/(2x)",
+     "1/x − 1/2 = (2 − x)/(2x), and 2 − x = −(x − 2), so the answer is negative."
+    ],
+    [
+     "(2 − x)/(2x)",
+     "You still have to divide by x − 2."
+    ],
+    [
+     "−2x",
+     "Dividing by 2x puts it in the denominator."
+    ]
+   ],
+   "exp": "Top: (2 − x)/(2x) = −(x − 2)/(2x). Divide by (x − 2): −1/(2x)."
+  }
+ ],
+ "Product rule for radicals": [
+  {
+   "q": "Simplify √50x³ (x ≥ 0).",
+   "right": "5x√(2x)",
+   "wrong": [
+    [
+     "25x√(2x)",
+     "√25 = 5; the 25 comes out as its square root."
+    ],
+    [
+     "5x²√(2x)",
+     "x³ = x²·x; √(x²) = x, so only one x comes out."
+    ],
+    [
+     "5√(2x³)",
+     "x² is a perfect square and should come out as x."
+    ]
+   ],
+   "exp": "√(25·2·x²·x) = 5x√(2x)."
+  }
+ ],
+ "Quotient rule for radicals": [
+  {
+   "q": "Simplify √(18/49).",
+   "right": "3√2/7",
+   "wrong": [
+    [
+     "√18/49",
+     "Take the root of the bottom too: √49 = 7."
+    ],
+    [
+     "9√2/7",
+     "√18 = 3√2, not 9√2 (√9 = 3)."
+    ],
+    [
+     "3√2/49",
+     "√49 = 7."
+    ]
+   ],
+   "exp": "√18/√49 = 3√2/7."
+  }
+ ],
+ "Rationalizing a denominator": [
+  {
+   "q": "Rationalize 6/√3.",
+   "right": "2√3",
+   "wrong": [
+    [
+     "6√3",
+     "√3·√3 = 3 in the denominator, and 6/3 = 2."
+    ],
+    [
+     "6√3/9",
+     "√3·√3 = 3, not 9."
+    ],
+    [
+     "2/√3",
+     "Multiply top and bottom by √3 to clear it."
+    ]
+   ],
+   "exp": "(6/√3)(√3/√3) = 6√3/3 = 2√3."
+  }
+ ],
+ "Conjugate": [
+  {
+   "q": "Rationalize 4/(1 + √3).",
+   "right": "−2 + 2√3",
+   "wrong": [
+    [
+     "4/(1 + 3)",
+     "Multiply top and bottom by the conjugate 1 − √3; you can't square only part."
+    ],
+    [
+     "2 − 2√3",
+     "(1)² − (√3)² = 1 − 3 = −2, so the signs flip."
+    ],
+    [
+     "1 + √3",
+     "Denominator is −2, and 4(1 − √3)/(−2) = −2 + 2√3."
+    ]
+   ],
+   "exp": "4(1 − √3)/((1 + √3)(1 − √3)) = 4(1 − √3)/(1 − 3) = −2(1 − √3) = −2 + 2√3."
+  }
+ ],
+ "Adding radicals": [
+  {
+   "q": "Simplify √8 + 3√18 − √2.",
+   "right": "10√2",
+   "wrong": [
+    [
+     "3√24",
+     "√a + √b is not √(a + b). Simplify each to a multiple of √2."
+    ],
+    [
+     "12√2",
+     "3√18 = 3·3√2 = 9√2; then 2 + 9 − 1 = 10."
+    ],
+    [
+     "8√2",
+     "√8 = 2√2, not √2."
+    ]
+   ],
+   "exp": "√8 = 2√2, 3√18 = 9√2. 2 + 9 − 1 = 10, so 10√2."
+  }
+ ],
+ "Rational exponent": [
+  {
+   "q": "Evaluate 16³ᐟ⁴.",
+   "right": "8",
+   "wrong": [
+    [
+     "12",
+     "16³ᐟ⁴ isn't 16·3/4. Take the 4th root (2), then cube it."
+    ],
+    [
+     "64",
+     "Root first is easier: ⁴√16 = 2, and 2³ = 8."
+    ],
+    [
+     "1/8",
+     "That would be 16⁻³ᐟ⁴; the exponent here is positive."
+    ]
+   ],
+   "exp": "⁴√16 = 2, then 2³ = 8."
+  }
+ ],
+ "Negative rational exponent": [
+  {
+   "q": "Evaluate 32⁻³ᐟ⁵.",
+   "right": "1/8",
+   "wrong": [
+    [
+     "−8",
+     "A negative exponent means reciprocal, not a negative number."
+    ],
+    [
+     "8",
+     "The negative exponent puts it in a denominator: 1/8."
+    ],
+    [
+     "−1/8",
+     "The result is positive; only the position changes."
+    ]
+   ],
+   "exp": "⁵√32 = 2, 2³ = 8, reciprocal 1/8."
+  }
+ ],
+ "Radical to exponent form": [
+  {
+   "q": "Simplify ∛(x²)·√x as one power of x.",
+   "right": "x⁷ᐟ⁶",
+   "wrong": [
+    [
+     "x²ᐟ⁵",
+     "Add the exponents 2/3 + 1/2; don't add tops and bottoms separately."
+    ],
+    [
+     "x¹ᐟ³",
+     "Multiplying powers adds exponents: 2/3 + 1/2 = 7/6."
+    ],
+    [
+     "x¹ᐟ⁶",
+     "2/3 + 1/2 = 4/6 + 3/6 = 7/6."
+    ]
+   ],
+   "exp": "x²ᐟ³·x¹ᐟ² = x⁴ᐟ⁶⁺³ᐟ⁶ = x⁷ᐟ⁶."
+  }
+ ],
+ "Even roots of negatives": [
+  {
+   "q": "Which expression is a real number?",
+   "right": "∛(−64)",
+   "wrong": [
+    [
+     "√(−64)",
+     "No real number squared gives −64."
+    ],
+    [
+     "⁴√(−16)",
+     "An even root of a negative isn't real."
+    ],
+    [
+     "(−4)¹ᐟ²",
+     "This is √(−4), an even root of a negative."
+    ]
+   ],
+   "exp": "∛(−64) = −4 because (−4)³ = −64."
+  }
+ ],
+ "Imaginary unit i": [
+  {
+   "q": "Simplify √(−48).",
+   "right": "4i√3",
+   "wrong": [
+    [
+     "−4√3",
+     "√(−48) is imaginary: pull out i, not a minus sign."
+    ],
+    [
+     "4√(3i)",
+     "i comes out in front of the radical."
+    ],
+    [
+     "16i√3",
+     "√48 = √16·√3 = 4√3."
+    ]
+   ],
+   "exp": "√(−48) = i√48 = i·4√3."
+  }
+ ],
+ "Powers of i": [
+  {
+   "q": "Simplify i⁴².",
+   "right": "−1",
+   "wrong": [
+    [
+     "1",
+     "42 ÷ 4 leaves remainder 2, and i² = −1."
+    ],
+    [
+     "i",
+     "Remainder 2, not 1."
+    ],
+    [
+     "−i",
+     "Remainder 2 gives −1; remainder 3 gives −i."
+    ]
+   ],
+   "exp": "42 = 4·10 + 2, so i⁴² = i² = −1."
+  }
+ ],
+ "Multiplying square roots of negatives": [
+  {
+   "q": "Simplify √(−3)·√(−12).",
+   "right": "−6",
+   "wrong": [
+    [
+     "6",
+     "√(−3)·√(−12) = (i√3)(2i√3) = 6i² = −6. Write i first."
+    ],
+    [
+     "6i",
+     "i·i = i² = −1, a real number."
+    ],
+    [
+     "−6i",
+     "i² = −1, so no i is left."
+    ]
+   ],
+   "exp": "i√3 · 2i√3 = 2i²·3 = −6."
+  }
+ ],
+ "Adding complex numbers": [
+  {
+   "q": "Simplify (4 − 3i) − (−2 + 5i).",
+   "right": "6 − 8i",
+   "wrong": [
+    [
+     "2 + 2i",
+     "Subtract every part: 4 − (−2) = 6 and −3i − 5i = −8i."
+    ],
+    [
+     "6 + 2i",
+     "−3i − 5i = −8i."
+    ],
+    [
+     "2 − 8i",
+     "4 − (−2) = 6."
+    ]
+   ],
+   "exp": "Real: 4 + 2 = 6. Imaginary: −3 − 5 = −8."
+  }
+ ],
+ "Multiplying complex numbers": [
+  {
+   "q": "Multiply (3 − 2i)(1 + 4i).",
+   "right": "11 + 10i",
+   "wrong": [
+    [
+     "−5 + 10i",
+     "−8i² = +8, not −8: 3 + 8 = 11."
+    ],
+    [
+     "3 − 8i",
+     "You multiplied only first and last parts. FOIL all four."
+    ],
+    [
+     "11 + 14i",
+     "Middle terms: 12i − 2i = 10i."
+    ]
+   ],
+   "exp": "3 + 12i − 2i − 8i² = 3 + 10i + 8 = 11 + 10i."
+  }
+ ],
+ "Complex conjugate": [
+  {
+   "q": "What is (5 − 2i)(5 + 2i)?",
+   "right": "29",
+   "wrong": [
+    [
+     "21",
+     "−4i² = +4, so 25 + 4 = 29."
+    ],
+    [
+     "25 − 4i",
+     "The middle terms cancel and i² = −1, leaving a real number."
+    ],
+    [
+     "29 − 20i",
+     "The 10i and −10i cancel."
+    ]
+   ],
+   "exp": "a² + b² = 25 + 4 = 29."
+  }
+ ],
+ "Dividing complex numbers": [
+  {
+   "q": "Simplify (2 + 3i)/(1 − i).",
+   "right": "−1/2 + (5/2)i",
+   "wrong": [
+    [
+     "2 − 3i",
+     "You can't divide part by part; multiply by the conjugate 1 + i."
+    ],
+    [
+     "−1/2 − (5/2)i",
+     "Numerator: (2 + 3i)(1 + i) = 2 + 5i − 3 = −1 + 5i."
+    ],
+    [
+     "−1 + 5i",
+     "Divide by the denominator (1 − i)(1 + i) = 2."
+    ]
+   ],
+   "exp": "(2 + 3i)(1 + i) = −1 + 5i; (1 − i)(1 + i) = 2. So −1/2 + (5/2)i."
+  }
+ ],
+ "Solving a linear equation": [
+  {
+   "q": "Solve 5 − 2(x + 3) = 4x + 11.",
+   "right": "x = −2",
+   "wrong": [
+    [
+     "x = 2",
+     "−2(x + 3) = −2x − 6, so 5 − 6 − 2x = −1 − 2x. Then −6x = 12."
+    ],
+    [
+     "x = −1",
+     "−1 − 2x = 4x + 11 gives −12 = 6x, x = −2."
+    ],
+    [
+     "x = 7/3",
+     "Distribute the −2 to both terms in the parentheses."
+    ]
+   ],
+   "exp": "5 − 2x − 6 = 4x + 11 → −1 − 2x = 4x + 11 → −12 = 6x → x = −2."
+  }
+ ],
+ "Absolute value": [
+  {
+   "q": "Solve |x − 4| = 9.",
+   "right": "x = 13 or x = −5",
+   "wrong": [
+    [
+     "x = 13 only",
+     "x − 4 can also be −9, giving x = −5."
+    ],
+    [
+     "x = 5 or x = −13",
+     "Add 4 to both cases: 9 + 4 = 13 and −9 + 4 = −5."
+    ],
+    [
+     "x = ±9",
+     "Solve x − 4 = ±9, then add 4."
+    ]
+   ],
+   "exp": "x − 4 = 9 → x = 13; x − 4 = −9 → x = −5."
+  }
+ ],
+ "Solving an absolute value equation": [
+  {
+   "q": "Solve 3|2x − 1| + 8 = 2.",
+   "right": "No solution",
+   "wrong": [
+    [
+     "x = 1/2",
+     "Isolating gives |2x − 1| = −2, and absolute value is never negative."
+    ],
+    [
+     "x = 0 or x = 1",
+     "Those come from |2x − 1| = 1, but the equation gives −2."
+    ],
+    [
+     "x = −1/2 or x = 3/2",
+     "|2x − 1| = −2 can't happen."
+    ]
+   ],
+   "exp": "3|2x − 1| = −6 → |2x − 1| = −2. Impossible."
+  }
+ ],
+ "Zero product property": [
+  {
+   "q": "Solve x² − 3x = 10.",
+   "right": "x = 5 or x = −2",
+   "wrong": [
+    [
+     "x = 10 or x = 13",
+     "Get 0 on one side first: x² − 3x − 10 = 0."
+    ],
+    [
+     "x = −5 or x = 2",
+     "(x − 5)(x + 2) = 0 gives x = 5 and x = −2."
+    ],
+    [
+     "x = 0 or x = 3",
+     "That solves x² − 3x = 0, not = 10."
+    ]
+   ],
+   "exp": "x² − 3x − 10 = 0 → (x − 5)(x + 2) = 0 → x = 5 or −2."
+  }
+ ],
+ "Square root method": [
+  {
+   "q": "Solve 2(x − 3)² = 50.",
+   "right": "x = 8 or x = −2",
+   "wrong": [
+    [
+     "x = 8 only",
+     "Take ±√25 = ±5; x − 3 = −5 gives x = −2."
+    ],
+    [
+     "x = 28 or x = −22",
+     "Divide by 2 first, then take the root: (x − 3)² = 25."
+    ],
+    [
+     "x = 3 ± 5√2",
+     "√25 = 5; you took √50 before dividing by 2."
+    ]
+   ],
+   "exp": "(x − 3)² = 25 → x − 3 = ±5 → x = 8 or −2."
+  }
+ ],
+ "Quadratic formula": [
+  {
+   "q": "Solve 2x² − 4x − 3 = 0.",
+   "right": "x = (2 ± √10)/2",
+   "wrong": [
+    [
+     "x = (4 ± √40)/4 = 1 ± √10",
+     "√40 = 2√10, so (4 ± 2√10)/4 = (2 ± √10)/2."
+    ],
+    [
+     "x = (−4 ± √40)/4",
+     "−b = −(−4) = +4."
+    ],
+    [
+     "x = (2 ± √2)/2",
+     "b² − 4ac = 16 + 24 = 40, not 8."
+    ]
+   ],
+   "exp": "a = 2, b = −4, c = −3. b² − 4ac = 16 + 24 = 40. x = (4 ± 2√10)/4 = (2 ± √10)/2."
+  }
+ ],
+ "Discriminant": [
+  {
+   "q": "How many real solutions does 4x² − 12x + 9 = 0 have?",
+   "right": "Exactly 1",
+   "wrong": [
+    [
+     "2",
+     "b² − 4ac = 144 − 144 = 0, which means one repeated root."
+    ],
+    [
+     "None",
+     "A discriminant of 0 still gives one real solution."
+    ],
+    [
+     "Infinitely many",
+     "A quadratic has at most 2 solutions."
+    ]
+   ],
+   "exp": "144 − 4·4·9 = 0, so one real solution, x = 3/2."
+  }
+ ],
+ "Completing the square": [
+  {
+   "q": "To complete the square on x² − 10x = 3, what do you add to both sides?",
+   "right": "25",
+   "wrong": [
+    [
+     "100",
+     "Add (b/2)² = (−5)² = 25, not b²."
+    ],
+    [
+     "5",
+     "Square half of b: (−5)² = 25."
+    ],
+    [
+     "−25",
+     "(b/2)² is always positive."
+    ]
+   ],
+   "exp": "b = −10, b/2 = −5, (−5)² = 25: (x − 5)² = 28."
+  }
+ ],
+ "Extraneous solution": [
+  {
+   "q": "Solving √(x + 6) = x gives x = 3 and x = −2. Which are solutions?",
+   "right": "x = 3 only",
+   "wrong": [
+    [
+     "Both",
+     "Check x = −2: √4 = 2 but the right side is −2."
+    ],
+    [
+     "x = −2 only",
+     "√9 = 3 = x, so 3 works."
+    ],
+    [
+     "Neither",
+     "x = 3 checks: √9 = 3."
+    ]
+   ],
+   "exp": "√(9) = 3 ✓. √(4) = 2 ≠ −2 ✗. Only x = 3."
+  }
+ ],
+ "Solving a radical equation": [
+  {
+   "q": "Solve √(3x − 2) − 4 = 0.",
+   "right": "x = 6",
+   "wrong": [
+    [
+     "x = 2/3",
+     "Move the 4 first: √(3x − 2) = 4, then square: 3x − 2 = 16."
+    ],
+    [
+     "x = 18",
+     "3x − 2 = 16 gives 3x = 18, so x = 6, not 18."
+    ],
+    [
+     "x = 2",
+     "√(3·2 − 2) = 2, not 4."
+    ]
+   ],
+   "exp": "√(3x − 2) = 4 → 3x − 2 = 16 → x = 6. Check: √16 = 4 ✓."
+  }
+ ],
+ "Solving a rational equation": [
+  {
+   "q": "Solve 2/x + 1/3 = 1.",
+   "right": "x = 3",
+   "wrong": [
+    [
+     "x = 2/3",
+     "Multiply every term by 3x: 6 + x = 3x, so x = 3."
+    ],
+    [
+     "x = 1/3",
+     "Clear the fractions with the LCD 3x."
+    ],
+    [
+     "x = 6",
+     "6 + x = 3x → 6 = 2x → x = 3."
+    ]
+   ],
+   "exp": "3x(2/x) + 3x(1/3) = 3x → 6 + x = 3x → x = 3. Check: 2/3 + 1/3 = 1 ✓."
+  }
+ ],
+ "Flipping the inequality": [
+  {
+   "q": "Solve 4 − 2x ≥ 10.",
+   "right": "x ≤ −3",
+   "wrong": [
+    [
+     "x ≥ −3",
+     "Dividing by −2 flips ≥ to ≤."
+    ],
+    [
+     "x ≤ 3",
+     "−2x ≥ 6 → x ≤ −3."
+    ],
+    [
+     "x ≥ 3",
+     "Two errors: the sign and the direction."
+    ]
+   ],
+   "exp": "−2x ≥ 6 → divide by −2 and flip: x ≤ −3."
+  }
+ ],
+ "Interval notation": [
+  {
+   "q": "Write x < 5 or x ≥ 8 in interval notation.",
+   "right": "(−∞, 5) ∪ [8, ∞)",
+   "wrong": [
+    [
+     "(−∞, 5] ∪ [8, ∞)",
+     "x < 5 leaves 5 out: use a parenthesis."
+    ],
+    [
+     "(5, 8]",
+     "\"Or\" with outward pieces is two rays, not the middle."
+    ],
+    [
+     "(−∞, 5) ∪ (8, ∞)",
+     "x ≥ 8 includes 8: use a bracket."
+    ]
+   ],
+   "exp": "x < 5 is (−∞, 5); x ≥ 8 is [8, ∞); \"or\" joins them with ∪."
+  }
+ ],
+ "Compound inequality": [
+  {
+   "q": "Solve −5 ≤ 3 − 2x < 9.",
+   "right": "−3 < x ≤ 4",
+   "wrong": [
+    [
+     "−4 ≤ x < 3",
+     "Dividing by −2 flips both signs and the order: −3 < x ≤ 4."
+    ],
+    [
+     "−3 ≤ x < 4",
+     "The ≤ and < trade places when you flip."
+    ],
+    [
+     "4 ≤ x < −3",
+     "Rewrite it in order: −3 < x ≤ 4."
+    ]
+   ],
+   "exp": "Subtract 3: −8 ≤ −2x < 6. Divide by −2 and flip: 4 ≥ x > −3."
+  }
+ ],
+ "Absolute value less than": [
+  {
+   "q": "Solve |2x + 3| ≤ 7.",
+   "right": "−5 ≤ x ≤ 2",
+   "wrong": [
+    [
+     "x ≤ −5 or x ≥ 2",
+     "≤ means \"within\": one piece between, not two rays."
+    ],
+    [
+     "−2 ≤ x ≤ 5",
+     "−7 ≤ 2x + 3 ≤ 7 → −10 ≤ 2x ≤ 4 → −5 ≤ x ≤ 2."
+    ],
+    [
+     "x ≤ 2",
+     "There's also a lower bound, x ≥ −5."
+    ]
+   ],
+   "exp": "−7 ≤ 2x + 3 ≤ 7 → −10 ≤ 2x ≤ 4 → −5 ≤ x ≤ 2."
+  }
+ ],
+ "Absolute value greater than": [
+  {
+   "q": "Solve |x − 3| > 5.",
+   "right": "x < −2 or x > 8",
+   "wrong": [
+    [
+     "−2 < x < 8",
+     "> means \"farther than\": two outward pieces."
+    ],
+    [
+     "x > 8",
+     "x − 3 can also be less than −5, giving x < −2."
+    ],
+    [
+     "x < −8 or x > 2",
+     "The signs are mixed up: x − 3 < −5 gives x < −2."
+    ]
+   ],
+   "exp": "x − 3 < −5 → x < −2, or x − 3 > 5 → x > 8."
+  }
+ ],
+ "Absolute value inequality with a negative": [
+  {
+   "q": "Solve |4x − 1| + 6 > 2.",
+   "right": "All real numbers",
+   "wrong": [
+    [
+     "No solution",
+     "|4x − 1| > −4 is always true: an absolute value is never negative."
+    ],
+    [
+     "x > 1/4",
+     "Isolate first: |4x − 1| > −4, which every x satisfies."
+    ],
+    [
+     "x < −3/4 or x > 5/4",
+     "That solves |4x − 1| > 4, but the right side is −4."
+    ]
+   ],
+   "exp": "|4x − 1| > −4, true for every x."
+  }
+ ]
+}

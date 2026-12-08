@@ -1,0 +1,695 @@
+{
+ "Difference of squares": [
+  {
+   "q": "Factor 49x² − 25.",
+   "right": "(7x + 5)(7x − 5)",
+   "wrong": [
+    [
+     "(7x − 5)²",
+     "(7x − 5)² has a middle term, −70x."
+    ],
+    [
+     "(7x + 5)²",
+     "(7x + 5)² has a middle term, +70x."
+    ],
+    [
+     "(7x + 25)(7x − 1)",
+     "Take square roots of both: 7x and 5."
+    ]
+   ],
+   "exp": "a = 7x, b = 5."
+  }
+ ],
+ "Sum of cubes": [
+  {
+   "q": "Factor x³ + 27.",
+   "right": "(x + 3)(x² − 3x + 9)",
+   "wrong": [
+    [
+     "(x + 3)(x² + 3x + 9)",
+     "With a plus between the cubes, the middle sign is minus."
+    ],
+    [
+     "(x + 3)(x² − 6x + 9)",
+     "The middle term is ab = 3x, not 2ab."
+    ],
+    [
+     "(x + 3)³",
+     "(x + 3)³ has more terms: x³ + 9x² + …"
+    ]
+   ],
+   "exp": "a = x, b = 3."
+  }
+ ],
+ "Difference of cubes": [
+  {
+   "q": "Factor 8x³ − 1.",
+   "right": "(2x − 1)(4x² + 2x + 1)",
+   "wrong": [
+    [
+     "(2x − 1)(4x² − 2x + 1)",
+     "With a minus between the cubes, the middle sign is plus."
+    ],
+    [
+     "(2x − 1)(4x² + 4x + 1)",
+     "The middle term is ab = 2x."
+    ],
+    [
+     "(8x − 1)(x² + x + 1)",
+     "Take cube roots: 8x³ → 2x."
+    ]
+   ],
+   "exp": "a = 2x, b = 1."
+  }
+ ],
+ "Perfect square trinomial (plus)": [
+  {
+   "q": "Factor x² + 10x + 25.",
+   "right": "(x + 5)²",
+   "wrong": [
+    [
+     "(x + 5)(x − 5)",
+     "That multiplies to x² − 25."
+    ],
+    [
+     "(x + 25)²",
+     "Use the square root of 25."
+    ],
+    [
+     "(x + 2)(x + 5)",
+     "That gives 7x + 10."
+    ]
+   ],
+   "exp": "2·x·5 = 10x."
+  }
+ ],
+ "Perfect square trinomial (minus)": [
+  {
+   "q": "Multiply out (3x − 4)².",
+   "right": "9x² − 24x + 16",
+   "wrong": [
+    [
+     "9x² − 16",
+     "Don't drop the middle −2ab."
+    ],
+    [
+     "9x² − 12x + 16",
+     "2ab = 2·3x·4 = 24x."
+    ],
+    [
+     "3x² − 24x + 16",
+     "(3x)² = 9x²."
+    ]
+   ],
+   "exp": "(3x)² − 2(3x)(4) + 4²."
+  }
+ ],
+ "Product rule": [
+  {
+   "q": "Simplify 2x³ · 5x⁴.",
+   "right": "10x⁷",
+   "wrong": [
+    [
+     "10x¹²",
+     "Add the exponents: 3 + 4."
+    ],
+    [
+     "7x⁷",
+     "Multiply the coefficients: 2·5."
+    ],
+    [
+     "7x¹²",
+     "Multiply coefficients, add exponents."
+    ]
+   ],
+   "exp": "2·5 = 10; 3 + 4 = 7."
+  }
+ ],
+ "Quotient rule": [
+  {
+   "q": "Simplify 12a⁸/(4a²).",
+   "right": "3a⁶",
+   "wrong": [
+    [
+     "3a⁴",
+     "Subtract the exponents: 8 − 2 = 6."
+    ],
+    [
+     "8a⁶",
+     "Divide the coefficients: 12/4 = 3."
+    ],
+    [
+     "3a¹⁰",
+     "Dividing subtracts."
+    ]
+   ],
+   "exp": "12/4 = 3; 8 − 2 = 6."
+  }
+ ],
+ "Power of a power": [
+  {
+   "q": "Simplify (2y³)⁴.",
+   "right": "16y¹²",
+   "wrong": [
+    [
+     "8y¹²",
+     "2⁴ = 16."
+    ],
+    [
+     "16y⁷",
+     "Multiply the exponents: 3·4."
+    ],
+    [
+     "16y³⁴",
+     "Multiply the exponents 3·4; don't write them side by side."
+    ]
+   ],
+   "exp": "2⁴ y¹²."
+  }
+ ],
+ "Zero exponent": [
+  {
+   "q": "Simplify (−7x²y)⁰.",
+   "right": "1",
+   "wrong": [
+    [
+     "0",
+     "A zero exponent gives 1, not 0."
+    ],
+    [
+     "−1",
+     "The whole base, sign included, is raised to 0."
+    ],
+    [
+     "−7",
+     "Every factor inside goes to 1."
+    ]
+   ],
+   "exp": "Anything nonzero to the 0 power is 1."
+  }
+ ],
+ "Negative exponent": [
+  {
+   "q": "Rewrite 3x⁻² with positive exponents.",
+   "right": "3/x²",
+   "wrong": [
+    [
+     "1/(3x²)",
+     "Only x has the negative exponent."
+    ],
+    [
+     "−3x²",
+     "A negative exponent isn't a negative number."
+    ],
+    [
+     "9/x²",
+     "The 3 isn't raised to any power."
+    ]
+   ],
+   "exp": "3 · 1/x²."
+  }
+ ],
+ "Rational exponent": [
+  {
+   "q": "Evaluate 8²ᐟ³.",
+   "right": "4",
+   "wrong": [
+    [
+     "2",
+     "That's 8¹ᐟ³; now square it."
+    ],
+    [
+     "64",
+     "That's 8²; then take the cube root."
+    ],
+    [
+     "16/3",
+     "The exponent isn't a multiplier."
+    ]
+   ],
+   "exp": "∛8 = 2; 2² = 4."
+  }
+ ],
+ "Product of radicals": [
+  {
+   "q": "Simplify √12 · √3.",
+   "right": "6",
+   "wrong": [
+    [
+     "√15",
+     "Multiply inside: √36."
+    ],
+    [
+     "36",
+     "√36 = 6."
+    ],
+    [
+     "3√2",
+     "√36 is a whole number."
+    ]
+   ],
+   "exp": "√36 = 6."
+  }
+ ],
+ "Powers of i": [
+  {
+   "q": "Simplify i²⁷.",
+   "right": "−i",
+   "wrong": [
+    [
+     "i",
+     "27 ÷ 4 leaves 3: i³ = −i."
+    ],
+    [
+     "−1",
+     "That's a remainder of 2."
+    ],
+    [
+     "1",
+     "That's a remainder of 0."
+    ]
+   ],
+   "exp": "27 = 4·6 + 3."
+  }
+ ],
+ "Conjugate product": [
+  {
+   "q": "Multiply (3 + 4i)(3 − 4i).",
+   "right": "25",
+   "wrong": [
+    [
+     "−7",
+     "−16i² = +16, so 9 + 16."
+    ],
+    [
+     "9 − 16i²",
+     "Finish: −16i² = +16."
+    ],
+    [
+     "7",
+     "9 + 16 = 25."
+    ]
+   ],
+   "exp": "3² + 4²."
+  }
+ ],
+ "Quadratic formula": [
+  {
+   "q": "Solve 2x² + 3x − 2 = 0.",
+   "right": "x = 1/2 or x = −2",
+   "wrong": [
+    [
+     "x = 2 or x = −1/2",
+     "−b = −3, so (−3 ± 5)/4."
+    ],
+    [
+     "x = 1 or x = −4",
+     "Divide by 2a = 4, not 2."
+    ],
+    [
+     "x = (−3 ± √7)/4",
+     "b² − 4ac = 9 + 16 = 25."
+    ]
+   ],
+   "exp": "(−3 ± √25)/4 = (−3 ± 5)/4."
+  }
+ ],
+ "Discriminant": [
+  {
+   "q": "How many real solutions does x² − 6x + 9 = 0 have?",
+   "right": "One (a double root)",
+   "wrong": [
+    [
+     "Two real solutions",
+     "b² − 4ac = 36 − 36 = 0."
+    ],
+    [
+     "No real solutions",
+     "0 isn't negative."
+    ],
+    [
+     "Two complex solutions",
+     "Only a negative discriminant gives complex."
+    ]
+   ],
+   "exp": "36 − 36 = 0."
+  }
+ ],
+ "Vertex x-coordinate": [
+  {
+   "q": "Find the vertex of y = 3x² − 12x + 5.",
+   "right": "(2, −7)",
+   "wrong": [
+    [
+     "(−2, 41)",
+     "−b/(2a) = 12/6 = +2."
+    ],
+    [
+     "(6, 41)",
+     "Divide by 2a = 6: 12/6 = 2."
+    ],
+    [
+     "(2, 5)",
+     "Plug x = 2 in: 12 − 24 + 5."
+    ]
+   ],
+   "exp": "x = 2; y = 12 − 24 + 5 = −7."
+  }
+ ],
+ "Average rate of change": [
+  {
+   "q": "Find the average rate of change of f(x) = x² + 1 on [1, 4].",
+   "right": "5",
+   "wrong": [
+    [
+     "15",
+     "Divide by 4 − 1 = 3."
+    ],
+    [
+     "17/4",
+     "Subtract f(1) = 2 first."
+    ],
+    [
+     "3",
+     "That's the change in x."
+    ]
+   ],
+   "exp": "(17 − 2)/3 = 5."
+  }
+ ],
+ "Transformation form": [
+  {
+   "q": "Write √x moved left 2, stretched vertically by 3, then down 1.",
+   "right": "g(x) = 3√(x + 2) − 1",
+   "wrong": [
+    [
+     "g(x) = 3√(x − 2) − 1",
+     "Left is x + 2."
+    ],
+    [
+     "g(x) = √(3x + 2) − 1",
+     "A vertical stretch multiplies outside."
+    ],
+    [
+     "g(x) = 3√(x + 2 − 1)",
+     "Down 1 goes outside the root."
+    ]
+   ],
+   "exp": "a = 3, h = −2, k = −1."
+  }
+ ],
+ "Composition": [
+  {
+   "q": "f(x) = x² − 1 and g(x) = 2x. Find (f ∘ g)(3).",
+   "right": "35",
+   "wrong": [
+    [
+     "16",
+     "That's g(f(3)) = 2·8."
+    ],
+    [
+     "48",
+     "∘ doesn't mean multiply."
+    ],
+    [
+     "36",
+     "f(6) = 6² − 1."
+    ]
+   ],
+   "exp": "g(3) = 6; f(6) = 35."
+  }
+ ],
+ "Inverse function": [
+  {
+   "q": "Find the inverse of f(x) = (x − 4)/3.",
+   "right": "3x + 4",
+   "wrong": [
+    [
+     "3x − 4",
+     "Undo − 4 by adding 4."
+    ],
+    [
+     "(x + 4)/3",
+     "Undo ÷ 3 by multiplying by 3."
+    ],
+    [
+     "3/(x − 4)",
+     "An inverse isn't a reciprocal."
+    ]
+   ],
+   "exp": "x = (y − 4)/3 → 3x = y − 4 → y = 3x + 4."
+  }
+ ],
+ "Remainder Theorem formula": [
+  {
+   "q": "Find the remainder of (x³ + 2x − 7) ÷ (x − 2).",
+   "right": "5",
+   "wrong": [
+    [
+     "−19",
+     "x − 2 means c = +2."
+    ],
+    [
+     "0",
+     "0 only if (x − 2) is a factor."
+    ],
+    [
+     "13",
+     "f(2) = 8 + 4 − 7."
+    ]
+   ],
+   "exp": "f(2) = 5."
+  }
+ ],
+ "Rational Zero Theorem formula": [
+  {
+   "q": "Which is a possible rational zero of 3x³ + x − 10?",
+   "right": "5/3",
+   "wrong": [
+    [
+     "3/5",
+     "p (top) divides 10; q (bottom) divides 3."
+    ],
+    [
+     "3/2",
+     "3 isn't a factor of 10."
+    ],
+    [
+     "1/5",
+     "5 can't be on the bottom: q divides 3."
+    ]
+   ],
+   "exp": "5 divides 10; 3 divides 3."
+  }
+ ],
+ "Horizontal asymptote rules": [
+  {
+   "q": "Horizontal asymptote of (2x² + 1)/(5x² − x)?",
+   "right": "y = 2/5",
+   "wrong": [
+    [
+     "y = 0",
+     "Equal degrees: use the ratio."
+    ],
+    [
+     "y = 5/2",
+     "Top coefficient over bottom: 2/5."
+    ],
+    [
+     "None",
+     "Equal degrees do have one."
+    ]
+   ],
+   "exp": "2/5."
+  }
+ ],
+ "Growth and decay formulas": [
+  {
+   "q": "y = 80(1.06)ᵗ models what?",
+   "right": "6% growth",
+   "wrong": [
+    [
+     "106% growth",
+     "1.06 = 1 + 0.06."
+    ],
+    [
+     "0.06% growth",
+     "0.06 as a percent is 6%."
+    ],
+    [
+     "6% decay",
+     "1.06 > 1: growth."
+    ]
+   ],
+   "exp": "1 + r = 1.06."
+  }
+ ],
+ "Half-life formula": [
+  {
+   "q": "96 g, halving every 4 days. How much after 12 days?",
+   "right": "12 g",
+   "wrong": [
+    [
+     "24 g",
+     "12/4 = 3 halvings: 96 → 48 → 24 → 12."
+    ],
+    [
+     "32 g",
+     "Halving 3 times isn't dividing by 3."
+    ],
+    [
+     "8 g",
+     "That's dividing by 12."
+    ]
+   ],
+   "exp": "96(1/2)³ = 12."
+  }
+ ],
+ "Compound interest formula": [
+  {
+   "q": "For interest compounded quarterly, n = ?",
+   "right": "n = 4",
+   "wrong": [
+    [
+     "n = 3",
+     "Quarterly is 4 times a year."
+    ],
+    [
+     "n = 12",
+     "That's monthly."
+    ],
+    [
+     "n = 1/4",
+     "n counts periods per year."
+    ]
+   ],
+   "exp": "4 quarters in a year."
+  }
+ ],
+ "Continuous interest formula": [
+  {
+   "q": "$500 at 8% compounded continuously for 5 years?",
+   "right": "$745.91",
+   "wrong": [
+    [
+     "$734.66",
+     "That's annual compounding."
+    ],
+    [
+     "$541.64",
+     "Multiply r by t: e⁰˙⁴."
+    ],
+    [
+     "$700.00",
+     "That's simple interest."
+    ]
+   ],
+   "exp": "500e⁰˙⁴ ≈ 745.91."
+  }
+ ],
+ "Logistic formula": [
+  {
+   "q": "f(x) = 600/(1 + 2e⁻⁰˙⁵ˣ). What is the ceiling?",
+   "right": "600",
+   "wrong": [
+    [
+     "200",
+     "That's f(0) = 600/3, the start."
+    ],
+    [
+     "300",
+     "600/2 forgets the 1."
+    ],
+    [
+     "2",
+     "2 sets the start, not the ceiling."
+    ]
+   ],
+   "exp": "As x grows, f → 600."
+  }
+ ],
+ "Log definition": [
+  {
+   "q": "Solve log_x 64 = 3.",
+   "right": "x = 4",
+   "wrong": [
+    [
+     "x = 192",
+     "x³ = 64, not 64·3."
+    ],
+    [
+     "x = 64/3",
+     "The 3 is an exponent."
+    ],
+    [
+     "x = 3⁶⁴",
+     "Rewrite: x³ = 64."
+    ]
+   ],
+   "exp": "x³ = 64 → x = 4."
+  }
+ ],
+ "Change of base": [
+  {
+   "q": "log₆ 100 ≈ ?",
+   "right": "2.57",
+   "wrong": [
+    [
+     "0.39",
+     "That's log 6/log 100, upside down."
+    ],
+    [
+     "16.67",
+     "100/6 isn't a log."
+    ],
+    [
+     "2.00",
+     "That's log 100 alone."
+    ]
+   ],
+   "exp": "2/0.778 ≈ 2.57."
+  }
+ ],
+ "Log product and quotient rules": [
+  {
+   "q": "log 4 + log 25 = ?",
+   "right": "2",
+   "wrong": [
+    [
+     "log 29",
+     "Adding logs multiplies: log 100."
+    ],
+    [
+     "100",
+     "log 100 = 2."
+    ],
+    [
+     "1.40",
+     "Combine first: log(4·25)."
+    ]
+   ],
+   "exp": "log 100 = 2."
+  }
+ ],
+ "Log power rule": [
+  {
+   "q": "Evaluate log₂(8⁵).",
+   "right": "15",
+   "wrong": [
+    [
+     "40",
+     "5·log₂ 8 = 5·3, not 5·8."
+    ],
+    [
+     "8",
+     "Bring the 5 down: 5 log₂ 8."
+    ],
+    [
+     "243",
+     "log₂ 8 = 3; times 5 is 15, not 3⁵."
+    ]
+   ],
+   "exp": "5 log₂ 8 = 5·3."
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "flows": [
+  {
+   "id": "W1",
+   "deck": 1,
+   "title": "Worked example: sketch f(x) = x³ − 4x² + 4x",
+   "steps": [
+    "Factor: x(x² − 4x + 4) = x(x − 2)²",
+    "Zeros: 0 (multiplicity 1, crosses) and 2 (multiplicity 2, touches)",
+    "Leading term x³: left end down, right end up",
+    "y-intercept f(0) = 0",
+    "Sketch: up through 0, turn, touch at 2, rise"
+   ]
+  },
+  {
+   "id": "W2",
+   "deck": 2,
+   "title": "Worked example: (x³ − 7x + 6) ÷ (x − 2), synthetic",
+   "steps": [
+    "Row with a 0 for x²: 1, 0, −7, 6; put 2 in the box",
+    "Bring down 1",
+    "1·2 = 2; 0 + 2 = 2",
+    "2·2 = 4; −7 + 4 = −3",
+    "−3·2 = −6; 6 − 6 = 0 (remainder)",
+    "Quotient x² + 2x − 3; remainder 0 so (x − 2) is a factor"
+   ]
+  },
+  {
+   "id": "W3",
+   "deck": 3,
+   "title": "Worked example: all zeros of f(x) = 2x³ − 3x² − 8x − 3",
+   "steps": [
+    "Candidates ±p/q: ±1, ±3, ±1/2, ±3/2",
+    "f(−1) = −2 − 3 + 8 − 3 = 0, so −1 is a zero",
+    "Divide by (x + 1): 2x² − 5x − 3",
+    "Factor: (2x + 1)(x − 3)",
+    "Zeros: −1, −1/2, 3"
+   ]
+  },
+  {
+   "id": "W4",
+   "deck": 3,
+   "title": "Worked example: polynomial with zeros 3 and 1 + 2i",
+   "steps": [
+    "Add the conjugate: 1 − 2i",
+    "(x − (1 + 2i))(x − (1 − 2i)) = (x − 1)² + 4 = x² − 2x + 5",
+    "Multiply by (x − 3)",
+    "x³ − 2x² + 5x − 3x² + 6x − 15",
+    "f(x) = x³ − 5x² + 11x − 15"
+   ]
+  },
+  {
+   "id": "W5",
+   "deck": 4,
+   "title": "Worked example: graph f(x) = (2x² − 2x)/(x² − 1)",
+   "steps": [
+    "Factor: 2x(x − 1)/((x − 1)(x + 1))",
+    "Cancel (x − 1): 2x/(x + 1), hole at x = 1, y = 2/2 = 1 → (1, 1)",
+    "Vertical asymptote x = −1",
+    "Equal degrees: horizontal asymptote y = 2/1 = 2",
+    "Intercepts: (0, 0)"
+   ]
+  },
+  {
+   "id": "W6",
+   "deck": 5,
+   "title": "Worked example: solve x³ − x² − 6x ≥ 0",
+   "steps": [
+    "Factor: x(x − 3)(x + 2) ≥ 0",
+    "Critical numbers −2, 0, 3",
+    "Test −3: negative; −1: positive; 1: negative; 4: positive",
+    "Keep the positive intervals and include zeros (≥)",
+    "[−2, 0] ∪ [3, ∞)"
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "title": "Zeros and the graph",
+   "deck": 1,
+   "rows": [
+    [
+     "Factor",
+     "Multiplicity",
+     "At the zero"
+    ],
+    [
+     "(x − c)",
+     "1 (odd)",
+     "crosses"
+    ],
+    [
+     "(x − c)²",
+     "2 (even)",
+     "touches and turns back"
+    ],
+    [
+     "(x − c)³",
+     "3 (odd)",
+     "crosses, flattening out"
+    ]
+   ]
+  },
+  {
+   "title": "Finding all zeros",
+   "deck": 3,
+   "rows": [
+    [
+     "Step",
+     "Tool"
+    ],
+    [
+     "List candidates",
+     "Rational Zero Theorem ±p/q"
+    ],
+    [
+     "Narrow the list",
+     "Descartes' Rule of Signs"
+    ],
+    [
+     "Test",
+     "synthetic division (remainder 0)"
+    ],
+    [
+     "Finish",
+     "factor or quadratic formula on the last quadratic"
+    ],
+    [
+     "Pairs",
+     "a ± bi and a ± √b come together"
+    ]
+   ]
+  },
+  {
+   "title": "Asymptotes of p(x)/q(x)",
+   "deck": 4,
+   "rows": [
+    [
+     "Degrees",
+     "Horizontal",
+     "Slant"
+    ],
+    [
+     "top < bottom",
+     "y = 0",
+     "none"
+    ],
+    [
+     "top = bottom",
+     "y = ratio of leading coefficients",
+     "none"
+    ],
+    [
+     "top = bottom + 1",
+     "none",
+     "quotient from dividing"
+    ],
+    [
+     "top > bottom + 1",
+     "none",
+     "none"
+    ]
+   ]
+  }
+ ],
+ "cheat": [
+  {
+   "title": "Polynomial graphs",
+   "kind": "list",
+   "items": [
+    "Leading term sets the ends",
+    "At most n − 1 turning points",
+    "Odd multiplicity crosses; even touches",
+    "Power functions: even n y-axis symmetry, odd n origin symmetry"
+   ]
+  },
+  {
+   "title": "Division",
+   "kind": "list",
+   "items": [
+    "Placeholder 0 for every missing power",
+    "Synthetic: dividing by x − c puts c in the box",
+    "Remainder Theorem: remainder = f(c)",
+    "Factor Theorem: f(c) = 0 ⇔ (x − c) is a factor"
+   ]
+  },
+  {
+   "title": "Zeros",
+   "kind": "list",
+   "items": [
+    "Rational candidates ±p/q (p | constant, q | leading)",
+    "Descartes: sign changes of f(x) → positive zeros; of f(−x) → negative zeros (or less by 2s)",
+    "Degree n → exactly n complex zeros",
+    "a + bi ↔ a − bi; a + √b ↔ a − √b"
+   ]
+  },
+  {
+   "title": "Rational functions",
+   "kind": "list",
+   "items": [
+    "Factor first; canceled factor → hole",
+    "Leftover bottom zero → vertical asymptote",
+    "HA: n < m → y = 0; n = m → ratio; n > m → none",
+    "n = m + 1 → slant asymptote: divide"
+   ]
+  },
+  {
+   "title": "Inequalities",
+   "kind": "list",
+   "items": [
+    "Get 0 on one side; one fraction",
+    "Critical numbers: zeros of top and bottom",
+    "Test each interval",
+    "Include top zeros for ≤ / ≥; never bottom zeros"
+   ]
+  }
+ ]
+}

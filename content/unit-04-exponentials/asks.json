@@ -1,0 +1,779 @@
+{
+ "Exponential function": [
+  {
+   "q": "Which is an exponential function?",
+   "right": "f(x) = 3(0.5)ˣ",
+   "wrong": [
+    [
+     "f(x) = 0.5x³",
+     "The variable is in the base: that's a power function."
+    ],
+    [
+     "f(x) = 1ˣ",
+     "Base 1 isn't allowed: 1ˣ is always 1."
+    ],
+    [
+     "f(x) = (−2)ˣ + 3",
+     "The base must be positive."
+    ]
+   ],
+   "exp": "Variable in the exponent, base 0.5 > 0."
+  }
+ ],
+ "Growth or decay from the base": [
+  {
+   "q": "Which function shows decay?",
+   "right": "f(x) = 5(3/4)ˣ",
+   "wrong": [
+    [
+     "f(x) = 0.5(2)ˣ",
+     "b = 2 > 1: growth. a = 0.5 is only the start."
+    ],
+    [
+     "f(x) = (4/3)ˣ",
+     "4/3 > 1: growth."
+    ],
+    [
+     "f(x) = 2(1.03)ˣ",
+     "1.03 > 1: 3% growth."
+    ]
+   ],
+   "exp": "b = 3/4 is between 0 and 1."
+  }
+ ],
+ "Horizontal asymptote of an exponential": [
+  {
+   "q": "f(x) = −2(3)ˣ + 5. What are its horizontal asymptote and range?",
+   "right": "y = 5; range (−∞, 5)",
+   "wrong": [
+    [
+     "y = 0; range (−∞, 0)",
+     "The + 5 lifts the asymptote to y = 5."
+    ],
+    [
+     "y = 5; range (5, ∞)",
+     "a = −2 flips the graph below the asymptote."
+    ],
+    [
+     "y = −2; range (−∞, −2)",
+     "a stretches and flips; k = 5 sets the asymptote."
+    ]
+   ],
+   "exp": "k = 5; the negative a puts the graph below it."
+  }
+ ],
+ "Natural base e": [
+  {
+   "q": "Which is closest to e²?",
+   "right": "7.39",
+   "wrong": [
+    [
+     "5.44",
+     "That's 2e, not e²."
+    ],
+    [
+     "2.72",
+     "That's e¹."
+    ],
+    [
+     "4.00",
+     "e ≈ 2.718, not 2."
+    ]
+   ],
+   "exp": "2.718² ≈ 7.39."
+  }
+ ],
+ "Domain and range of an exponential": [
+  {
+   "q": "f(x) = 4ˣ − 3. What is its range?",
+   "right": "(−3, ∞)",
+   "wrong": [
+    [
+     "(0, ∞)",
+     "− 3 moves the asymptote to y = −3."
+    ],
+    [
+     "[−3, ∞)",
+     "The asymptote value −3 is never reached."
+    ],
+    [
+     "(−∞, ∞)",
+     "Exponentials stay on one side of the asymptote."
+    ]
+   ],
+   "exp": "Asymptote y = −3, graph above it."
+  }
+ ],
+ "Exponential shifts": [
+  {
+   "q": "How does g(x) = 2ˣ⁺³ − 1 compare with 2ˣ?",
+   "right": "Left 3, down 1",
+   "wrong": [
+    [
+     "Right 3, down 1",
+     "x + 3 inside moves left."
+    ],
+    [
+     "Left 3, up 1",
+     "− 1 outside moves down."
+    ],
+    [
+     "Left 1, down 3",
+     "Inside is horizontal; outside is vertical."
+    ]
+   ],
+   "exp": "x + 3 → left 3; − 1 → down 1."
+  }
+ ],
+ "Exponential reflections": [
+  {
+   "q": "Which is the graph of 3ˣ reflected over the y-axis?",
+   "right": "f(x) = (1/3)ˣ",
+   "wrong": [
+    [
+     "f(x) = −3ˣ",
+     "That flips over the x-axis."
+    ],
+    [
+     "f(x) = 3ˣ − 1",
+     "That's a shift down."
+    ],
+    [
+     "f(x) = −(1/3)ˣ",
+     "That flips over both axes."
+    ]
+   ],
+   "exp": "3⁻ˣ = (1/3)ˣ."
+  }
+ ],
+ "Key point (0, a)": [
+  {
+   "q": "What is the y-intercept of f(x) = 3(2)ˣ + 4?",
+   "right": "(0, 7)",
+   "wrong": [
+    [
+     "(0, 3)",
+     "Add the + 4: 3·1 + 4."
+    ],
+    [
+     "(0, 10)",
+     "2⁰ = 1, not 2."
+    ],
+    [
+     "(0, 4)",
+     "3·2⁰ = 3, then + 4."
+    ]
+   ],
+   "exp": "f(0) = 3·1 + 4 = 7."
+  }
+ ],
+ "Exponential growth model": [
+  {
+   "q": "A town of 12,000 grows 3% per year. Which models it after t years?",
+   "right": "y = 12000(1.03)ᵗ",
+   "wrong": [
+    [
+     "y = 12000(0.03)ᵗ",
+     "The factor is 1 + r = 1.03, not r."
+    ],
+    [
+     "y = 12000(1.3)ᵗ",
+     "3% = 0.03, so the factor is 1.03."
+    ],
+    [
+     "y = 12000(0.97)ᵗ",
+     "0.97 is 3% decay."
+    ]
+   ],
+   "exp": "1 + 0.03 = 1.03."
+  }
+ ],
+ "Exponential decay model": [
+  {
+   "q": "A $25,000 car loses 15% of its value each year. What is it worth after 4 years?",
+   "right": "$13,050.16",
+   "wrong": [
+    [
+     "$10,000.00",
+     "15% of the starting value each year would be linear; it's 15% of the current value."
+    ],
+    [
+     "$12.66",
+     "Use 0.85, not 0.15: it keeps 85%."
+    ],
+    [
+     "$43,725.16",
+     "Decay uses 1 − r = 0.85, not 1.15."
+    ]
+   ],
+   "exp": "25000(0.85)⁴ ≈ 13,050.16."
+  }
+ ],
+ "Growth factor vs rate": [
+  {
+   "q": "y = 400(0.88)ᵗ. What does 0.88 tell you?",
+   "right": "It decreases 12% per period",
+   "wrong": [
+    [
+     "It decreases 88% per period",
+     "It keeps 88%, so it loses 12%."
+    ],
+    [
+     "It grows 88% per period",
+     "0.88 < 1: decay."
+    ],
+    [
+     "It decreases 0.12% per period",
+     "0.12 as a decimal is 12%."
+    ]
+   ],
+   "exp": "1 − 0.88 = 0.12 = 12%."
+  }
+ ],
+ "Half-life": [
+  {
+   "q": "80 g of a substance has a half-life of 6 days. How much is left after 18 days?",
+   "right": "10 g",
+   "wrong": [
+    [
+     "20 g",
+     "18/6 = 3 halvings: 80 → 40 → 20 → 10."
+    ],
+    [
+     "26.7 g",
+     "Halving 3 times isn't dividing by 3."
+    ],
+    [
+     "0 g",
+     "Halving never reaches 0."
+    ]
+   ],
+   "exp": "80(1/2)¹⁸ᐟ⁶ = 80/8 = 10."
+  }
+ ],
+ "Logistic growth": [
+  {
+   "q": "P(t) = 5000/(1 + 24e⁻⁰˙⁶ᵗ) models how many people have heard a rumor. What is the most it can reach?",
+   "right": "5000 people",
+   "wrong": [
+    [
+     "200 people",
+     "That's P(0) = 5000/25, the start."
+    ],
+    [
+     "24 people",
+     "24 only sets the starting point."
+    ],
+    [
+     "It grows without limit",
+     "Logistic growth levels off at c."
+    ]
+   ],
+   "exp": "As t grows, e⁻⁰˙⁶ᵗ → 0, so P → 5000."
+  }
+ ],
+ "Compound interest": [
+  {
+   "q": "$2,000 at 6% compounded monthly for 5 years grows to:",
+   "right": "$2,697.70",
+   "wrong": [
+    [
+     "$2,676.45",
+     "That compounds once a year; monthly means n = 12."
+    ],
+    [
+     "$2,600.00",
+     "That's simple interest, with no compounding."
+    ],
+    [
+     "$65,975.38",
+     "Divide the rate by 12: 0.06/12 = 0.005."
+    ]
+   ],
+   "exp": "2000(1.005)⁶⁰ ≈ 2,697.70."
+  }
+ ],
+ "Continuous compounding": [
+  {
+   "q": "$3,000 at 4% compounded continuously for 10 years grows to:",
+   "right": "$4,475.47",
+   "wrong": [
+    [
+     "$4,440.73",
+     "That's compounded yearly; continuous uses e."
+    ],
+    [
+     "$163,794.45",
+     "4% = 0.04, so rt = 0.4."
+    ],
+    [
+     "$3,122.43",
+     "Multiply r by t = 10: e⁰˙⁴."
+    ]
+   ],
+   "exp": "3000e⁰˙⁴ ≈ 4,475.47."
+  }
+ ],
+ "Which compounding gives more": [
+  {
+   "q": "Same deposit, rate and time. Which way of compounding earns the most?",
+   "right": "Continuously",
+   "wrong": [
+    [
+     "Annually",
+     "Fewest periods: the least."
+    ],
+    [
+     "Daily",
+     "Close, but continuous is slightly more."
+    ],
+    [
+     "They're all equal",
+     "More compounding adds interest on interest."
+    ]
+   ],
+   "exp": "Continuous is the limit as n grows."
+  }
+ ],
+ "Logarithm": [
+  {
+   "q": "Rewrite 2⁵ = 32 in log form.",
+   "right": "log₂ 32 = 5",
+   "wrong": [
+    [
+     "log₂ 5 = 32",
+     "The log equals the exponent, 5."
+    ],
+    [
+     "log₅ 32 = 2",
+     "The base stays 2."
+    ],
+    [
+     "log₃₂ 2 = 5",
+     "The base of the power is the base of the log."
+    ]
+   ],
+   "exp": "base 2, exponent 5, result 32."
+  }
+ ],
+ "Common log": [
+  {
+   "q": "Evaluate log 0.01.",
+   "right": "−2",
+   "wrong": [
+    [
+     "2",
+     "0.01 = 10⁻²: the exponent is negative."
+    ],
+    [
+     "0.01",
+     "The log is the exponent, not the number."
+    ],
+    [
+     "−100",
+     "Find the exponent on 10 that gives 0.01."
+    ]
+   ],
+   "exp": "10⁻² = 0.01."
+  }
+ ],
+ "Natural log": [
+  {
+   "q": "Solve ln x = 2.",
+   "right": "x = e²",
+   "wrong": [
+    [
+     "x = 2e",
+     "ln x = 2 means e² = x."
+    ],
+    [
+     "x = 10²",
+     "ln is base e, not 10."
+    ],
+    [
+     "x = ln 2",
+     "Undo ln with e, not with ln."
+    ]
+   ],
+   "exp": "e² ≈ 7.39."
+  }
+ ],
+ "Evaluating logs": [
+  {
+   "q": "Evaluate log₄ (1/16).",
+   "right": "−2",
+   "wrong": [
+    [
+     "2",
+     "1/16 = 4⁻²: the exponent is negative."
+    ],
+    [
+     "−4",
+     "4⁻⁴ = 1/256."
+    ],
+    [
+     "1/2",
+     "4¹ᐟ² = 2, not 1/16."
+    ]
+   ],
+   "exp": "4⁻² = 1/16."
+  }
+ ],
+ "Change of base formula": [
+  {
+   "q": "Which equals log₅ 20?",
+   "right": "log 20 / log 5",
+   "wrong": [
+    [
+     "log 5 / log 20",
+     "The input goes on top."
+    ],
+    [
+     "log 4",
+     "20/5 inside a log isn't how it works."
+    ],
+    [
+     "log 20 − 5",
+     "Divide the logs; don't subtract 5."
+    ]
+   ],
+   "exp": "log₅ 20 = log 20/log 5 ≈ 1.86."
+  }
+ ],
+ "Domain of a log": [
+  {
+   "q": "What is the domain of f(x) = log(x + 4) − 1?",
+   "right": "(−4, ∞)",
+   "wrong": [
+    [
+     "[−4, ∞)",
+     "log 0 is undefined: −4 is out."
+    ],
+    [
+     "(4, ∞)",
+     "x + 4 > 0 gives x > −4."
+    ],
+    [
+     "(−∞, ∞)",
+     "Logs need positive inputs."
+    ]
+   ],
+   "exp": "x + 4 > 0."
+  }
+ ],
+ "Log graphs": [
+  {
+   "q": "Which point is on y = log₃ x?",
+   "right": "(9, 2)",
+   "wrong": [
+    [
+     "(2, 9)",
+     "That's on 3ˣ."
+    ],
+    [
+     "(0, 1)",
+     "log₃ 0 is undefined; (1, 0) is on it."
+    ],
+    [
+     "(3, 0)",
+     "log₃ 3 = 1."
+    ]
+   ],
+   "exp": "3² = 9, so log₃ 9 = 2."
+  }
+ ],
+ "Product property": [
+  {
+   "q": "Expand log₂(8x).",
+   "right": "3 + log₂ x",
+   "wrong": [
+    [
+     "8 + log₂ x",
+     "log₂ 8 = 3."
+    ],
+    [
+     "3 · log₂ x",
+     "Products become sums, not products."
+    ],
+    [
+     "log₂ 8 · log₂ x",
+     "The log of a product is a sum."
+    ]
+   ],
+   "exp": "log₂ 8 + log₂ x = 3 + log₂ x."
+  }
+ ],
+ "Quotient property": [
+  {
+   "q": "Write ln 12 − ln 3 as one log.",
+   "right": "ln 4",
+   "wrong": [
+    [
+     "ln 9",
+     "Subtracting logs divides: 12/3."
+    ],
+    [
+     "ln 12 / ln 3",
+     "That's change of base, not this rule."
+    ],
+    [
+     "ln 36",
+     "That's adding."
+    ]
+   ],
+   "exp": "ln(12/3)."
+  }
+ ],
+ "Power property": [
+  {
+   "q": "Expand log(x³/y).",
+   "right": "3 log x − log y",
+   "wrong": [
+    [
+     "log 3x − log y",
+     "The exponent comes out in front: 3 log x."
+    ],
+    [
+     "(log x)³ − log y",
+     "Only the exponent of x moves, as a multiplier."
+    ],
+    [
+     "3 log x + log y",
+     "Dividing subtracts."
+    ]
+   ],
+   "exp": "log x³ − log y = 3 log x − log y."
+  }
+ ],
+ "Condensing logs": [
+  {
+   "q": "Condense 2 log x + log 5 − log y.",
+   "right": "log(5x²/y)",
+   "wrong": [
+    [
+     "log(10x/y)",
+     "2 becomes an exponent on x, not a factor."
+    ],
+    [
+     "log(5x²y)",
+     "Minus means divide by y."
+    ],
+    [
+     "log(2x + 5 − y)",
+     "Logs of sums don't combine this way."
+    ]
+   ],
+   "exp": "log x² + log 5 − log y = log(5x²/y)."
+  }
+ ],
+ "Log of 1 and of the base": [
+  {
+   "q": "Evaluate log₇ 7 + ln 1.",
+   "right": "1",
+   "wrong": [
+    [
+     "7",
+     "log₇ 7 = 1."
+    ],
+    [
+     "2",
+     "ln 1 = 0, not 1."
+    ],
+    [
+     "0",
+     "log₇ 7 = 1."
+    ]
+   ],
+   "exp": "1 + 0."
+  }
+ ],
+ "Inverse properties": [
+  {
+   "q": "Simplify ln(e⁷) + log(10⁴).",
+   "right": "11",
+   "wrong": [
+    [
+     "10,007",
+     "log(10⁴) = 4, not 10⁴."
+    ],
+    [
+     "28",
+     "Add, don't multiply: 7 + 4."
+    ],
+    [
+     "7e + 4",
+     "ln and e undo each other: ln(e⁷) = 7."
+    ]
+   ],
+   "exp": "7 + 4 = 11."
+  }
+ ],
+ "Common base method": [
+  {
+   "q": "Solve 4ˣ⁺¹ = 8ˣ.",
+   "right": "x = 2",
+   "wrong": [
+    [
+     "x = 1",
+     "Rewrite both in base 2: 2x + 2 = 3x."
+    ],
+    [
+     "x = −2",
+     "2x + 2 = 3x gives x = 2."
+    ],
+    [
+     "x = 1/2",
+     "Change both bases before setting exponents equal."
+    ]
+   ],
+   "exp": "2²ˣ⁺² = 2³ˣ → 2x + 2 = 3x."
+  }
+ ],
+ "Solving with logs": [
+  {
+   "q": "Solve 5ˣ = 30.",
+   "right": "x ≈ 2.11",
+   "wrong": [
+    [
+     "x = 6",
+     "5⁶ is far bigger than 30; divide logs, not numbers."
+    ],
+    [
+     "x ≈ 0.47",
+     "That's log 5/log 30, upside down."
+    ],
+    [
+     "x ≈ 1.48",
+     "That's log 30 alone; divide by log 5."
+    ]
+   ],
+   "exp": "x = log 30/log 5 ≈ 2.113."
+  }
+ ],
+ "Isolate first": [
+  {
+   "q": "Solve 3e²ˣ − 5 = 19.",
+   "right": "x ≈ 1.04",
+   "wrong": [
+    [
+     "x ≈ 2.08",
+     "That's ln 8; divide by 2."
+    ],
+    [
+     "x ≈ 1.59",
+     "Divide by 3 too: e²ˣ = 8, not 24."
+    ],
+    [
+     "x ≈ 0.77",
+     "Add 5 to both sides, don't subtract."
+    ]
+   ],
+   "exp": "e²ˣ = 8 → 2x = ln 8 → x ≈ 1.04."
+  }
+ ],
+ "Doubling time": [
+  {
+   "q": "At 5% growth per year, about how long until an amount doubles?",
+   "right": "About 14.2 years",
+   "wrong": [
+    [
+     "About 20 years",
+     "100/5 = 20 ignores compounding."
+    ],
+    [
+     "About 0.07 years",
+     "That's ln 1.05/ln 2, upside down."
+    ],
+    [
+     "About 13.9 years",
+     "That's continuous growth, ln 2/0.05."
+    ]
+   ],
+   "exp": "t = ln 2/ln 1.05 ≈ 14.2."
+  }
+ ],
+ "Solving log equations": [
+  {
+   "q": "Solve log₂(3x − 1) = 3.",
+   "right": "x = 3",
+   "wrong": [
+    [
+     "x = 7/3",
+     "2³ = 8, not 6."
+    ],
+    [
+     "x = 2",
+     "3x − 1 = 8 → 3x = 9."
+    ],
+    [
+     "x = 10/3",
+     "The base is 2: 2³ = 8, not 3²."
+    ]
+   ],
+   "exp": "3x − 1 = 8 → x = 3."
+  }
+ ],
+ "One-to-one property of logs": [
+  {
+   "q": "Solve ln(x + 6) = ln(2x − 1).",
+   "right": "x = 7",
+   "wrong": [
+    [
+     "x = 5",
+     "6 + 1 = 2x − x gives 7."
+    ],
+    [
+     "x = −7",
+     "x + 6 = 2x − 1 → 7 = x."
+    ],
+    [
+     "No solution",
+     "x = 7 makes both insides 13 > 0, so it works."
+    ]
+   ],
+   "exp": "x + 6 = 2x − 1."
+  }
+ ],
+ "Extraneous log solutions": [
+  {
+   "q": "Solve log x + log(x − 3) = 1.",
+   "right": "x = 5",
+   "wrong": [
+    [
+     "x = 5 or x = −2",
+     "−2 gives log(−2): undefined."
+    ],
+    [
+     "x = −2",
+     "The log of a negative isn't defined."
+    ],
+    [
+     "x = 13/2",
+     "Adding logs multiplies: log(x(x − 3)) = 1."
+    ]
+   ],
+   "exp": "x(x − 3) = 10 → (x − 5)(x + 2) = 0; reject −2."
+  }
+ ],
+ "Choosing a regression model": [
+  {
+   "q": "Sales rise quickly at first, then level off near 10,000 and stay there. Which model fits best?",
+   "right": "Logistic",
+   "wrong": [
+    [
+     "Exponential",
+     "Growing exponentials never level off."
+    ],
+    [
+     "Logarithmic",
+     "Logs keep rising slowly with no ceiling."
+    ],
+    [
+     "Linear",
+     "The rate of change isn't constant."
+    ]
+   ],
+   "exp": "A ceiling (carrying capacity) means logistic."
+  }
+ ]
+}

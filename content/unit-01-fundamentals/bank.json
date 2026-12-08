@@ -1,0 +1,641 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "AB-1",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify (2u⁻³v²)² · 3u⁵. Use only positive exponents.",
+     "options": [
+      "12u¹¹v⁴",
+      "12v⁴/u",
+      "6v⁴/u",
+      "12uv⁴"
+     ],
+     "ans": 1,
+     "exp": "(2u⁻³v²)² = 4u⁻⁶v⁴. Times 3u⁵: 12u⁻¹v⁴ = 12v⁴/u.",
+     "why": [
+      "(u⁻³)² = u⁻⁶; then u⁻⁶⁺⁵ = u⁻¹, not u¹¹.",
+      "",
+      "(2)² = 4, and 4·3 = 12.",
+      "u⁻⁶⁺⁵ = u⁻¹, which belongs in the denominator."
+     ]
+    },
+    {
+     "id": "AB-2",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify x³y²/((y⁻²)³·(3y)²).",
+     "options": [
+      "x³y⁶/9",
+      "x³y²/9",
+      "9x³y⁶",
+      "x³/(9y⁶)"
+     ],
+     "ans": 0,
+     "exp": "Bottom: y⁻⁶·9y² = 9y⁻⁴. x³y²/(9y⁻⁴) = x³y⁶/9.",
+     "why": [
+      "",
+      "(y⁻²)³ = y⁻⁶ in the denominator moves up as y⁶: y²⁺⁶⁻² = y⁶.",
+      "(3y)² = 9y² is in the denominator.",
+      "y⁻⁶ in a denominator becomes y⁶ on top."
+     ]
+    },
+    {
+     "id": "AB-3",
+     "type": "mcq",
+     "skill": "Exponents",
+     "topic": "Exponents",
+     "stem": "Simplify (−2a²b⁻¹)³/(4a³b²).",
+     "options": [
+      "−2a³/b⁵",
+      "−8a³/(4b⁵)",
+      "−2a³/b",
+      "−2a⁵/(b⁵)"
+     ],
+     "ans": 0,
+     "exp": "(−2a²b⁻¹)³ = −8a⁶b⁻³. ÷ 4a³b²: −2a³b⁻⁵ = −2a³/b⁵.",
+     "why": [
+      "",
+      "Divide the coefficients: −8 ÷ 4 = −2.",
+      "b⁻³⁻² = b⁻⁵.",
+      "a⁶⁻³ = a³, not a⁵."
+     ]
+    },
+    {
+     "id": "AB-4",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Simplify (3√5 + 4)(−2√5 + 7).",
+     "options": [
+      "−30 + 28",
+      "58 + 13√5",
+      "−2 + 13√5",
+      "−58 + 13√5"
+     ],
+     "ans": 2,
+     "exp": "−6·5 + 21√5 − 8√5 + 28 = −30 + 13√5 + 28 = −2 + 13√5.",
+     "why": [
+      "FOIL all four products: 21√5 − 8√5 = 13√5 is the middle.",
+      "3√5·(−2√5) = −6·5 = −30, then −30 + 28 = −2.",
+      "",
+      "The real parts are −30 and +28: −30 + 28 = −2."
+     ]
+    },
+    {
+     "id": "AB-5",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Simplify (−5√3 + 2)(−√3 − 4).",
+     "options": [
+      "7 + 18√3",
+      "23 + 18√3",
+      "7 − 22√3",
+      "15 − 8√3"
+     ],
+     "ans": 0,
+     "exp": "15 + 20√3 − 2√3 − 8 = 7 + 18√3.",
+     "why": [
+      "",
+      "2·(−4) = −8, so the real part is 15 − 8 = 7.",
+      "−5√3·(−4) = +20√3 and 2·(−√3) = −2√3: +18√3.",
+      "FOIL all four products, then combine real parts and √3 parts."
+     ]
+    },
+    {
+     "id": "AB-6",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Multiply (2 − 3i)(4 + i)(1 − i).",
+     "options": [
+      "11 − 10i",
+      "21 − i",
+      "1 − 21i",
+      "1 + 21i"
+     ],
+     "ans": 2,
+     "exp": "(2 − 3i)(4 + i) = 8 + 2i − 12i − 3i² = 11 − 10i. (11 − 10i)(1 − i) = 11 − 21i − 10 = 1 − 21i.",
+     "why": [
+      "That's only the first two factors; multiply by (1 − i) too.",
+      "11 − 11i − 10i + 10i²: the real part is 11 − 10 = 1.",
+      "",
+      "−11i − 10i = −21i."
+     ]
+    },
+    {
+     "id": "AB-7",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Multiply −3(2 − 4i)(1 + 2i).",
+     "options": [
+      "−30 + 24i",
+      "30",
+      "−6 + 24i",
+      "−30"
+     ],
+     "ans": 3,
+     "exp": "(2 − 4i)(1 + 2i) = 2 + 4i − 4i + 8 = 10. Times −3: −30.",
+     "why": [
+      "The i terms cancel: 4i − 4i = 0.",
+      "(2 − 4i)(1 + 2i) = 10, and 10 times −3 is −30.",
+      "Multiply the binomials first, then by −3.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-8",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify (2i)(3 − i)(1 + 4i).",
+     "options": [
+      "−22 + 14i",
+      "22 + 14i",
+      "14 − 22i",
+      "−22i² + 14i"
+     ],
+     "ans": 0,
+     "exp": "(3 − i)(1 + 4i) = 7 + 11i. 2i(7 + 11i) = 14i + 22i² = −22 + 14i.",
+     "why": [
+      "",
+      "22i² = −22, not +22.",
+      "2i·7 = 14i is imaginary; 2i·11i = −22 is real.",
+      "22i² is −22; write the answer in a + bi form."
+     ]
+    },
+    {
+     "id": "AB-9",
+     "type": "mcq",
+     "skill": "Rational expressions",
+     "topic": "Rational expressions",
+     "stem": "Simplify ((x − 2)/(x + 5)) · ((3x² + 15x)/(4 − 2x)).",
+     "options": [
+      "−3x/2",
+      "3x/2",
+      "−3x/(2(x + 5))",
+      "−3/2"
+     ],
+     "ans": 0,
+     "exp": "(x − 2)/(x + 5) · 3x(x + 5)/(−2(x − 2)) = 3x/(−2) = −3x/2.",
+     "why": [
+      "",
+      "4 − 2x = −2(x − 2), so the result is negative.",
+      "3x² + 15x = 3x(x + 5); the x + 5 cancels.",
+      "3x(x + 5) leaves 3x after cancelling, not 3."
+     ]
+    },
+    {
+     "id": "AB-10",
+     "type": "mcq",
+     "skill": "Rational expressions",
+     "topic": "Rational expressions",
+     "stem": "Simplify ((6p + 6)/9) ÷ ((p² − 1)/(3p)).",
+     "options": [
+      "2p(p + 1)",
+      "2p/(p − 1)",
+      "2/(p − 1)",
+      "(p − 1)/(2p)"
+     ],
+     "ans": 1,
+     "exp": "6(p + 1)/9 · 3p/((p − 1)(p + 1)) = 18p/(9(p − 1)) = 2p/(p − 1).",
+     "why": [
+      "p² − 1 = (p − 1)(p + 1), which ends up in the denominator.",
+      "",
+      "After flipping, 3p is on top: 6(p + 1)·3p/(9(p − 1)(p + 1)) = 2p/(p − 1).",
+      "Flip the second fraction, not the first."
+     ]
+    },
+    {
+     "id": "AB-11",
+     "type": "mcq",
+     "skill": "Rational expressions",
+     "topic": "Rational expressions",
+     "stem": "Simplify (x² − 16)/(x² + 4x).",
+     "options": [
+      "(x + 4)/x",
+      "(x − 4)/x",
+      "−16/(4x)",
+      "(x − 4)/(x + 4)"
+     ],
+     "ans": 1,
+     "exp": "(x − 4)(x + 4)/(x(x + 4)) = (x − 4)/x.",
+     "why": [
+      "x² − 16 = (x − 4)(x + 4); the x + 4 cancels, leaving x − 4.",
+      "",
+      "Cancel factors, not the x² terms.",
+      "x² + 4x = x(x + 4); the x + 4 cancels and x stays."
+     ]
+    },
+    {
+     "id": "AB-12",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Simplify −√54 − 2√24 − √18.",
+     "options": [
+      "−√96",
+      "−3√6 − 3√2",
+      "−7√6 − 3√2",
+      "−11√6 − 3√2"
+     ],
+     "ans": 2,
+     "exp": "−3√6 − 4√6 − 3√2 = −7√6 − 3√2.",
+     "why": [
+      "Radicals with different numbers under them don't combine into one.",
+      "−√54 = −3√6 and −2√24 = −4√6: total −7√6.",
+      "",
+      "−2√24 = −2·2√6 = −4√6, not −8√6."
+     ]
+    },
+    {
+     "id": "AB-13",
+     "type": "mcq",
+     "skill": "Radicals",
+     "topic": "Radicals",
+     "stem": "Simplify −2√27 + √12 − 3√3.",
+     "options": [
+      "−3√3",
+      "−5√3",
+      "−7√3",
+      "−4√12"
+     ],
+     "ans": 2,
+     "exp": "−6√3 + 2√3 − 3√3 = −7√3.",
+     "why": [
+      "−2√27 = −2·3√3 = −6√3.",
+      "√12 = 2√3: −6 + 2 − 3 = −7.",
+      "",
+      "Simplify each radical to a multiple of √3 first."
+     ]
+    },
+    {
+     "id": "AB-14",
+     "type": "mcq",
+     "skill": "Radical equations",
+     "topic": "Radical equations",
+     "stem": "Solve 3 + √(x − 5) = 9.",
+     "options": [
+      "x = 41",
+      "x = 11",
+      "x = 31",
+      "x = 149"
+     ],
+     "ans": 0,
+     "exp": "√(x − 5) = 6 → x − 5 = 36 → x = 41. Check: 3 + 6 = 9 ✓.",
+     "why": [
+      "",
+      "Isolate the root: √(x − 5) = 6, then square: x − 5 = 36.",
+      "√(x − 5) = 6 → x − 5 = 36 → x = 41.",
+      "Subtract 3 before squaring."
+     ]
+    },
+    {
+     "id": "AB-15",
+     "type": "mcq",
+     "skill": "Radical equations",
+     "topic": "Radical equations",
+     "stem": "Solve √(3x + 4) = −2 − x.",
+     "options": [
+      "No solution",
+      "x = 0",
+      "x = −1 or x = 0",
+      "x = −1"
+     ],
+     "ans": 0,
+     "exp": "Square: 3x + 4 = x² + 4x + 4 → x² + x = 0 → x = 0 or −1. Both make the right side negative. No solution.",
+     "why": [
+      "",
+      "Check: √4 = 2 but −2 − 0 = −2.",
+      "x = −1: √1 = 1 but −2 + 1 = −1. Both fail.",
+      "√1 = 1 ≠ −1, extraneous."
+     ]
+    },
+    {
+     "id": "AB-16",
+     "type": "mcq",
+     "skill": "Radical equations",
+     "topic": "Radical equations",
+     "stem": "Solve √(30 − n) = n.",
+     "options": [
+      "n = −6",
+      "n = 5",
+      "n = 5 or n = −6",
+      "n = 6"
+     ],
+     "ans": 1,
+     "exp": "30 − n = n² → n² + n − 30 = 0 → n = 5 or −6. √25 = 5 ✓, √36 ≠ −6 ✗.",
+     "why": [
+      "Check: √36 = 6 ≠ −6.",
+      "",
+      "−6 is extraneous: a square root can't equal a negative.",
+      "n² + n − 30 = 0 → (n + 6)(n − 5) = 0."
+     ]
+    },
+    {
+     "id": "AB-17",
+     "type": "mcq",
+     "skill": "Quadratics",
+     "topic": "Quadratics",
+     "stem": "Solve p² − 5p = 14 with the quadratic formula.",
+     "options": [
+      "p = −7 or p = 2",
+      "p = 14 or p = 19",
+      "p = (5 ± √31)/2",
+      "p = 7 or p = −2"
+     ],
+     "ans": 3,
+     "exp": "a = 1, b = −5, c = −14. √(25 + 56) = 9. p = (5 ± 9)/2 = 7 or −2.",
+     "why": [
+      "−b = +5: p = (5 ± 9)/2.",
+      "Write it as p² − 5p − 14 = 0 first.",
+      "b² − 4ac = 25 + 56 = 81.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-18",
+     "type": "mcq",
+     "skill": "Quadratics",
+     "topic": "Quadratics",
+     "stem": "Solve 3n² + 5n = 2.",
+     "options": [
+      "n = −1/3 or n = 2",
+      "n = 2/3 or n = −1",
+      "n = 1/3 or n = −2",
+      "n = −1/3 or n = −2"
+     ],
+     "ans": 2,
+     "exp": "3n² + 5n − 2 = 0. n = (−5 ± √49)/6 = 2/6 or −12/6.",
+     "why": [
+      "(3n − 1)(n + 2) = 0 gives 1/3 and −2.",
+      "√(25 + 24) = 7: (−5 ± 7)/6.",
+      "",
+      "Only −2 is right: 3n − 1 = 0 gives n = +1/3."
+     ]
+    },
+    {
+     "id": "AB-19",
+     "type": "mcq",
+     "skill": "Quadratics",
+     "topic": "Quadratics",
+     "stem": "Solve 2x² − 2x + 5 = 0.",
+     "options": [
+      "x = 1/2 ± 3/2",
+      "x = 1/2 ± (3/2)i",
+      "x = 1 ± 3i",
+      "x = −1/2 ± (3/2)i"
+     ],
+     "ans": 1,
+     "exp": "x = (2 ± √(−36))/4 = (2 ± 6i)/4 = 1/2 ± (3/2)i.",
+     "why": [
+      "b² − 4ac = 4 − 40 = −36: the roots are complex.",
+      "",
+      "Divide by 2a = 4: (2 ± 6i)/4.",
+      "−b = +2, so the real part is +1/2."
+     ]
+    },
+    {
+     "id": "AB-20",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify 5i/(−2 + i).",
+     "options": [
+      "−1 + 2i",
+      "1 − 2i",
+      "5i/(−1)",
+      "−2i − 1"
+     ],
+     "ans": 1,
+     "exp": "5i(−2 − i)/((−2)² + 1) = (−10i − 5i²)/5 = (5 − 10i)/5 = 1 − 2i.",
+     "why": [
+      "Times the conjugate: 5i(−2 − i)/5 = −2i − i² = 1 − 2i.",
+      "",
+      "Multiply top and bottom by the conjugate −2 − i.",
+      "−i² = +1, not −1."
+     ]
+    },
+    {
+     "id": "AB-21",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify (1 + 5i)/(−3 − 2i).",
+     "options": [
+      "1 + i",
+      "−13 − 13i",
+      "−1 − i",
+      "−1/3 − (5/2)i"
+     ],
+     "ans": 2,
+     "exp": "(1 + 5i)(−3 + 2i) = −13 − 13i. Denominator 9 + 4 = 13. Answer −1 − i.",
+     "why": [
+      "(1 + 5i)(−3 + 2i) = −3 + 2i − 15i + 10i² = −13 − 13i; ÷ 13.",
+      "Divide by (−3)² + 2² = 13.",
+      "",
+      "You can't divide part by part."
+     ]
+    },
+    {
+     "id": "AB-22",
+     "type": "mcq",
+     "skill": "Absolute value",
+     "topic": "Absolute value",
+     "stem": "Solve −6 + |5n + 4| = −12.",
+     "options": [
+      "n = −2",
+      "n = −2 or n = 2/5",
+      "n = 2/5",
+      "No solution"
+     ],
+     "ans": 3,
+     "exp": "|5n + 4| = −6. Impossible.",
+     "why": [
+      "|5n + 4| = −6: absolute value can't be negative.",
+      "Those come from |5n + 4| = 6, but it equals −6.",
+      "Isolate first: |5n + 4| = −6.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-23",
+     "type": "mcq",
+     "skill": "Absolute value",
+     "topic": "Absolute value",
+     "stem": "Solve |3x − 2| + 4 = 11.",
+     "options": [
+      "x = 3",
+      "x = 13/3 or x = −3",
+      "x = 3 or x = −5/3",
+      "x = 3 or x = 5/3"
+     ],
+     "ans": 2,
+     "exp": "|3x − 2| = 7 → 3x − 2 = 7 (x = 3) or 3x − 2 = −7 (x = −5/3).",
+     "why": [
+      "3x − 2 can also be −7: x = −5/3.",
+      "Subtract 4 first: |3x − 2| = 7.",
+      "",
+      "3x − 2 = −7 → 3x = −5 → x = −5/3."
+     ]
+    },
+    {
+     "id": "AB-24",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve |4x + 2| − 3 ≤ 15.",
+     "options": [
+      "x ≤ −5 or x ≥ 4",
+      "−5 ≤ x ≤ 4",
+      "−4 ≤ x ≤ 5",
+      "−13/4 ≤ x ≤ 3"
+     ],
+     "ans": 1,
+     "exp": "|4x + 2| ≤ 18 → −18 ≤ 4x + 2 ≤ 18 → −5 ≤ x ≤ 4.",
+     "why": [
+      "≤ means within: one piece between.",
+      "",
+      "−18 ≤ 4x + 2 ≤ 18 → −20 ≤ 4x ≤ 16.",
+      "Add 3 first: |4x + 2| ≤ 18."
+     ]
+    },
+    {
+     "id": "AB-25",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve (6r + 2)/4 > 2.",
+     "options": [
+      "r < 1",
+      "r > 0",
+      "r > 1/2",
+      "r > 1"
+     ],
+     "ans": 3,
+     "exp": "6r + 2 > 8 → r > 1.",
+     "why": [
+      "You multiplied by a positive 4: no flip.",
+      "6r + 2 > 8 → 6r > 6 → r > 1.",
+      "Multiply by 4 first: 6r + 2 > 8.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-26",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve |x − 2| ≥ 3.",
+     "options": [
+      "x ≤ −1 or x ≥ 5",
+      "−1 ≤ x ≤ 5",
+      "x ≤ −1 and x ≥ 5",
+      "x ≤ −5 or x ≥ 1"
+     ],
+     "ans": 0,
+     "exp": "x ≤ −1 or x ≥ 5.",
+     "why": [
+      "",
+      "≥ means outside: two rays.",
+      "No number is both ≤ −1 and ≥ 5: it's \"or\".",
+      "x − 2 ≤ −3 → x ≤ −1; x − 2 ≥ 3 → x ≥ 5."
+     ]
+    },
+    {
+     "id": "AB-27",
+     "type": "mcq",
+     "skill": "Factoring",
+     "topic": "Factoring",
+     "stem": "Factor completely: 2x³ − 2x² − 12x.",
+     "options": [
+      "2x(x + 3)(x − 2)",
+      "(2x² − 6x)(x + 2)",
+      "2x(x² − x − 6)",
+      "2x(x − 3)(x + 2)"
+     ],
+     "ans": 3,
+     "exp": "2x(x² − x − 6) = 2x(x − 3)(x + 2).",
+     "why": [
+      "That gives +x in the middle; you need −x.",
+      "Take the GCF 2x out first and finish factoring.",
+      "x² − x − 6 still factors.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-28",
+     "type": "mcq",
+     "skill": "Factoring",
+     "topic": "Factoring",
+     "stem": "Factor x³ − 125.",
+     "options": [
+      "(x − 5)(x² − 5x + 25)",
+      "(x − 5)³",
+      "(x − 5)(x² + 10x + 25)",
+      "(x − 5)(x² + 5x + 25)"
+     ],
+     "ans": 3,
+     "exp": "a = x, b = 5: (x − 5)(x² + 5x + 25).",
+     "why": [
+      "Difference of cubes: the middle sign is Opposite (+).",
+      "(x − 5)³ has x² and x terms.",
+      "The middle term is ab = 5x, not 2ab.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-29",
+     "type": "mcq",
+     "skill": "Rational exponents",
+     "topic": "Rational exponents",
+     "stem": "Simplify (x¹ᐟ²·x¹ᐟ³)⁶.",
+     "options": [
+      "x⁵ᐟ⁶",
+      "x³⁶",
+      "x¹ᐟ⁶",
+      "x⁵"
+     ],
+     "ans": 3,
+     "exp": "x¹ᐟ²⁺¹ᐟ³ = x⁵ᐟ⁶; (x⁵ᐟ⁶)⁶ = x⁵.",
+     "why": [
+      "Raise to the 6th: (x⁵ᐟ⁶)⁶ = x⁵.",
+      "Add 1/2 + 1/3 = 5/6 first, then multiply by 6.",
+      "Exponents add when multiplying: 1/2 + 1/3 = 5/6.",
+      ""
+     ]
+    },
+    {
+     "id": "AB-30",
+     "type": "mcq",
+     "skill": "Complex numbers",
+     "topic": "Complex numbers",
+     "stem": "Simplify i³⁷ − i¹⁸.",
+     "options": [
+      "i − 1",
+      "1 + i",
+      "−1 + i",
+      "0"
+     ],
+     "ans": 1,
+     "exp": "37 = 36 + 1 → i; 18 = 16 + 2 → −1. i − (−1) = 1 + i.",
+     "why": [
+      "i¹⁸ = i² = −1, and subtracting −1 adds 1.",
+      "",
+      "i³⁷ = i, then − (−1) = +1: 1 + i.",
+      "i³⁷ = i and i¹⁸ = −1; they're different."
+     ]
+    }
+   ]
+  }
+ ]
+}

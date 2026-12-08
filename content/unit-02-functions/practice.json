@@ -1,0 +1,691 @@
+{
+ "sections": [
+  {
+   "name": "Practice Set A",
+   "mode": "practice",
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "B1-1",
+     "type": "mcq",
+     "skill": "Domain",
+     "topic": "Domain",
+     "stem": "What is the domain of f(x) = √(6 − 2x)?",
+     "options": [
+      "[3, ∞)",
+      "(−∞, 3)",
+      "(−∞, 3]",
+      "(−∞, −3]"
+     ],
+     "ans": 2,
+     "exp": "6 − 2x ≥ 0 → x ≤ 3.",
+     "why": [
+      "6 − 2x ≥ 0 → −2x ≥ −6 → x ≤ 3 (flip).",
+      "x = 3 gives √0 = 0, which is fine: bracket.",
+      "",
+      "6 − 2x ≥ 0 gives x ≤ +3."
+     ]
+    },
+    {
+     "id": "B1-2",
+     "type": "mcq",
+     "skill": "Domain",
+     "topic": "Domain",
+     "stem": "What is the domain of f(x) = (x + 1)/(x² − 4x)?",
+     "options": [
+      "All reals except −1, 0 and 4",
+      "All reals except 4",
+      "All reals except 0 and 4",
+      "All reals except ±2"
+     ],
+     "ans": 2,
+     "exp": "x(x − 4) = 0 at x = 0 and 4.",
+     "why": [
+      "The numerator can be 0; only the denominator matters.",
+      "x² − 4x = x(x − 4) is 0 at x = 0 too.",
+      "",
+      "x² − 4x isn't x² − 4."
+     ]
+    },
+    {
+     "id": "B1-3",
+     "type": "mcq",
+     "skill": "Function notation",
+     "topic": "Function notation",
+     "stem": "f(x) = x² − 1. Find f(x − 3).",
+     "options": [
+      "x² − 4",
+      "x² − 6x + 8",
+      "x² − 6x + 10",
+      "x² − 3x − 1"
+     ],
+     "ans": 1,
+     "exp": "(x − 3)² − 1 = x² − 6x + 9 − 1.",
+     "why": [
+      "(x − 3)² has a middle term: x² − 6x + 9.",
+      "",
+      "(x − 3)² − 1 = x² − 6x + 9 − 1 = … + 8.",
+      "Square the whole x − 3."
+     ]
+    },
+    {
+     "id": "B1-4",
+     "type": "mcq",
+     "skill": "Rate of change",
+     "topic": "Rate of change",
+     "stem": "Find the average rate of change of f(x) = 2x² + x − 1 on [−1, 2].",
+     "options": [
+      "3",
+      "4",
+      "9",
+      "1"
+     ],
+     "ans": 0,
+     "exp": "f(2) = 8 + 2 − 1 = 9; f(−1) = 2 − 1 − 1 = 0. 9/3 = 3.",
+     "why": [
+      "",
+      "f(2) = 8 + 2 − 1 = 9 and f(−1) = 0: 9/3 = 3.",
+      "Divide by the change in x, 3.",
+      "f(−1) = 2 − 1 − 1 = 0."
+     ]
+    },
+    {
+     "id": "B1-5",
+     "type": "mcq",
+     "skill": "Continuity",
+     "topic": "Continuity",
+     "stem": "f(x) = (x² − x − 6)/(x − 3). What is at x = 3?",
+     "options": [
+      "A hole at (3, 0)",
+      "A hole at (3, 5)",
+      "A vertical asymptote at x = 3",
+      "A hole at (−2, 0)"
+     ],
+     "ans": 1,
+     "exp": "(x − 3)(x + 2)/(x − 3) = x + 2; at x = 3, y = 5.",
+     "why": [
+      "Simplified, f = x + 2; plug in 3 to get the hole's y: 5.",
+      "",
+      "x − 3 cancels: it's a hole.",
+      "−2 is a zero, not where the factor cancels."
+     ]
+    },
+    {
+     "id": "B1-6",
+     "type": "mcq",
+     "skill": "Symmetry",
+     "topic": "Symmetry",
+     "stem": "f(x) = x⁴ − x² + 3 is:",
+     "options": [
+      "Odd",
+      "Even",
+      "Neither",
+      "Both even and odd"
+     ],
+     "ans": 1,
+     "exp": "f(−x) = f(x).",
+     "why": [
+      "f(−x) = x⁴ − x² + 3 = f(x).",
+      "",
+      "All even powers plus a constant: even.",
+      "Only the zero function is both."
+     ]
+    },
+    {
+     "id": "B1-7",
+     "type": "mcq",
+     "skill": "End behavior",
+     "topic": "End behavior",
+     "stem": "Which describes f(x) = −x⁵ + 4x² − 1?",
+     "options": [
+      "As x → ∞, f(x) → −∞",
+      "As x → ∞, f(x) → ∞",
+      "As x → −∞, f(x) → −∞",
+      "Both ends go down"
+     ],
+     "ans": 0,
+     "exp": "Leading term −x⁵.",
+     "why": [
+      "",
+      "Leading −x⁵: negative, so the right end goes down.",
+      "Odd and negative: the left end goes up.",
+      "Odd degree: the ends are opposite."
+     ]
+    },
+    {
+     "id": "B1-8",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Which equation is f(x) = x³ moved right 1 and up 2?",
+     "options": [
+      "g(x) = (x + 1)³ + 2",
+      "g(x) = (x − 2)³ + 1",
+      "g(x) = x³ − 1 + 2",
+      "g(x) = (x − 1)³ + 2"
+     ],
+     "ans": 3,
+     "exp": "Inside: x − 1. Outside: + 2.",
+     "why": [
+      "x + 1 moves left.",
+      "Right 1 is inside (x − 1); up 2 is outside + 2.",
+      "Right 1 must be inside the cube.",
+      ""
+     ]
+    },
+    {
+     "id": "B1-9",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Describe g(x) = −(1/3)(x − 2)³ + 1 compared with x³.",
+     "options": [
+      "Compressed by 1/3, flipped, right 2, up 1",
+      "Stretched by 3, flipped, right 2, up 1",
+      "Compressed by 1/3, flipped, left 2, up 1",
+      "Compressed by 1/3, flipped, right 2, down 1"
+     ],
+     "ans": 0,
+     "exp": "a = −1/3, h = 2, k = 1.",
+     "why": [
+      "",
+      "|a| = 1/3 < 1 compresses vertically.",
+      "x − 2 moves right.",
+      "+ 1 outside moves it up."
+     ]
+    },
+    {
+     "id": "B1-10",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "Write f(x) = √x compressed horizontally by a factor of 1/3, then moved right 2.",
+     "options": [
+      "g(x) = √(3x − 2)",
+      "g(x) = 3√(x − 2)",
+      "g(x) = √(3(x − 2))",
+      "g(x) = √((1/3)(x − 2))"
+     ],
+     "ans": 2,
+     "exp": "Compress by 1/3: √(3x). Right 2: replace x with x − 2.",
+     "why": [
+      "That moves right 2/3; the 3 must multiply (x − 2).",
+      "3 outside is a vertical stretch.",
+      "",
+      "Multiplying x by 1/3 stretches it by 3."
+     ]
+    },
+    {
+     "id": "B1-11",
+     "type": "mcq",
+     "skill": "Piecewise",
+     "topic": "Piecewise",
+     "stem": "f(x) = −x if x < 0; x² if 0 ≤ x < 3; 7 if x ≥ 3. Find f(−2) + f(3).",
+     "options": [
+      "11",
+      "9",
+      "5",
+      "13"
+     ],
+     "ans": 1,
+     "exp": "f(−2) = 2; f(3) = 7. Sum 9.",
+     "why": [
+      "f(3) = 7 (x ≥ 3), not 3² = 9; and f(−2) = 2.",
+      "",
+      "f(−2) = −(−2) = +2.",
+      "f(3) uses the last piece: 7."
+     ]
+    },
+    {
+     "id": "B1-12",
+     "type": "mcq",
+     "skill": "Composition",
+     "topic": "Composition",
+     "stem": "f(x) = x³ and g(x) = 4x − 3. Find (f ∘ g)(x).",
+     "options": [
+      "4x³ − 3",
+      "64x³ − 144x² + 108x + 27",
+      "64x³ − 48x² + 36x − 27",
+      "64x³ − 144x² + 108x − 27"
+     ],
+     "ans": 3,
+     "exp": "(4x − 3)³ = 64x³ − 144x² + 108x − 27.",
+     "why": [
+      "That's g(f(x)).",
+      "(−3)³ = −27, not +27.",
+      "Use (a − b)³ = a³ − 3a²b + 3ab² − b³.",
+      ""
+     ]
+    },
+    {
+     "id": "B1-13",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "Find the inverse of f(x) = ⁵√x − 2.",
+     "options": [
+      "f⁻¹(x) = (x + 2)⁵",
+      "f⁻¹(x) = x⁵ + 2",
+      "f⁻¹(x) = (x − 2)⁵",
+      "f⁻¹(x) = 1/(⁵√x − 2)"
+     ],
+     "ans": 0,
+     "exp": "x = ⁵√y − 2 → x + 2 = ⁵√y → y = (x + 2)⁵.",
+     "why": [
+      "",
+      "Undo in reverse: add 2 first, then raise to the 5th.",
+      "Undo − 2 by adding 2.",
+      "An inverse isn't a reciprocal."
+     ]
+    },
+    {
+     "id": "B1-14",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "f(x) = (2x + 1)/(x − 3). Find f⁻¹(x).",
+     "options": [
+      "(x − 3)/(2x + 1)",
+      "(3x − 1)/(x − 2)",
+      "(3x + 1)/(x + 2)",
+      "(3x + 1)/(x − 2)"
+     ],
+     "ans": 3,
+     "exp": "x = (2y + 1)/(y − 3) → xy − 3x = 2y + 1 → y(x − 2) = 3x + 1.",
+     "why": [
+      "That's 1/f(x).",
+      "x(y − 3) = 2y + 1 → xy − 2y = 3x + 1.",
+      "y(x − 2) = 3x + 1, so divide by x − 2.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show your work",
+   "mode": "practice",
+   "tips": [
+    "Write every step on paper, as you would on the test, then open the worked solution and mark yourself.",
+    "Parts with a single number or short answer check themselves when you type it."
+   ],
+   "questions": [
+    {
+     "id": "W1",
+     "type": "frq",
+     "topic": "Key features",
+     "title": "Key features",
+     "stem": "f(x) = −x² + 2x + 8.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Zeros",
+       "model": "−(x² − 2x − 8) = −(x − 4)(x + 2) = 0 → x = 4, −2."
+      },
+      {
+       "k": "b",
+       "prompt": "Relative max (point)",
+       "model": "x = −b/(2a) = −2/(−2) = 1; f(1) = −1 + 2 + 8 = 9. (1, 9).",
+       "accept": [
+        "(1,9)",
+        "(1, 9)"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "Increasing and decreasing intervals",
+       "model": "Opens down: increasing (−∞, 1), decreasing (1, ∞)."
+      },
+      {
+       "k": "d",
+       "prompt": "Range",
+       "model": "(−∞, 9].",
+       "accept": [
+        "(-∞,9]",
+        "(−∞, 9]",
+        "(-inf,9]"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "type": "frq",
+     "topic": "Continuity",
+     "title": "Continuity",
+     "stem": "Find and classify each discontinuity.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "f(x) = (x + 2)/(x² − 4)",
+       "model": "(x + 2)/((x − 2)(x + 2)) = 1/(x − 2). Hole at x = −2 (point (−2, −1/4)); infinite discontinuity at x = 2."
+      },
+      {
+       "k": "b",
+       "prompt": "g(x) = x² for x < 1; 3x − 1 for x ≥ 1",
+       "model": "Left height 1, right height 2: jump at x = 1."
+      }
+     ]
+    },
+    {
+     "id": "W3",
+     "type": "frq",
+     "topic": "Even and odd",
+     "title": "Even and odd",
+     "stem": "Show whether each is even, odd or neither.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "f(x) = 3x⁵ − x",
+       "model": "f(−x) = −3x⁵ + x = −f(x): odd.",
+       "accept": [
+        "odd"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "g(x) = x² − 4x",
+       "model": "g(−x) = x² + 4x: not g(x), not −g(x). Neither.",
+       "accept": [
+        "neither"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W4",
+     "type": "frq",
+     "topic": "Transformations",
+     "title": "Transformations",
+     "stem": "Start from the parent function.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Describe g(x) = |2x + 6| − 1 (factor first)",
+       "model": "|2(x + 3)| − 1: horizontal compression by 1/2, left 3, down 1."
+      },
+      {
+       "k": "b",
+       "prompt": "Write: f(x) = 1/x, reflected across the x-axis, left 4, up 2",
+       "model": "g(x) = −1/(x + 4) + 2."
+      }
+     ]
+    },
+    {
+     "id": "W5",
+     "type": "frq",
+     "topic": "Composition",
+     "title": "Composition",
+     "stem": "f(x) = x² − 2x and g(x) = x + 1.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(f ∘ g)(x)",
+       "model": "(x + 1)² − 2(x + 1) = x² + 2x + 1 − 2x − 2 = x² − 1."
+      },
+      {
+       "k": "b",
+       "prompt": "(g ∘ f)(3)",
+       "model": "f(3) = 3; g(3) = 4.",
+       "accept": [
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W6",
+     "type": "frq",
+     "topic": "Inverses",
+     "title": "Inverses",
+     "stem": "Find the inverse and verify by composition.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "f(x) = 4x − 7",
+       "model": "x = 4y − 7 → y = (x + 7)/4. Check f((x + 7)/4) = x + 7 − 7 = x ✓."
+      },
+      {
+       "k": "b",
+       "prompt": "g(x) = x³ + 1",
+       "model": "x = y³ + 1 → y = ∛(x − 1). Check g(∛(x − 1)) = x − 1 + 1 = x ✓."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit test practice",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, no notes, paper and a calculator.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "BM-1",
+     "type": "mcq",
+     "skill": "Domain",
+     "topic": "Domain",
+     "stem": "Domain of f(x) = √(x + 2)/(x − 5)?",
+     "options": [
+      "(−2, ∞)",
+      "[−2, ∞)",
+      "[−2, 5) ∪ (5, ∞)",
+      "(−∞, 5) ∪ (5, ∞)"
+     ],
+     "ans": 2,
+     "exp": "x ≥ −2 and x ≠ 5.",
+     "why": [
+      "x = −2 gives √0 = 0, which is allowed; x = 5 isn't.",
+      "x = 5 makes the denominator 0.",
+      "",
+      "x + 2 must be ≥ 0."
+     ]
+    },
+    {
+     "id": "BM-2",
+     "type": "mcq",
+     "skill": "Function notation",
+     "topic": "Function notation",
+     "stem": "f(x) = x² + x. Simplify f(a + 1) − f(a).",
+     "options": [
+      "2a + 2",
+      "1",
+      "2a + 1",
+      "a² + 2a + 2"
+     ],
+     "ans": 0,
+     "exp": "a² + 3a + 2 − a² − a = 2a + 2.",
+     "why": [
+      "",
+      "f(a + 1) = a² + 3a + 2, minus a² + a.",
+      "(a + 1)² + (a + 1) = a² + 3a + 2.",
+      "Subtract f(a) too."
+     ]
+    },
+    {
+     "id": "BM-3",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "g(x) = √(−x) + 2 compared with √x:",
+     "options": [
+      "Reflected over the x-axis, up 2",
+      "Reflected over the y-axis, left 2",
+      "Reflected over the y-axis, up 2",
+      "Shifted left, up 2"
+     ],
+     "ans": 2,
+     "exp": "f(−x) mirrors across the y-axis.",
+     "why": [
+      "−x inside flips left-right.",
+      "+ 2 outside moves up.",
+      "",
+      "−x is a reflection, not a shift."
+     ]
+    },
+    {
+     "id": "BM-4",
+     "type": "mcq",
+     "skill": "Composition",
+     "topic": "Composition",
+     "stem": "f(x) = 1/x and g(x) = x − 2. Domain of (f ∘ g)(x)?",
+     "options": [
+      "All reals except 2",
+      "All reals except 0",
+      "All real numbers",
+      "x > 2"
+     ],
+     "ans": 0,
+     "exp": "1/(x − 2).",
+     "why": [
+      "",
+      "f(g(x)) = 1/(x − 2): x ≠ 2.",
+      "x = 2 makes g(x) = 0, which f can't take.",
+      "x < 2 works too."
+     ]
+    },
+    {
+     "id": "BM-5",
+     "type": "mcq",
+     "skill": "Inverses",
+     "topic": "Inverses",
+     "stem": "Find f⁻¹(x) for f(x) = 5∛x − 2.",
+     "options": [
+      "f⁻¹(x) = (x + 2)³/5",
+      "f⁻¹(x) = ((x + 2)/5)³",
+      "f⁻¹(x) = ((x − 2)/5)³",
+      "f⁻¹(x) = 5(x + 2)³"
+     ],
+     "ans": 1,
+     "exp": "x = 5∛y − 2 → (x + 2)/5 = ∛y.",
+     "why": [
+      "Divide by 5 before cubing.",
+      "",
+      "Undo − 2 by adding 2.",
+      "Undo × 5 by dividing."
+     ]
+    },
+    {
+     "id": "BM-6",
+     "type": "mcq",
+     "skill": "Continuity",
+     "topic": "Continuity",
+     "stem": "f(x) = (x² − 1)/(x² − x). Which is true?",
+     "options": [
+      "Asymptotes at x = 0 and 1",
+      "Hole at x = 1, asymptote at x = 0",
+      "Holes at x = 0 and 1",
+      "Hole at x = 0, asymptote at x = 1"
+     ],
+     "ans": 1,
+     "exp": "(x + 1)/x after cancelling x − 1.",
+     "why": [
+      "x − 1 cancels: (x + 1)(x − 1)/(x(x − 1)).",
+      "",
+      "x doesn't cancel, so x = 0 is an asymptote.",
+      "It's the other way round."
+     ]
+    },
+    {
+     "id": "BM-7",
+     "type": "mcq",
+     "skill": "Rate of change",
+     "topic": "Rate of change",
+     "stem": "Average rate of change of f(x) = 2ˣ on [1, 3]?",
+     "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+     ],
+     "ans": 3,
+     "exp": "(8 − 2)/2 = 3.",
+     "why": [
+      "(8 − 2)/(3 − 1) = 3.",
+      "f(3) = 8, f(1) = 2.",
+      "Divide by 2, not by 1.5.",
+      ""
+     ]
+    },
+    {
+     "id": "BM-8",
+     "type": "mcq",
+     "skill": "Extrema",
+     "topic": "Extrema",
+     "stem": "f(x) = x² − 6x + 5. Decreasing on:",
+     "options": [
+      "(3, ∞)",
+      "(−∞, 3)",
+      "(−∞, −4)",
+      "(1, 5)"
+     ],
+     "ans": 1,
+     "exp": "Vertex at x = 3; opens up.",
+     "why": [
+      "Opens up: it falls before the vertex.",
+      "",
+      "−4 is the minimum value, a y.",
+      "Those are the zeros."
+     ]
+    },
+    {
+     "id": "BM-9",
+     "type": "mcq",
+     "skill": "Piecewise",
+     "topic": "Piecewise",
+     "stem": "f(x) = ⟦x⟧ + 1. What is f(−0.5)?",
+     "options": [
+      "1",
+      "0.5",
+      "−1",
+      "0"
+     ],
+     "ans": 3,
+     "exp": "⟦−0.5⟧ = −1; −1 + 1 = 0.",
+     "why": [
+      "⟦−0.5⟧ = −1 (round down).",
+      "Greatest integer gives an integer.",
+      "−1 + 1 = 0.",
+      ""
+     ]
+    },
+    {
+     "id": "BM-10",
+     "type": "mcq",
+     "skill": "Symmetry",
+     "topic": "Symmetry",
+     "stem": "If f is even and f(3) = −2, what is f(−3)?",
+     "options": [
+      "−2",
+      "2",
+      "3",
+      "−3"
+     ],
+     "ans": 0,
+     "exp": "f(−3) = f(3) = −2.",
+     "why": [
+      "",
+      "Even: f(−x) = f(x).",
+      "The output stays −2.",
+      "Even keeps the output the same."
+     ]
+    }
+   ]
+  }
+ ]
+}

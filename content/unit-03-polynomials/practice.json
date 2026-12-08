@@ -1,0 +1,717 @@
+{
+ "sections": [
+  {
+   "name": "Practice Set A",
+   "mode": "practice",
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "C1-1",
+     "type": "mcq",
+     "skill": "Power functions",
+     "topic": "Power functions",
+     "stem": "Which is true of f(x) = −(1/2)x⁷?",
+     "options": [
+      "Both ends down",
+      "Left end down, right end up",
+      "Left end up, right end down",
+      "Symmetric about the y-axis"
+     ],
+     "ans": 2,
+     "exp": "Odd and negative: rises to the left, falls to the right.",
+     "why": [
+      "Odd degree: the ends go opposite ways.",
+      "The negative coefficient flips the usual odd pattern.",
+      "",
+      "Odd power: origin symmetry."
+     ]
+    },
+    {
+     "id": "C1-2",
+     "type": "mcq",
+     "skill": "Multiplicity",
+     "topic": "Multiplicity",
+     "stem": "f(x) = −3x³ + 6x². Which describes its zeros?",
+     "options": [
+      "0, 2, −2",
+      "0 (multiplicity 3)",
+      "0 (multiplicity 2), 2",
+      "0 (multiplicity 2), −2"
+     ],
+     "ans": 2,
+     "exp": "−3x²(x − 2) = 0: 0 twice (touches), 2 once (crosses).",
+     "why": [
+      "−3x²(x − 2) has only two distinct zeros.",
+      "Factor out only x²: −3x²(x − 2).",
+      "",
+      "x − 2 = 0 gives +2."
+     ]
+    },
+    {
+     "id": "C1-3",
+     "type": "mcq",
+     "skill": "Multiplicity",
+     "topic": "Multiplicity",
+     "stem": "f(x) = x³ − 7x² + 16x − 12 has the zero x = 3. What are all its zeros?",
+     "options": [
+      "3, 2, −2",
+      "3 (multiplicity 2), and 2",
+      "3, and 2 (multiplicity 2)",
+      "3, and −2 (multiplicity 2)"
+     ],
+     "ans": 2,
+     "exp": "Synthetic with 3: 1, −4, 4 | 0. x² − 4x + 4 = (x − 2)².",
+     "why": [
+      "x² − 4x + 4 = (x − 2)², not (x − 2)(x + 2).",
+      "Divide by (x − 3) first: x² − 4x + 4.",
+      "",
+      "(x − 2)² = 0 gives +2."
+     ]
+    },
+    {
+     "id": "C1-4",
+     "type": "mcq",
+     "skill": "Division",
+     "topic": "Division",
+     "stem": "(x² − 3x + 5) ÷ (x + 2) = ?",
+     "options": [
+      "x − 5 + 15/(x + 2)",
+      "x − 5 − 5/(x + 2)",
+      "x − 1 + 3/(x + 2)",
+      "x − 5 + 15/(x − 2)"
+     ],
+     "ans": 0,
+     "exp": "Box −2: 1, −5 | 15.",
+     "why": [
+      "",
+      "−5·(−2) = +10, so 5 + 10 = 15.",
+      "Dividing by x + 2 puts −2 in the box.",
+      "The remainder goes over the divisor, x + 2."
+     ]
+    },
+    {
+     "id": "C1-5",
+     "type": "mcq",
+     "skill": "Division",
+     "topic": "Division",
+     "stem": "(x³ + 2x² − 5) ÷ (x² + x − 1) = ?",
+     "options": [
+      "x + 1",
+      "x + 1 − 4/(x² + x − 1)",
+      "x + 3 − (2x + 2)/(x² + x − 1)",
+      "x + 1 + 4/(x² + x − 1)"
+     ],
+     "ans": 1,
+     "exp": "x(x² + x − 1) = x³ + x² − x; left: x² + x − 5; 1·(x² + x − 1); left: −4.",
+     "why": [
+      "(x² + x − 1)(x + 1) = x³ + 2x² − 1, so the remainder is −4.",
+      "",
+      "Subtract: 2x² − x² = x², so the next term is +1.",
+      "−5 − (−1) = −4."
+     ]
+    },
+    {
+     "id": "C1-6",
+     "type": "mcq",
+     "skill": "Factor Theorem",
+     "topic": "Factor Theorem",
+     "stem": "Is x + 3 a factor of f(x) = 2x³ + 5x² − 4x − 3?",
+     "options": [
+      "No, f(3) = 84",
+      "Yes, f(−3) = 0",
+      "No, f(−3) = −6",
+      "Yes, f(3) = 0"
+     ],
+     "ans": 1,
+     "exp": "f(−3) = −54 + 45 + 12 − 3 = 0.",
+     "why": [
+      "Test c = −3 for x + 3, not 3.",
+      "",
+      "2(−27) + 5(9) + 12 − 3 = −54 + 45 + 12 − 3 = 0.",
+      "f(3) = 54 + 45 − 12 − 3 = 84; test c = −3."
+     ]
+    },
+    {
+     "id": "C1-7",
+     "type": "mcq",
+     "skill": "Rational zeros",
+     "topic": "Rational zeros",
+     "stem": "List the possible rational zeros of f(x) = 3x³ − x + 4.",
+     "options": [
+      "±1, ±2, ±4, ±1/3, ±2/3, ±4/3",
+      "±1, ±3, ±1/2, ±1/4, ±3/2, ±3/4",
+      "±1, ±2, ±4",
+      "±1, ±2, ±4, ±3, ±6, ±12"
+     ],
+     "ans": 0,
+     "exp": "p: 1, 2, 4; q: 1, 3.",
+     "why": [
+      "",
+      "p from the constant 4; q from the leading 3.",
+      "Also divide by q = 3.",
+      "Divide by q, don't multiply."
+     ]
+    },
+    {
+     "id": "C1-8",
+     "type": "mcq",
+     "skill": "Descartes",
+     "topic": "Descartes",
+     "stem": "f(x) = 3x⁴ − 2x³ + x² − 5x + 7. Possible positive real zeros?",
+     "options": [
+      "4",
+      "4, 2 or 0",
+      "3 or 1",
+      "4 or 3 or 2 or 1"
+     ],
+     "ans": 1,
+     "exp": "+ − + − +: 4 changes.",
+     "why": [
+      "Also less by even numbers: 4, 2, 0.",
+      "",
+      "Count again: + − + − + has 4 changes.",
+      "The count drops by 2s only: 4, 2 or 0."
+     ]
+    },
+    {
+     "id": "C1-9",
+     "type": "mcq",
+     "skill": "Complex zeros",
+     "topic": "Complex zeros",
+     "stem": "Find all zeros of f(x) = x³ + 6x² + 10x.",
+     "options": [
+      "0, 3 ± i",
+      "0, −3 + 2i, −3 − 2i",
+      "−3 + i, −3 − i",
+      "0, −3 + i, −3 − i"
+     ],
+     "ans": 3,
+     "exp": "x(x² + 6x + 10); quadratic formula: −3 ± i.",
+     "why": [
+      "x = (−6 ± √(36 − 40))/2 = −3 ± i.",
+      "√(−4) = 2i, then divide by 2: ± i.",
+      "Factoring out x gives the zero 0.",
+      ""
+     ]
+    },
+    {
+     "id": "C1-10",
+     "type": "mcq",
+     "skill": "Writing polynomials",
+     "topic": "Writing polynomials",
+     "stem": "Write a polynomial with integer coefficients and zeros 3 and 2i.",
+     "options": [
+      "x³ − 3x² + 4x − 12",
+      "x² − (3 + 2i)x + 6i",
+      "x³ − 3x² − 4x + 12",
+      "x³ + 3x² + 4x + 12"
+     ],
+     "ans": 0,
+     "exp": "(x − 3)(x² + 4).",
+     "why": [
+      "",
+      "Real coefficients need −2i as well.",
+      "(x − 2i)(x + 2i) = x² + 4.",
+      "The zero 3 gives (x − 3)."
+     ]
+    },
+    {
+     "id": "C1-11",
+     "type": "mcq",
+     "skill": "Writing polynomials",
+     "topic": "Writing polynomials",
+     "stem": "Least-degree polynomial with zeros 3 and 1 + √5 (integer coefficients)?",
+     "options": [
+      "x² − 2x − 4",
+      "x³ − 5x² + 12x − 18",
+      "x³ − 5x² + 2x + 12",
+      "x³ − 2x² − 4x + 12"
+     ],
+     "ans": 2,
+     "exp": "(x − (1 + √5))(x − (1 − √5)) = x² − 2x − 4; times (x − 3): x³ − 5x² + 2x + 12.",
+     "why": [
+      "Include the zero 3 too.",
+      "(x − 1)² − 5, not + 5: x² − 2x − 4.",
+      "",
+      "Multiply every term of x² − 2x − 4 by (x − 3)."
+     ]
+    },
+    {
+     "id": "C1-12",
+     "type": "mcq",
+     "skill": "Rational functions",
+     "topic": "Rational functions",
+     "stem": "f(x) = (x² − 25)/(2x + 8). Which is true?",
+     "options": [
+      "HA y = 1/2; VA x = −4",
+      "No HA; VA x = −4",
+      "No HA; VA x = −8",
+      "Hole at x = 5; VA x = −4"
+     ],
+     "ans": 1,
+     "exp": "2x + 8 = 2(x + 4); nothing cancels.",
+     "why": [
+      "Top degree 2 > bottom 1: no HA.",
+      "",
+      "2x + 8 = 0 at x = −4.",
+      "x − 5 doesn't cancel: it's an x-intercept."
+     ]
+    },
+    {
+     "id": "C1-13",
+     "type": "mcq",
+     "skill": "Rational functions",
+     "topic": "Rational functions",
+     "stem": "f(x) = −2x/(6x + 5). What is its horizontal asymptote?",
+     "options": [
+      "y = 0",
+      "y = 3",
+      "y = −2/5",
+      "y = −1/3"
+     ],
+     "ans": 3,
+     "exp": "−2/6 = −1/3.",
+     "why": [
+      "Equal degrees: divide the leading coefficients.",
+      "Divide −2 by 6, not 6 by 2.",
+      "Use leading coefficients: −2 and 6.",
+      ""
+     ]
+    },
+    {
+     "id": "C1-14",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve (x − 9)(x − 4)(x + 5) > 0.",
+     "options": [
+      "(−5, 4) ∪ (9, ∞)",
+      "(−∞, −5) ∪ (4, 9)",
+      "(4, 9)",
+      "[−5, 4] ∪ [9, ∞)"
+     ],
+     "ans": 0,
+     "exp": "Critical −5, 4, 9; signs − + − +.",
+     "why": [
+      "",
+      "Test 0: (−9)(−4)(5) > 0, so (−5, 4) is in.",
+      "Test 5: (−4)(1)(10) < 0.",
+      "> is strict: no endpoints."
+     ]
+    },
+    {
+     "id": "C1-15",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve (x − 2)/(x − 6) < 0.",
+     "options": [
+      "(−∞, 2) ∪ (6, ∞)",
+      "[2, 6)",
+      "(−6, −2)",
+      "(2, 6)"
+     ],
+     "ans": 3,
+     "exp": "Middle interval negative.",
+     "why": [
+      "Test 3: 1/(−3) < 0, so the middle.",
+      "< is strict, so 2 is out.",
+      "The critical numbers are +2 and +6.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Show your work",
+   "mode": "practice",
+   "tips": [
+    "Write every step on paper, as you would on the test, then open the worked solution and mark yourself.",
+    "Parts with a single number or short answer check themselves when you type it."
+   ],
+   "questions": [
+    {
+     "id": "W1",
+     "type": "frq",
+     "topic": "Graphing polynomials",
+     "title": "Graphing polynomials",
+     "stem": "f(x) = 9x⁴ − 12x³ + 4x².",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Factor completely",
+       "model": "x²(9x² − 12x + 4) = x²(3x − 2)²."
+      },
+      {
+       "k": "b",
+       "prompt": "Zeros with multiplicity",
+       "model": "0 (multiplicity 2) and 2/3 (multiplicity 2)."
+      },
+      {
+       "k": "c",
+       "prompt": "Where does it cross the x-axis?",
+       "model": "Nowhere: both multiplicities are even, so it touches at 0 and 2/3."
+      },
+      {
+       "k": "d",
+       "prompt": "End behavior",
+       "model": "Degree 4, positive: both ends up."
+      }
+     ]
+    },
+    {
+     "id": "W2",
+     "type": "frq",
+     "topic": "Division",
+     "title": "Division",
+     "stem": "Divide (5x⁴ + 7x³ − 3x² + 2) by (x + 2).",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Synthetic setup",
+       "model": "Box −2; row 5, 7, −3, 0, 2 (0 for the missing x)."
+      },
+      {
+       "k": "b",
+       "prompt": "Quotient and remainder",
+       "model": "5, −3, 3, −6 | 14: 5x³ − 3x² + 3x − 6 + 14/(x + 2)."
+      },
+      {
+       "k": "c",
+       "prompt": "Use the Remainder Theorem: f(−2) = ?",
+       "model": "14.",
+       "accept": [
+        "14"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "W3",
+     "type": "frq",
+     "topic": "All zeros",
+     "title": "All zeros",
+     "stem": "f(x) = x³ − 2x² − 9x + 18.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Possible rational zeros",
+       "model": "±1, ±2, ±3, ±6, ±9, ±18."
+      },
+      {
+       "k": "b",
+       "prompt": "Find all zeros",
+       "model": "Group: x²(x − 2) − 9(x − 2) = (x − 2)(x − 3)(x + 3): 2, 3, −3."
+      }
+     ]
+    },
+    {
+     "id": "W4",
+     "type": "frq",
+     "topic": "Complex zeros",
+     "title": "Complex zeros",
+     "stem": "f(x) = x⁴ − 5x² − 36.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Factor",
+       "model": "(x² − 9)(x² + 4) = (x − 3)(x + 3)(x² + 4)."
+      },
+      {
+       "k": "b",
+       "prompt": "All zeros",
+       "model": "±3, ±2i."
+      }
+     ]
+    },
+    {
+     "id": "W5",
+     "type": "frq",
+     "topic": "Rational graph",
+     "title": "Rational graph",
+     "stem": "f(x) = (x² + x − 6)/(x² − 4).",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "Simplify and find any hole",
+       "model": "(x + 3)(x − 2)/((x + 2)(x − 2)) = (x + 3)/(x + 2); hole at x = 2, y = 5/4: (2, 5/4)."
+      },
+      {
+       "k": "b",
+       "prompt": "Asymptotes",
+       "model": "VA x = −2; HA y = 1."
+      },
+      {
+       "k": "c",
+       "prompt": "Intercepts",
+       "model": "x-int (−3, 0); y-int f(0) = 3/2: (0, 3/2)."
+      }
+     ]
+    },
+    {
+     "id": "W6",
+     "type": "frq",
+     "topic": "Inequalities",
+     "title": "Inequalities",
+     "stem": "Solve each with a sign chart.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "x² − 4x − 5 ≥ 0",
+       "model": "(x − 5)(x + 1) ≥ 0: (−∞, −1] ∪ [5, ∞).",
+       "accept": [
+        "(-∞,-1]∪[5,∞)",
+        "(−∞, −1] ∪ [5, ∞)",
+        "(-inf,-1]u[5,inf)"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "(x − 3)/(x + 8) > 0",
+       "model": "Critical −8, 3: (−∞, −8) ∪ (3, ∞).",
+       "accept": [
+        "(-∞,-8)∪(3,∞)",
+        "(−∞, −8) ∪ (3, ∞)",
+        "(-inf,-8)u(3,inf)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unit test practice",
+   "mode": "exam",
+   "exam": "Mock test",
+   "examTips": [
+    "Treat this like the real test: Timer on, no notes, paper and a calculator.",
+    "Then use Retest Missed Questions."
+   ],
+   "tips": [
+    "Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
+    "After you answer, read the worked solution even if you were right: it shows the fastest clean method."
+   ],
+   "questions": [
+    {
+     "id": "CM-1",
+     "type": "mcq",
+     "skill": "Division",
+     "topic": "Division",
+     "stem": "(x³ − 6x² + 11x − 6) ÷ (x − 1) = ?",
+     "options": [
+      "x² − 7x + 18 − 24/(x − 1)",
+      "x² − 5x + 6 + 1/(x − 1)",
+      "x² − 5x + 6",
+      "x³ − 5x + 6"
+     ],
+     "ans": 2,
+     "exp": "Box 1: 1, −5, 6 | 0.",
+     "why": [
+      "x − 1 puts +1 in the box.",
+      "The remainder is 0.",
+      "",
+      "Dividing lowers the degree by one."
+     ]
+    },
+    {
+     "id": "CM-2",
+     "type": "mcq",
+     "skill": "All zeros",
+     "topic": "All zeros",
+     "stem": "Find all zeros of f(x) = x⁴ − 13x² + 36.",
+     "options": [
+      "±2, ±3",
+      "4, 9",
+      "±2i, ±3i",
+      "2, 3"
+     ],
+     "ans": 0,
+     "exp": "(x² − 4)(x² − 9).",
+     "why": [
+      "",
+      "Those are values of x²; take square roots.",
+      "x² = 4 has real roots.",
+      "Each square root has a ±."
+     ]
+    },
+    {
+     "id": "CM-3",
+     "type": "mcq",
+     "skill": "Testing zeros",
+     "topic": "Testing zeros",
+     "stem": "Which is a zero of f(x) = 2x³ − 5x + 3?",
+     "options": [
+      "x = −1",
+      "x = 3/2",
+      "x = 1",
+      "x = 3"
+     ],
+     "ans": 2,
+     "exp": "f(1) = 2 − 5 + 3 = 0.",
+     "why": [
+      "f(−1) = −2 + 5 + 3 = 6.",
+      "f(3/2) = 6.75 − 7.5 + 3 = 2.25.",
+      "",
+      "f(3) = 54 − 15 + 3 = 42."
+     ]
+    },
+    {
+     "id": "CM-4",
+     "type": "mcq",
+     "skill": "Rational functions",
+     "topic": "Rational functions",
+     "stem": "f(x) = (4x − 1)/(2x + 3). Horizontal asymptote?",
+     "options": [
+      "y = 2",
+      "y = 0",
+      "y = 4",
+      "y = −1/3"
+     ],
+     "ans": 0,
+     "exp": "4/2 = 2.",
+     "why": [
+      "",
+      "Equal degrees: 4/2.",
+      "Divide by the bottom's 2.",
+      "Use leading coefficients."
+     ]
+    },
+    {
+     "id": "CM-5",
+     "type": "mcq",
+     "skill": "Rational functions",
+     "topic": "Rational functions",
+     "stem": "f(x) = (x² + 5x + 6)/(x + 3). Where is the hole?",
+     "options": [
+      "(−3, 0)",
+      "(−3, −1)",
+      "(−2, 0)",
+      "VA x = −3"
+     ],
+     "ans": 1,
+     "exp": "(x + 2)(x + 3)/(x + 3) = x + 2.",
+     "why": [
+      "Plug −3 into x + 2: −1.",
+      "",
+      "That's the x-intercept.",
+      "x + 3 cancels: it's a hole."
+     ]
+    },
+    {
+     "id": "CM-6",
+     "type": "mcq",
+     "skill": "Inequalities",
+     "topic": "Inequalities",
+     "stem": "Solve x² > 4x.",
+     "options": [
+      "(4, ∞)",
+      "(−∞, 0) ∪ (4, ∞)",
+      "(0, 4)",
+      "(−∞, 0] ∪ [4, ∞)"
+     ],
+     "ans": 1,
+     "exp": "x(x − 4) > 0.",
+     "why": [
+      "Don't divide by x: it can be negative or 0.",
+      "",
+      "Test 1: 1 > 4 is false.",
+      "> is strict."
+     ]
+    },
+    {
+     "id": "CM-7",
+     "type": "mcq",
+     "skill": "Remainder Theorem",
+     "topic": "Remainder Theorem",
+     "stem": "Find the remainder when x⁵ − 2x + 1 is divided by x + 1.",
+     "options": [
+      "0",
+      "4",
+      "−2",
+      "2"
+     ],
+     "ans": 3,
+     "exp": "f(−1) = −1 + 2 + 1 = 2.",
+     "why": [
+      "That's f(1); x + 1 means test −1.",
+      "(−1)⁵ = −1, not +1.",
+      "−2(−1) = +2: −1 + 2 + 1 = 2.",
+      ""
+     ]
+    },
+    {
+     "id": "CM-8",
+     "type": "mcq",
+     "skill": "Writing polynomials",
+     "topic": "Writing polynomials",
+     "stem": "Write a polynomial with zeros 0 and 2 (multiplicity 2).",
+     "options": [
+      "x³ − 4x",
+      "x³ − 4x² + 4x",
+      "x² − 4x + 4",
+      "x³ + 4x² + 4x"
+     ],
+     "ans": 1,
+     "exp": "x(x − 2)².",
+     "why": [
+      "(x − 2)² isn't x² − 4.",
+      "",
+      "Include the zero 0: multiply by x.",
+      "The zero 2 gives (x − 2)."
+     ]
+    },
+    {
+     "id": "CM-9",
+     "type": "mcq",
+     "skill": "Descartes",
+     "topic": "Descartes",
+     "stem": "f(x) = x⁴ + x³ − x − 1. Possible negative real zeros?",
+     "options": [
+      "1",
+      "3",
+      "2 or 0",
+      "3 or 1"
+     ],
+     "ans": 3,
+     "exp": "f(−x): 3 changes.",
+     "why": [
+      "f(x) has 1 change; negatives use f(−x).",
+      "Also 3 − 2 = 1.",
+      "f(−x) = x⁴ − x³ + x − 1: + − + −, 3 changes.",
+      ""
+     ]
+    },
+    {
+     "id": "CM-10",
+     "type": "mcq",
+     "skill": "Rational functions",
+     "topic": "Rational functions",
+     "stem": "f(x) = (x² − 4x + 1)/(x − 2). Slant asymptote?",
+     "options": [
+      "y = x − 2",
+      "y = x − 6",
+      "y = 1",
+      "y = x − 2 − 3/(x − 2)"
+     ],
+     "ans": 0,
+     "exp": "Box 2: 1, −2 | −3.",
+     "why": [
+      "",
+      "x − 2 puts +2 in the box.",
+      "Degrees differ by 1: it's slanted.",
+      "Drop the remainder."
+     ]
+    }
+   ]
+  }
+ ]
+}

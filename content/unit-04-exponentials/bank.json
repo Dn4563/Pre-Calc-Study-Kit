@@ -1,0 +1,326 @@
+{
+ "sections": [
+  {
+   "name": "Midterm bank",
+   "mode": "bank",
+   "tips": [],
+   "questions": [
+    {
+     "id": "DB-1",
+     "type": "mcq",
+     "skill": "Growth",
+     "topic": "Growth",
+     "stem": "A gym has 850 members and grows 4% per year. About how many members after 6 years?",
+     "options": [
+      "About 1,054",
+      "About 665",
+      "About 1,076",
+      "About 6,400 members"
+     ],
+     "ans": 2,
+     "exp": "850(1.04)⁶ ≈ 1,075.5.",
+     "why": [
+      "That adds 4% of 850 each year; growth compounds.",
+      "0.96 is decay; growth uses 1.04.",
+      "",
+      "4% = 0.04: the factor is 1.04, not 1.4."
+     ]
+    },
+    {
+     "id": "DB-2",
+     "type": "mcq",
+     "skill": "Decay",
+     "topic": "Decay",
+     "stem": "A lake has 3,200 fish and the population drops 7% a year. About how many after 5 years?",
+     "options": [
+      "About 2,226 fish",
+      "About 2,080 fish",
+      "About 4,488 fish",
+      "Fewer than 1 fish"
+     ],
+     "ans": 0,
+     "exp": "3200(0.93)⁵ ≈ 2,226.",
+     "why": [
+      "",
+      "7% of the current amount each year, not of 3,200.",
+      "Decay uses 0.93, not 1.07.",
+      "Keep 93%: use 0.93, not 0.07."
+     ]
+    },
+    {
+     "id": "DB-3",
+     "type": "mcq",
+     "skill": "Half-life",
+     "topic": "Half-life",
+     "stem": "A 400 mg dose has a half-life of 6 hours. About how much is left after 15 hours?",
+     "options": [
+      "160 mg",
+      "About 303.1 mg",
+      "About 70.7 mg",
+      "About 50 mg"
+     ],
+     "ans": 2,
+     "exp": "400(1/2)¹⁵ᐟ⁶ ≈ 70.7.",
+     "why": [
+      "Halving 2.5 times isn't dividing by 2.5.",
+      "The exponent is t/h = 15/6, not 6/15.",
+      "",
+      "15 hours is 2.5 half-lives, not 3."
+     ]
+    },
+    {
+     "id": "DB-4",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$6,500 is invested at 5% compounded quarterly for 9 years. How much interest does it earn?",
+     "options": [
+      "$10,165.63",
+      "$3,583.63",
+      "$2,925.00",
+      "$3,665.63"
+     ],
+     "ans": 3,
+     "exp": "6500(1.0125)³⁶ ≈ 10,165.63; minus 6,500.",
+     "why": [
+      "That's the balance; subtract the $6,500 deposit.",
+      "That's annual compounding; quarterly means n = 4.",
+      "That's simple interest.",
+      ""
+     ]
+    },
+    {
+     "id": "DB-5",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$1,800 at 6.5% compounded continuously for 12 years grows to:",
+     "options": [
+      "$3,926.65",
+      "$3,832.37",
+      "$1,920.89",
+      "$1.35 × 10³⁷"
+     ],
+     "ans": 0,
+     "exp": "1800e⁰˙⁷⁸ ≈ 3,926.65.",
+     "why": [
+      "",
+      "That's annual compounding; continuous uses e.",
+      "Multiply r by t: e⁰˙⁰⁶⁵˙¹² = e⁰˙⁷⁸.",
+      "6.5% = 0.065, so rt = 0.78, not 78."
+     ]
+    },
+    {
+     "id": "DB-6",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$950 at 3% compounded monthly for 20 years grows to:",
+     "options": [
+      "$1,715.81",
+      "$1,729.72",
+      "$1,520.00",
+      "$1,144,610.00"
+     ],
+     "ans": 1,
+     "exp": "950(1.0025)²⁴⁰ ≈ 1,729.72.",
+     "why": [
+      "That's annual compounding.",
+      "",
+      "That's simple interest.",
+      "Divide the rate by 12: 0.03/12 = 0.0025."
+     ]
+    },
+    {
+     "id": "DB-7",
+     "type": "mcq",
+     "skill": "Growth and decay",
+     "topic": "Growth and decay",
+     "stem": "y = 240(0.82)ᵗ. Growth or decay, and at what rate?",
+     "options": [
+      "Decay, 18% per period",
+      "Decay, 82% per period",
+      "Growth, 82% per period",
+      "Decay, 0.18% per period"
+     ],
+     "ans": 0,
+     "exp": "1 − 0.82 = 0.18.",
+     "why": [
+      "",
+      "It keeps 82%, so it loses 18%.",
+      "0.82 < 1 means decay.",
+      "0.18 as a decimal is 18%."
+     ]
+    },
+    {
+     "id": "DB-8",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = 3·2ˣ⁻¹ + 1. Which is true?",
+     "options": [
+      "Range (0, ∞); asymptote y = 0",
+      "Range [1, ∞); asymptote y = 1",
+      "Range (3, ∞); asymptote y = 3 (from the 3)",
+      "Range (1, ∞); asymptote y = 1"
+     ],
+     "ans": 3,
+     "exp": "k = 1, a = 3 > 0: above y = 1.",
+     "why": [
+      "The + 1 lifts the asymptote to y = 1.",
+      "The asymptote value 1 is never reached.",
+      "3 is a stretch; the + 1 sets the asymptote.",
+      ""
+     ]
+    },
+    {
+     "id": "DB-9",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = −(1/2)·3ˣ + 2. What is its y-intercept?",
+     "options": [
+      "(0, 3/2)",
+      "(0, 2)",
+      "(0, −1/2)",
+      "(0, 5/2)"
+     ],
+     "ans": 0,
+     "exp": "f(0) = −1/2 + 2 = 3/2.",
+     "why": [
+      "",
+      "3⁰ = 1, so −1/2 + 2.",
+      "Add the + 2.",
+      "The −1/2 subtracts."
+     ]
+    },
+    {
+     "id": "DB-10",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = −(1/2)·3ˣ + 2. Where is it increasing or decreasing?",
+     "options": [
+      "Increasing on (−∞, ∞)",
+      "Increasing on (0, ∞)",
+      "Decreasing on (−∞, ∞)",
+      "Decreasing, then increasing"
+     ],
+     "ans": 2,
+     "exp": "3ˣ rises; −1/2 times it falls everywhere.",
+     "why": [
+      "−1/2 flips the growth curve, so it falls.",
+      "It never changes direction.",
+      "",
+      "Exponentials never turn around."
+     ]
+    },
+    {
+     "id": "DB-11",
+     "type": "mcq",
+     "skill": "Exponential graphs",
+     "topic": "Exponential graphs",
+     "stem": "f(x) = 2(1/2)ˣ − 4. As x → ∞, f(x) → ?",
+     "options": [
+      "0",
+      "−4",
+      "−∞",
+      "2 − 4 = −2"
+     ],
+     "ans": 1,
+     "exp": "2·0 − 4 = −4.",
+     "why": [
+      "(1/2)ˣ → 0, leaving 2·0 − 4.",
+      "",
+      "Decay levels off at the asymptote y = −4.",
+      "(1/2)ˣ → 0, not 1."
+     ]
+    },
+    {
+     "id": "DB-12",
+     "type": "mcq",
+     "skill": "Transformations",
+     "topic": "Transformations",
+     "stem": "g(x) = −2ˣ⁺⁴ − 1 compared with 2ˣ:",
+     "options": [
+      "Reflect over y-axis, left 4, down 1",
+      "Reflect over x-axis, left 4, down 1",
+      "Reflect over x-axis, right 4, down 1",
+      "Left 4, down 1"
+     ],
+     "ans": 1,
+     "exp": "−(2ˣ⁺⁴) − 1.",
+     "why": [
+      "The minus is outside the power: x-axis.",
+      "",
+      "x + 4 inside moves left.",
+      "The minus in front flips it over the x-axis."
+     ]
+    },
+    {
+     "id": "DB-13",
+     "type": "mcq",
+     "skill": "Interest",
+     "topic": "Interest",
+     "stem": "$4,000 for 10 years at 5%. About how much more does continuous compounding give than annual?",
+     "options": [
+      "About $0",
+      "About $6,594.88",
+      "About $2,594.88",
+      "About $79.30"
+     ],
+     "ans": 3,
+     "exp": "4000e⁰˙⁵ − 4000(1.05)¹⁰ ≈ 6,594.88 − 6,515.58.",
+     "why": [
+      "Continuous adds interest on interest every instant.",
+      "That's the continuous balance, not the difference.",
+      "That's the continuous interest, not the difference.",
+      ""
+     ]
+    },
+    {
+     "id": "DB-14",
+     "type": "mcq",
+     "skill": "Logistic growth",
+     "topic": "Logistic growth",
+     "stem": "P(t) = 900/(1 + 8e⁻⁰˙⁴ᵗ). What is the starting value P(0)?",
+     "options": [
+      "900",
+      "100",
+      "112.5",
+      "8"
+     ],
+     "ans": 1,
+     "exp": "900/(1 + 8) = 100.",
+     "why": [
+      "That's the ceiling, as t grows.",
+      "",
+      "900/8 forgets the 1: 1 + 8 = 9.",
+      "8 is a constant in the formula, not a value."
+     ]
+    },
+    {
+     "id": "DB-15",
+     "type": "mcq",
+     "skill": "Growth",
+     "topic": "Growth",
+     "stem": "A population of 2,500 grows continuously at 2% per year. About how many after 15 years?",
+     "options": [
+      "About 3,365",
+      "About 2,551",
+      "About 3,375",
+      "About 2.67 × 10¹⁶"
+     ],
+     "ans": 2,
+     "exp": "2500e⁰˙³ ≈ 3,374.6.",
+     "why": [
+      "That's yearly growth, 1.02¹⁵; continuous uses e.",
+      "Multiply r by t: e⁰˙³.",
+      "",
+      "2% = 0.02, so rt = 0.3, not 30."
+     ]
+    }
+   ]
+  }
+ ]
+}
