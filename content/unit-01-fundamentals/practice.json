@@ -620,20 +620,20 @@
      "type": "mcq",
      "skill": "Complex numbers",
      "topic": "Complex numbers",
-     "stem": "Simplify (3 + 2i)(3 − 2i) + i².",
+     "stem": "Simplify (2 − i)³/(1 + i).",
      "options": [
-      "14",
-      "12",
-      "13",
-      "5 + i²"
+      "2 − 11i",
+      "−9/2 − (13/2)i",
+      "13/2 − (9/2)i",
+      "−11/2 − (13/2)i"
      ],
      "ans": 1,
-     "exp": "13 + (−1) = 12.",
+     "exp": "(2 − i)² = 3 − 4i; (3 − 4i)(2 − i) = 2 − 11i. (2 − 11i)(1 − i)/2 = (−9 − 13i)/2.",
      "why": [
-      "(3 + 2i)(3 − 2i) = 13, plus i² = −1.",
+      "That's only (2 − i)³; divide by 1 + i too.",
       "",
-      "Add i² = −1 too.",
-      "9 − 4i² = 9 + 4 = 13."
+      "Multiply by the conjugate 1 − i, not 1 + i.",
+      "11i² = −11, so the real part is 2 − 11 = −9."
      ]
     },
     {

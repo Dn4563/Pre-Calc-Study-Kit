@@ -515,22 +515,22 @@
     {
      "id": "DM-1",
      "type": "mcq",
-     "skill": "Logs",
-     "topic": "Logs",
-     "stem": "Rewrite log₅ 125 = 3 in exponential form.",
+     "skill": "Log equations",
+     "topic": "Log equations",
+     "stem": "Solve log₂(x + 6) − log₂ x = 2.",
      "options": [
-      "3⁵ = 125",
-      "125³ = 5",
-      "5³ = 125",
-      "5¹²⁵ = 3"
+      "x = −2",
+      "x = 6",
+      "x = 2",
+      "No solution"
      ],
      "ans": 2,
-     "exp": "log_b x = y ⇔ bʸ = x.",
+     "exp": "log₂((x + 6)/x) = 2 → (x + 6)/x = 4 → x = 2. Check: both logs are defined.",
      "why": [
-      "The base of the log is the base of the power.",
-      "The log value is the exponent.",
+      "x + 6 = 4x → 3x = 6 → x = 2.",
+      "2 is the exponent: (x + 6)/x = 2² = 4.",
       "",
-      "The input 125 is the result of the power."
+      "x = 2 checks: log₂ 8 − log₂ 2 = 3 − 1 = 2."
      ]
     },
     {
@@ -538,20 +538,20 @@
      "type": "mcq",
      "skill": "Logs",
      "topic": "Logs",
-     "stem": "Evaluate log₂ (1/8).",
+     "stem": "Evaluate log₄ 32 − log₉ (1/3).",
      "options": [
-      "−3",
       "3",
-      "−1/3",
-      "1/3"
+      "2",
+      "5/2",
+      "17/2"
      ],
      "ans": 0,
-     "exp": "2⁻³ = 1/8.",
+     "exp": "4⁵ᐟ² = 32 and 9⁻¹ᐟ² = 1/3: 5/2 − (−1/2) = 3.",
      "why": [
       "",
-      "1/8 = 2⁻³.",
-      "The exponent is −3, not its reciprocal.",
-      "2¹ᐟ³ is a cube root of 2."
+      "log₉(1/3) = −1/2; subtracting it adds 1/2.",
+      "Subtract the second log too.",
+      "log₄ 32 is the exponent: 4⁵ᐟ² = 32, not 32/4."
      ]
     },
     {
@@ -685,19 +685,19 @@
      "type": "mcq",
      "skill": "Half-life",
      "topic": "Half-life",
-     "stem": "640 g of a material has a half-life of 10 years. How much is left after 40 years?",
+     "stem": "A sample drops from 640 g to 80 g in 18 hours. What is its half-life?",
      "options": [
-      "160 g",
-      "16 g",
-      "80 g",
-      "40 g"
+      "9 hours",
+      "2.25 hours",
+      "3 hours",
+      "6 hours"
      ],
      "ans": 3,
-     "exp": "640(1/2)⁴ = 40.",
+     "exp": "80/640 = 1/8 = (1/2)³: 3 half-lives in 18 hours, so 6 hours each.",
      "why": [
-      "40/10 = 4 halvings, not 2.",
-      "Halve 4 times: 640/16, not 640/40.",
-      "Count again: 640 → 320 → 160 → 80 → 40.",
+      "640 → 320 → 160 → 80 is 3 halvings, not 2.",
+      "That divides 18 by 8; divide by the 3 halvings.",
+      "18 ÷ 3 halvings = 6.",
       ""
      ]
     },
@@ -706,20 +706,20 @@
      "type": "mcq",
      "skill": "Logistic growth",
      "topic": "Logistic growth",
-     "stem": "f(t) = 1200/(1 + 5e⁻⁰˙³ᵗ). What is f(0)?",
+     "stem": "P(t) = 1200/(1 + 5e⁻⁰˙³ᵗ). About when does P reach 600, half the ceiling?",
      "options": [
-      "200",
-      "1200",
-      "240",
-      "5"
+      "t ≈ 5.4",
+      "t ≈ −5.4",
+      "t ≈ 2.3",
+      "t ≈ 16.7"
      ],
      "ans": 0,
-     "exp": "1200/6 = 200.",
+     "exp": "1 + 5e⁻⁰˙³ᵗ = 2 → e⁻⁰˙³ᵗ = 1/5 → t = ln 5/0.3 ≈ 5.36.",
      "why": [
       "",
-      "That's the ceiling.",
-      "1 + 5 = 6, not 5.",
-      "5 is a constant in the formula, not f(0)."
+      "−0.3t = ln(1/5) = −1.61, so t is positive.",
+      "Set e⁻⁰˙³ᵗ = 1/5, not 1/2.",
+      "Take ln: t = ln 5/0.3, not 5/0.3."
      ]
     }
    ]

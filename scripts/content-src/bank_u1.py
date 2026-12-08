@@ -27,14 +27,14 @@ BANK = [
   "(x − 2)/(x + 5) · 3x(x + 5)/(−2(x − 2)) = 3x/(−2) = −3x/2."),
  ("Rational expressions", "Simplify ((6p + 6)/9) ÷ ((p^2 − 1)/(3p)).", "2p/(p − 1)", [("2p(p + 1)", "p^2 − 1 = (p − 1)(p + 1), which ends up in the denominator."), ("2/(p − 1)", "After flipping, 3p is on top: 6(p + 1)·3p/(9(p − 1)(p + 1)) = 2p/(p − 1)."), ("(p − 1)/(2p)", "Flip the second fraction, not the first.")],
   "6(p + 1)/9 · 3p/((p − 1)(p + 1)) = 18p/(9(p − 1)) = 2p/(p − 1)."),
- ("Rational expressions", "Simplify (x^2 − 16)/(x^2 + 4x).", "(x − 4)/x", [("(x + 4)/x", "x^2 − 16 = (x − 4)(x + 4); the x + 4 cancels, leaving x − 4."), ("−16/(4x)", "Cancel factors, not the x^2 terms."), ("(x − 4)/(x + 4)", "x^2 + 4x = x(x + 4); the x + 4 cancels and x stays.")],
-  "(x − 4)(x + 4)/(x(x + 4)) = (x − 4)/x."),
+ ("Rational expressions", "Simplify ((x^2 − 9)/(x^2 + x − 6)) · ((x^2 − 4)/(3 − x)).", "−x − 2", [("x + 2", "3 − x = −(x − 3): cancelling leaves a −1."), ("−(x + 2)(x − 3)", "x − 3 on top cancels with 3 − x = −(x − 3) on the bottom."), ("−1", "Only common factors cancel; x + 2 stays.")],
+  "(x − 3)(x + 3)/((x + 3)(x − 2)) · (x − 2)(x + 2)/(−(x − 3)) = −(x + 2)."),
  ("Radicals", "Simplify −√54 − 2√24 − √18.", "−7√6 − 3√2", [("−√96", "Radicals with different numbers under them don't combine into one."), ("−3√6 − 3√2", "−√54 = −3√6 and −2√24 = −4√6: total −7√6."), ("−11√6 − 3√2", "−2√24 = −2·2√6 = −4√6, not −8√6.")],
   "−3√6 − 4√6 − 3√2 = −7√6 − 3√2."),
- ("Radicals", "Simplify −2√27 + √12 − 3√3.", "−7√3", [("−3√3", "−2√27 = −2·3√3 = −6√3."), ("−5√3", "√12 = 2√3: −6 + 2 − 3 = −7."), ("−4√12", "Simplify each radical to a multiple of √3 first.")],
-  "−6√3 + 2√3 − 3√3 = −7√3."),
- ("Radical equations", "Solve 3 + √(x − 5) = 9.", "x = 41", [("x = 11", "Isolate the root: √(x − 5) = 6, then square: x − 5 = 36."), ("x = 31", "√(x − 5) = 6 → x − 5 = 36 → x = 41."), ("x = 149", "Subtract 3 before squaring.")],
-  "√(x − 5) = 6 → x − 5 = 36 → x = 41. Check: 3 + 6 = 9 ✓."),
+ ("Radicals", "Simplify 2√(18x^3) − x√(50x), with x > 0.", "x√(2x)", [("11x√(2x)", "Subtract: 6x√(2x) − 5x√(2x)."), ("√(2x)", "6x − 5x = x, so an x stays in front."), ("2x√(2x)", "√(18x^3) = 3x√(2x), so 2√(18x^3) = 6x√(2x).")],
+  "2·3x√(2x) − x·5√(2x) = 6x√(2x) − 5x√(2x) = x√(2x)."),
+ ("Radical equations", "Solve √(2x + 7) − x = 2.", "x = 1", [("x = 1 or x = −3", "Check −3: √1 = 1 but −3 + 2 = −1. Extraneous."), ("x = −3", "√1 = 1 ≠ −1: −3 is extraneous."), ("x = 3 or x = −1", "x^2 + 2x − 3 = (x + 3)(x − 1).")],
+  "√(2x + 7) = x + 2 → 2x + 7 = x^2 + 4x + 4 → x^2 + 2x − 3 = 0 → x = 1 or −3. Only x = 1 checks."),
  ("Radical equations", "Solve √(3x + 4) = −2 − x.", "No solution", [("x = 0", "Check: √4 = 2 but −2 − 0 = −2."), ("x = −1 or x = 0", "x = −1: √1 = 1 but −2 + 1 = −1. Both fail."), ("x = −1", "√1 = 1 ≠ −1, extraneous.")],
   "Square: 3x + 4 = x^2 + 4x + 4 → x^2 + x = 0 → x = 0 or −1. Both make the right side negative. No solution."),
  ("Radical equations", "Solve √(30 − n) = n.", "n = 5", [("n = −6", "Check: √36 = 6 ≠ −6."), ("n = 5 or n = −6", "−6 is extraneous: a square root can't equal a negative."), ("n = 6", "n^2 + n − 30 = 0 → (n + 6)(n − 5) = 0.")],
@@ -55,18 +55,18 @@ BANK = [
   "|3x − 2| = 7 → 3x − 2 = 7 (x = 3) or 3x − 2 = −7 (x = −5/3)."),
  ("Inequalities", "Solve |4x + 2| − 3 ≤ 15.", "−5 ≤ x ≤ 4", [("x ≤ −5 or x ≥ 4", "≤ means within: one piece between."), ("−4 ≤ x ≤ 5", "−18 ≤ 4x + 2 ≤ 18 → −20 ≤ 4x ≤ 16."), ("−13/4 ≤ x ≤ 3", "Add 3 first: |4x + 2| ≤ 18.")],
   "|4x + 2| ≤ 18 → −18 ≤ 4x + 2 ≤ 18 → −5 ≤ x ≤ 4."),
- ("Inequalities", "Solve (6r + 2)/4 > 2.", "r > 1", [("r < 1", "You multiplied by a positive 4: no flip."), ("r > 0", "6r + 2 > 8 → 6r > 6 → r > 1."), ("r > 1/2", "Multiply by 4 first: 6r + 2 > 8.")],
-  "6r + 2 > 8 → r > 1."),
- ("Inequalities", "Solve |x − 2| ≥ 3.", "x ≤ −1 or x ≥ 5", [("−1 ≤ x ≤ 5", "≥ means outside: two rays."), ("x ≤ −1 and x ≥ 5", "No number is both ≤ −1 and ≥ 5: it's \"or\"."), ("x ≤ −5 or x ≥ 1", "x − 2 ≤ −3 → x ≤ −1; x − 2 ≥ 3 → x ≥ 5.")],
-  "x ≤ −1 or x ≥ 5."),
+ ("Inequalities", "Solve (2 − 3x)/4 ≥ (x + 6)/2.", "x ≤ −2", [("x ≥ −2", "Dividing by −5 flips the sign: −5x ≥ 10 → x ≤ −2."), ("x ≤ −1", "Multiply both sides by 4: (x + 6)/2 becomes 2(x + 6)."), ("x ≤ −2/5", "−5x ≥ 10 means x ≤ 10/(−5) = −2.")],
+  "Times 4: 2 − 3x ≥ 2x + 12 → −5x ≥ 10 → x ≤ −2 (flip when dividing by −5)."),
+ ("Inequalities", "Solve |5 − 2x| + 1 > 8.", "x < −1 or x > 6", [("−1 < x < 6", "> means outside: two rays, not one piece."), ("x > −1 or x < 6", "Dividing by −2 flips each inequality."), ("x < −3/2 or x > 13/2", "Subtract 1 first: |5 − 2x| > 7.")],
+  "|5 − 2x| > 7 → 5 − 2x > 7 (x < −1) or 5 − 2x < −7 (x > 6)."),
  ("Factoring", "Factor completely: 2x^3 − 2x^2 − 12x.", "2x(x − 3)(x + 2)", [("2x(x + 3)(x − 2)", "That gives +x in the middle; you need −x."), ("(2x^2 − 6x)(x + 2)", "Take the GCF 2x out first and finish factoring."), ("2x(x^2 − x − 6)", "x^2 − x − 6 still factors.")],
   "2x(x^2 − x − 6) = 2x(x − 3)(x + 2)."),
- ("Factoring", "Factor x^3 − 125.", "(x − 5)(x^2 + 5x + 25)", [("(x − 5)(x^2 − 5x + 25)", "Difference of cubes: the middle sign is Opposite (+)."), ("(x − 5)^3", "(x − 5)^3 has x^2 and x terms."), ("(x − 5)(x^2 + 10x + 25)", "The middle term is ab = 5x, not 2ab.")],
-  "a = x, b = 5: (x − 5)(x^2 + 5x + 25)."),
- ("Rational exponents", "Simplify (x^(1/2)·x^(1/3))^6.", "x^5", [("x^(5/6)", "Raise to the 6th: (x^(5/6))^6 = x^5."), ("x^36", "Add 1/2 + 1/3 = 5/6 first, then multiply by 6."), ("x^(1/6)", "Exponents add when multiplying: 1/2 + 1/3 = 5/6.")],
-  "x^(1/2 + 1/3) = x^(5/6); (x^(5/6))^6 = x^5."),
- ("Complex numbers", "Simplify i^37 − i^18.", "1 + i", [("i − 1", "i^18 = i^2 = −1, and subtracting −1 adds 1."), ("−1 + i", "i^37 = i, then − (−1) = +1: 1 + i."), ("0", "i^37 = i and i^18 = −1; they're different.")],
-  "37 = 36 + 1 → i; 18 = 16 + 2 → −1. i − (−1) = 1 + i."),
+ ("Factoring", "Factor completely: 2x^4 − 54x.", "2x(x − 3)(x^2 + 3x + 9)", [("2x(x − 3)(x^2 − 3x + 9)", "Difference of cubes: the middle sign is Opposite (+3x)."), ("2x(x − 3)^3", "(x − 3)^3 isn't x^3 − 27; it has x^2 and x terms."), ("(2x − 6)(x^3 + 3x^2 + 9x)", "2x − 6 and the cubic still factor: take out 2x first.")],
+  "GCF 2x: 2x(x^3 − 27). Difference of cubes: (x − 3)(x^2 + 3x + 9)."),
+ ("Rational exponents", "Simplify (8x^6/27)^(−2/3).", "9/(4x^4)", [("4x^4/9", "The negative exponent flips the fraction."), ("−4x^4/9", "Negative exponents give reciprocals, not negatives."), ("27/(8x^4)", "Apply the 2/3 to 27 and 8 too: 27^(2/3) = 9.")],
+  "Flip: (27/(8x^6))^(2/3). Cube root: 3/(2x^2). Square: 9/(4x^4)."),
+ ("Complex numbers", "Simplify (1 + i)^6.", "−8i", [("8i", "(2i)^3 = 8i^3, and i^3 = −i."), ("−8", "i^3 = −i, not −1."), ("−8 + 8i", "(2i)^3 = −8i has no real part.")],
+  "(1 + i)^2 = 1 + 2i + i^2 = 2i. (1 + i)^6 = (2i)^3 = 8i^3 = −8i."),
 ]
 
 MOCK = [
@@ -78,8 +78,8 @@ MOCK = [
   "(2(x + 1) − 3x)/(x(x + 1)) = (2 − x)/(x(x + 1))."),
  ("Radicals", "Rationalize 3/(2 + √5).", "−6 + 3√5", [("6 − 3√5", "Denominator 4 − 5 = −1 flips the signs."), ("(6 − 3√5)/9", "(2 + √5)(2 − √5) = 4 − 5 = −1."), ("3/7", "Multiply by the conjugate; don't square parts.")],
   "3(2 − √5)/(4 − 5) = −(6 − 3√5) = −6 + 3√5."),
- ("Complex numbers", "Simplify (3 + 2i)(3 − 2i) + i^2.", "12", [("14", "(3 + 2i)(3 − 2i) = 13, plus i^2 = −1."), ("13", "Add i^2 = −1 too."), ("5 + i^2", "9 − 4i^2 = 9 + 4 = 13.")],
-  "13 + (−1) = 12."),
+ ("Complex numbers", "Simplify (2 − i)^3/(1 + i).", "−9/2 − (13/2)i", [("2 − 11i", "That's only (2 − i)^3; divide by 1 + i too."), ("13/2 − (9/2)i", "Multiply by the conjugate 1 − i, not 1 + i."), ("−11/2 − (13/2)i", "11i^2 = −11, so the real part is 2 − 11 = −9.")],
+  "(2 − i)^2 = 3 − 4i; (3 − 4i)(2 − i) = 2 − 11i. (2 − 11i)(1 − i)/2 = (−9 − 13i)/2."),
  ("Quadratics", "Which describes the solutions of 3x^2 − 2x + 4 = 0?", "Two complex solutions", [("Two real solutions", "Discriminant 4 − 48 = −44 < 0."), ("One real solution", "That needs a discriminant of 0."), ("Two real, rational solutions", "The discriminant is negative.")],
   "b^2 − 4ac = 4 − 48 = −44 < 0."),
  ("Rational equations", "Solve 3/(x − 1) = 2/(x + 2).", "x = −8", [("x = 8", "Cross-multiply: 3(x + 2) = 2(x − 1) → 3x + 6 = 2x − 2."), ("x = −4", "3x + 6 = 2x − 2 → x = −8."), ("x = 1", "x = 1 is excluded.")],
@@ -106,14 +106,17 @@ ck(expand(-3*(2-4*I)*(1+2*I)), -30)
 ck(expand(2*I*(3-I)*(1+4*I)), -22+14*I)
 ck(simplify((x-2)/(x+5)*(3*x**2+15*x)/(4-2*x)), -3*x/2)
 ck(simplify((6*p+6)/9/((p**2-1)/(3*p))), 2*p/(p-1))
-ck(simplify((x**2-16)/(x**2+4*x)), (x-4)/x)
+ck(simplify((x**2-9)/(x**2+x-6)*(x**2-4)/(3-x)), -x-2)
 ck(-sqrt(54)-2*sqrt(24)-sqrt(18), -7*sqrt(6)-3*sqrt(2))
-ck(-2*sqrt(27)+sqrt(12)-3*sqrt(3), -7*sqrt(3))
+xq = symbols('xq', positive=True)
+ck(2*sqrt(18*xq**3)-xq*sqrt(50*xq), xq*sqrt(2*xq))
 ck(expand(5*I/(-2+I)*(-2-I)/(-2-I)), 1-2*I)
 ck(simplify((1+5*I)/(-3-2*I)), -1-I)
 ck(expand(2*x*(x-3)*(x+2)), 2*x**3-2*x**2-12*x)
-ck(expand((x-5)*(x**2+5*x+25)), x**3-125)
-ck(I**37-I**18, 1+I)
+ck(expand(2*x*(x-3)*(x**2+3*x+9)), 2*x**4-54*x)
+ck(simplify((8*xq**6/27)**R(-2, 3)), 9/(4*xq**4))
+ck(set(solve(sqrt(2*x+7)-x-2, x)), {1})
+ck(expand((1+I)**6), -8*I)
 ck((3*a**2*b**-3)**-2, b**6/(9*a**4))
 ck(simplify(2/x-3/(x+1)), (2-x)/(x*(x+1)))
 ck(simplify(3/(2+sqrt(5))), -6+3*sqrt(5))

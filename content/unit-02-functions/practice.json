@@ -648,19 +648,19 @@
      "type": "mcq",
      "skill": "Piecewise",
      "topic": "Piecewise",
-     "stem": "f(x) = ⟦x⟧ + 1. What is f(−0.5)?",
+     "stem": "f(x) = x² − 1 if x < 2; 3x − k if x ≥ 2. What value of k makes f continuous?",
      "options": [
-      "1",
-      "0.5",
-      "−1",
-      "0"
+      "k = −3",
+      "k = 5",
+      "No value works",
+      "k = 3"
      ],
      "ans": 3,
-     "exp": "⟦−0.5⟧ = −1; −1 + 1 = 0.",
+     "exp": "Left piece at 2: 4 − 1 = 3. Right piece: 6 − k. 6 − k = 3 → k = 3.",
      "why": [
-      "⟦−0.5⟧ = −1 (round down).",
-      "Greatest integer gives an integer.",
-      "−1 + 1 = 0.",
+      "Set the pieces equal at 2: 3 = 6 − k → k = 3.",
+      "2² − 1 = 3, not 1.",
+      "Set the pieces equal at x = 2: 3 = 6 − k.",
       ""
      ]
     },
@@ -669,20 +669,20 @@
      "type": "mcq",
      "skill": "Symmetry",
      "topic": "Symmetry",
-     "stem": "If f is even and f(3) = −2, what is f(−3)?",
+     "stem": "f is odd, f(2) = 5 and g(x) = f(x) + 3. Find g(−2).",
      "options": [
       "−2",
-      "2",
-      "3",
-      "−3"
+      "8",
+      "−8",
+      "Can't tell"
      ],
      "ans": 0,
-     "exp": "f(−3) = f(3) = −2.",
+     "exp": "f(−2) = −5, so g(−2) = −5 + 3 = −2.",
      "why": [
       "",
-      "Even: f(−x) = f(x).",
-      "The output stays −2.",
-      "Even keeps the output the same."
+      "Odd: f(−2) = −f(2) = −5, then + 3.",
+      "Add 3 after negating: −5 + 3 = −2.",
+      "Odd means f(−x) = −f(x), so f(−2) = −5 is known."
      ]
     }
    ]

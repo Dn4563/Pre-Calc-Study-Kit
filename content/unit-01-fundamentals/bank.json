@@ -220,20 +220,20 @@
      "type": "mcq",
      "skill": "Rational expressions",
      "topic": "Rational expressions",
-     "stem": "Simplify (x² − 16)/(x² + 4x).",
+     "stem": "Simplify ((x² − 9)/(x² + x − 6)) · ((x² − 4)/(3 − x)).",
      "options": [
-      "(x + 4)/x",
-      "(x − 4)/x",
-      "−16/(4x)",
-      "(x − 4)/(x + 4)"
+      "x + 2",
+      "−x − 2",
+      "−(x + 2)(x − 3)",
+      "−1"
      ],
      "ans": 1,
-     "exp": "(x − 4)(x + 4)/(x(x + 4)) = (x − 4)/x.",
+     "exp": "(x − 3)(x + 3)/((x + 3)(x − 2)) · (x − 2)(x + 2)/(−(x − 3)) = −(x + 2).",
      "why": [
-      "x² − 16 = (x − 4)(x + 4); the x + 4 cancels, leaving x − 4.",
+      "3 − x = −(x − 3): cancelling leaves a −1.",
       "",
-      "Cancel factors, not the x² terms.",
-      "x² + 4x = x(x + 4); the x + 4 cancels and x stays."
+      "x − 3 on top cancels with 3 − x = −(x − 3) on the bottom.",
+      "Only common factors cancel; x + 2 stays."
      ]
     },
     {
@@ -262,20 +262,20 @@
      "type": "mcq",
      "skill": "Radicals",
      "topic": "Radicals",
-     "stem": "Simplify −2√27 + √12 − 3√3.",
+     "stem": "Simplify 2√(18x³) − x√(50x), with x > 0.",
      "options": [
-      "−3√3",
-      "−5√3",
-      "−7√3",
-      "−4√12"
+      "11x√(2x)",
+      "√(2x)",
+      "x√(2x)",
+      "2x√(2x)"
      ],
      "ans": 2,
-     "exp": "−6√3 + 2√3 − 3√3 = −7√3.",
+     "exp": "2·3x√(2x) − x·5√(2x) = 6x√(2x) − 5x√(2x) = x√(2x).",
      "why": [
-      "−2√27 = −2·3√3 = −6√3.",
-      "√12 = 2√3: −6 + 2 − 3 = −7.",
+      "Subtract: 6x√(2x) − 5x√(2x).",
+      "6x − 5x = x, so an x stays in front.",
       "",
-      "Simplify each radical to a multiple of √3 first."
+      "√(18x³) = 3x√(2x), so 2√(18x³) = 6x√(2x)."
      ]
     },
     {
@@ -283,20 +283,20 @@
      "type": "mcq",
      "skill": "Radical equations",
      "topic": "Radical equations",
-     "stem": "Solve 3 + √(x − 5) = 9.",
+     "stem": "Solve √(2x + 7) − x = 2.",
      "options": [
-      "x = 41",
-      "x = 11",
-      "x = 31",
-      "x = 149"
+      "x = 1",
+      "x = 1 or x = −3",
+      "x = −3",
+      "x = 3 or x = −1"
      ],
      "ans": 0,
-     "exp": "√(x − 5) = 6 → x − 5 = 36 → x = 41. Check: 3 + 6 = 9 ✓.",
+     "exp": "√(2x + 7) = x + 2 → 2x + 7 = x² + 4x + 4 → x² + 2x − 3 = 0 → x = 1 or −3. Only x = 1 checks.",
      "why": [
       "",
-      "Isolate the root: √(x − 5) = 6, then square: x − 5 = 36.",
-      "√(x − 5) = 6 → x − 5 = 36 → x = 41.",
-      "Subtract 3 before squaring."
+      "Check −3: √1 = 1 but −3 + 2 = −1. Extraneous.",
+      "√1 = 1 ≠ −1: −3 is extraneous.",
+      "x² + 2x − 3 = (x + 3)(x − 1)."
      ]
     },
     {
@@ -514,19 +514,19 @@
      "type": "mcq",
      "skill": "Inequalities",
      "topic": "Inequalities",
-     "stem": "Solve (6r + 2)/4 > 2.",
+     "stem": "Solve (2 − 3x)/4 ≥ (x + 6)/2.",
      "options": [
-      "r < 1",
-      "r > 0",
-      "r > 1/2",
-      "r > 1"
+      "x ≥ −2",
+      "x ≤ −1",
+      "x ≤ −2/5",
+      "x ≤ −2"
      ],
      "ans": 3,
-     "exp": "6r + 2 > 8 → r > 1.",
+     "exp": "Times 4: 2 − 3x ≥ 2x + 12 → −5x ≥ 10 → x ≤ −2 (flip when dividing by −5).",
      "why": [
-      "You multiplied by a positive 4: no flip.",
-      "6r + 2 > 8 → 6r > 6 → r > 1.",
-      "Multiply by 4 first: 6r + 2 > 8.",
+      "Dividing by −5 flips the sign: −5x ≥ 10 → x ≤ −2.",
+      "Multiply both sides by 4: (x + 6)/2 becomes 2(x + 6).",
+      "−5x ≥ 10 means x ≤ 10/(−5) = −2.",
       ""
      ]
     },
@@ -535,20 +535,20 @@
      "type": "mcq",
      "skill": "Inequalities",
      "topic": "Inequalities",
-     "stem": "Solve |x − 2| ≥ 3.",
+     "stem": "Solve |5 − 2x| + 1 > 8.",
      "options": [
-      "x ≤ −1 or x ≥ 5",
-      "−1 ≤ x ≤ 5",
-      "x ≤ −1 and x ≥ 5",
-      "x ≤ −5 or x ≥ 1"
+      "x < −1 or x > 6",
+      "−1 < x < 6",
+      "x > −1 or x < 6",
+      "x < −3/2 or x > 13/2"
      ],
      "ans": 0,
-     "exp": "x ≤ −1 or x ≥ 5.",
+     "exp": "|5 − 2x| > 7 → 5 − 2x > 7 (x < −1) or 5 − 2x < −7 (x > 6).",
      "why": [
       "",
-      "≥ means outside: two rays.",
-      "No number is both ≤ −1 and ≥ 5: it's \"or\".",
-      "x − 2 ≤ −3 → x ≤ −1; x − 2 ≥ 3 → x ≥ 5."
+      "> means outside: two rays, not one piece.",
+      "Dividing by −2 flips each inequality.",
+      "Subtract 1 first: |5 − 2x| > 7."
      ]
     },
     {
@@ -577,19 +577,19 @@
      "type": "mcq",
      "skill": "Factoring",
      "topic": "Factoring",
-     "stem": "Factor x³ − 125.",
+     "stem": "Factor completely: 2x⁴ − 54x.",
      "options": [
-      "(x − 5)(x² − 5x + 25)",
-      "(x − 5)³",
-      "(x − 5)(x² + 10x + 25)",
-      "(x − 5)(x² + 5x + 25)"
+      "2x(x − 3)(x² − 3x + 9)",
+      "2x(x − 3)³",
+      "(2x − 6)(x³ + 3x² + 9x)",
+      "2x(x − 3)(x² + 3x + 9)"
      ],
      "ans": 3,
-     "exp": "a = x, b = 5: (x − 5)(x² + 5x + 25).",
+     "exp": "GCF 2x: 2x(x³ − 27). Difference of cubes: (x − 3)(x² + 3x + 9).",
      "why": [
-      "Difference of cubes: the middle sign is Opposite (+).",
-      "(x − 5)³ has x² and x terms.",
-      "The middle term is ab = 5x, not 2ab.",
+      "Difference of cubes: the middle sign is Opposite (+3x).",
+      "(x − 3)³ isn't x³ − 27; it has x² and x terms.",
+      "2x − 6 and the cubic still factor: take out 2x first.",
       ""
      ]
     },
@@ -598,19 +598,19 @@
      "type": "mcq",
      "skill": "Rational exponents",
      "topic": "Rational exponents",
-     "stem": "Simplify (x¹ᐟ²·x¹ᐟ³)⁶.",
+     "stem": "Simplify (8x⁶/27)⁻²ᐟ³.",
      "options": [
-      "x⁵ᐟ⁶",
-      "x³⁶",
-      "x¹ᐟ⁶",
-      "x⁵"
+      "4x⁴/9",
+      "−4x⁴/9",
+      "27/(8x⁴)",
+      "9/(4x⁴)"
      ],
      "ans": 3,
-     "exp": "x¹ᐟ²⁺¹ᐟ³ = x⁵ᐟ⁶; (x⁵ᐟ⁶)⁶ = x⁵.",
+     "exp": "Flip: (27/(8x⁶))²ᐟ³. Cube root: 3/(2x²). Square: 9/(4x⁴).",
      "why": [
-      "Raise to the 6th: (x⁵ᐟ⁶)⁶ = x⁵.",
-      "Add 1/2 + 1/3 = 5/6 first, then multiply by 6.",
-      "Exponents add when multiplying: 1/2 + 1/3 = 5/6.",
+      "The negative exponent flips the fraction.",
+      "Negative exponents give reciprocals, not negatives.",
+      "Apply the 2/3 to 27 and 8 too: 27²ᐟ³ = 9.",
       ""
      ]
     },
@@ -619,20 +619,20 @@
      "type": "mcq",
      "skill": "Complex numbers",
      "topic": "Complex numbers",
-     "stem": "Simplify i³⁷ − i¹⁸.",
+     "stem": "Simplify (1 + i)⁶.",
      "options": [
-      "i − 1",
-      "1 + i",
-      "−1 + i",
-      "0"
+      "8i",
+      "−8i",
+      "−8",
+      "−8 + 8i"
      ],
      "ans": 1,
-     "exp": "37 = 36 + 1 → i; 18 = 16 + 2 → −1. i − (−1) = 1 + i.",
+     "exp": "(1 + i)² = 1 + 2i + i² = 2i. (1 + i)⁶ = (2i)³ = 8i³ = −8i.",
      "why": [
-      "i¹⁸ = i² = −1, and subtracting −1 adds 1.",
+      "(2i)³ = 8i³, and i³ = −i.",
       "",
-      "i³⁷ = i, then − (−1) = +1: 1 + i.",
-      "i³⁷ = i and i¹⁸ = −1; they're different."
+      "i³ = −i, not −1.",
+      "(2i)³ = −8i has no real part."
      ]
     }
    ]

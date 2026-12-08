@@ -178,20 +178,20 @@
      "type": "mcq",
      "skill": "Exponential graphs",
      "topic": "Exponential graphs",
-     "stem": "f(x) = −(1/2)·3ˣ + 2. What is its y-intercept?",
+     "stem": "f(x) = −(1/2)·3ˣ⁺¹ + 2. What are its y-intercept and range?",
      "options": [
-      "(0, 3/2)",
-      "(0, 2)",
-      "(0, −1/2)",
-      "(0, 5/2)"
+      "(0, 1/2); range (−∞, 2)",
+      "(0, −5/2); range (−∞, 2)",
+      "(0, 1/2); range (2, ∞)",
+      "(0, 1/2); range (−∞, 2]"
      ],
      "ans": 0,
-     "exp": "f(0) = −1/2 + 2 = 3/2.",
+     "exp": "f(0) = −(1/2)(3) + 2 = 1/2. Flipped below the asymptote y = 2: range (−∞, 2).",
      "why": [
       "",
-      "3⁰ = 1, so −1/2 + 2.",
-      "Add the + 2.",
-      "The −1/2 subtracts."
+      "At x = 0 the exponent is 0 + 1 = 1: 3¹ = 3.",
+      "The minus flips it below the asymptote y = 2.",
+      "y = 2 is an asymptote: never reached."
      ]
     },
     {
@@ -220,20 +220,20 @@
      "type": "mcq",
      "skill": "Exponential graphs",
      "topic": "Exponential graphs",
-     "stem": "f(x) = 2(1/2)ˣ − 4. As x → ∞, f(x) → ?",
+     "stem": "f(x) = 2(1/2)ˣ⁻³ − 4. As x → −∞, what does f(x) do, and what is the asymptote?",
      "options": [
-      "0",
-      "−4",
-      "−∞",
-      "2 − 4 = −2"
+      "−4; asymptote y = −4",
+      "∞; asymptote y = −4",
+      "0; asymptote y = 0",
+      "−∞; asymptote y = −4"
      ],
      "ans": 1,
-     "exp": "2·0 − 4 = −4.",
+     "exp": "(1/2)ˣ⁻³ = 2³⁻ˣ → ∞ as x → −∞. Asymptote y = −4 (on the right).",
      "why": [
-      "(1/2)ˣ → 0, leaving 2·0 − 4.",
+      "It levels at −4 only as x → ∞; to the left it grows.",
       "",
-      "Decay levels off at the asymptote y = −4.",
-      "(1/2)ˣ → 0, not 1."
+      "The − 4 moves the asymptote to y = −4.",
+      "2·(a huge positive) is positive: f → +∞."
      ]
     },
     {
