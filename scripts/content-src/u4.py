@@ -67,8 +67,8 @@ DECKS = [
      "Continuous is the limit as n grows.")),
   ]),
  ]),
- ("Logarithms", "A logarithm answers \"what exponent?\". log_2 8 = 3 because 2^3 = 8. Logs undo exponentials, so they're how you solve for an exponent.", [
-  ("What a log is", "Every log statement is an exponent statement in disguise.", [
+ ("Logarithms (not on the midterm)", "A logarithm answers \"what exponent?\". log_2 8 = 3 because 2^3 = 8. Logs undo exponentials, so they're how you solve for an exponent.", [
+  ("What a log is (not on the midterm)", "Every log statement is an exponent statement in disguise.", [
    ("Logarithm", "log_b x = y means b^y = x: the exponent you need on b to get x.", "log_2 32 = 5 because 2^5 = 32",
     ("Rewrite 2^5 = 32 in log form.", "log_2 32 = 5", [("log_2 5 = 32", "The log equals the exponent, 5."), ("log_5 32 = 2", "The base stays 2."), ("log_32 2 = 5", "The base of the power is the base of the log.")],
      "base 2, exponent 5, result 32.")),
@@ -85,7 +85,7 @@ DECKS = [
     ("Which equals log_5 20?", "log 20 / log 5", [("log 5 / log 20", "The input goes on top."), ("log 4", "20/5 inside a log isn't how it works."), ("log 20 − 5", "Divide the logs; don't subtract 5.")],
      "log_5 20 = log 20/log 5 ≈ 1.86.")),
   ]),
-  ("Log graphs", "y = log_b x is the inverse of y = b^x.", [
+  ("Log graphs (not on the midterm)", "y = log_b x is the inverse of y = b^x.", [
    ("Domain of a log", "You can only take the log of a positive number, so log(x − h) needs x − h > 0. The graph has a vertical asymptote at x = h.", "log(x − 2): x > 2",
     ("What is the domain of f(x) = log(x + 4) − 1?", "(−4, ∞)", [("[−4, ∞)", "log 0 is undefined: −4 is out."), ("(4, ∞)", "x + 4 > 0 gives x > −4."), ("(−∞, ∞)", "Logs need positive inputs.")],
      "x + 4 > 0.")),
@@ -94,8 +94,8 @@ DECKS = [
      "3^2 = 9, so log_3 9 = 2.")),
   ]),
  ]),
- ("Log Properties", "Logs are exponents, so the exponent rules turn into log rules: multiplying adds, dividing subtracts, powers multiply.", [
-  ("Expanding and condensing", "The three rules work in both directions.", [
+ ("Log Properties (not on the midterm)", "Logs are exponents, so the exponent rules turn into log rules: multiplying adds, dividing subtracts, powers multiply.", [
+  ("Expanding and condensing (not on the midterm)", "The three rules work in both directions.", [
    ("Product property", "log_b(MN) = log_b M + log_b N. Why: multiplying powers adds exponents, and logs are exponents.", "log 6 = log 2 + log 3",
     ("Expand log_2(8x).", "3 + log_2 x", [("8 + log_2 x", "log_2 8 = 3."), ("3 · log_2 x", "Products become sums, not products."), ("log_2 8 · log_2 x", "The log of a product is a sum.")],
      "log_2 8 + log_2 x = 3 + log_2 x.")),
@@ -109,7 +109,7 @@ DECKS = [
     ("Condense 2 log x + log 5 − log y.", "log(5x^2/y)", [("log(10x/y)", "2 becomes an exponent on x, not a factor."), ("log(5x^2y)", "Minus means divide by y."), ("log(2x + 5 − y)", "Logs of sums don't combine this way.")],
      "log x^2 + log 5 − log y = log(5x^2/y).")),
   ]),
-  ("Special values", "A log and a power of the same base undo each other.", [
+  ("Special values (not on the midterm)", "A log and a power of the same base undo each other.", [
    ("Log of 1 and of the base", "log_b 1 = 0 (because b^0 = 1) and log_b b = 1 (because b^1 = b).", "log_9 1 = 0; ln e = 1",
     ("Evaluate log_7 7 + ln 1.", "1", [("7", "log_7 7 = 1."), ("2", "ln 1 = 0, not 1."), ("0", "log_7 7 = 1.")],
      "1 + 0.")),
@@ -118,8 +118,8 @@ DECKS = [
      "7 + 4 = 11.")),
   ]),
  ]),
- ("Solving Exponential and Log Equations", "To solve for an exponent, match bases or take a log. To solve a log equation, rewrite it as an exponential. Always check answers in log equations.", [
-  ("Exponential equations", "Isolate the power first, then match bases or take logs.", [
+ ("Solving Exponential and Log Equations (not on the midterm)", "To solve for an exponent, match bases or take a log. To solve a log equation, rewrite it as an exponential. Always check answers in log equations.", [
+  ("Exponential equations (not on the midterm)", "Isolate the power first, then match bases or take logs.", [
    ("Common base method", "If both sides can be written with the same base, set the exponents equal: b^m = b^n means m = n.", "9^x = 27 → 3^(2x) = 3^3 → x = 3/2",
     ("Solve 4^(x + 1) = 8^x.", "x = 2", [("x = 1", "Rewrite both in base 2: 2x + 2 = 3x."), ("x = −2", "2x + 2 = 3x gives x = 2."), ("x = 1/2", "Change both bases before setting exponents equal.")],
      "2^(2x + 2) = 2^(3x) → 2x + 2 = 3x.")),
@@ -133,7 +133,7 @@ DECKS = [
     ("At 5% growth per year, about how long until an amount doubles?", "About 14.2 years", [("About 20 years", "100/5 = 20 ignores compounding."), ("About 0.07 years", "That's ln 1.05/ln 2, upside down."), ("About 13.9 years", "That's continuous growth, ln 2/0.05.")],
      "t = ln 2/ln 1.05 ≈ 14.2.")),
   ]),
-  ("Log equations", "Turn the log equation into an exponential one, then check.", [
+  ("Log equations (not on the midterm)", "Turn the log equation into an exponential one, then check.", [
    ("Solving log equations", "Isolate the log, then rewrite in exponential form: log_b(stuff) = c becomes stuff = b^c.", "log_3 x = 4 → x = 81",
     ("Solve log_2(3x − 1) = 3.", "x = 3", [("x = 7/3", "2^3 = 8, not 6."), ("x = 2", "3x − 1 = 8 → 3x = 9."), ("x = 10/3", "The base is 2: 2^3 = 8, not 3^2.")],
      "3x − 1 = 8 → x = 3.")),
@@ -144,7 +144,7 @@ DECKS = [
     ("Solve log x + log(x − 3) = 1.", "x = 5", [("x = 5 or x = −2", "−2 gives log(−2): undefined."), ("x = −2", "The log of a negative isn't defined."), ("x = 13/2", "Adding logs multiplies: log(x(x − 3)) = 1.")],
      "x(x − 3) = 10 → (x − 5)(x + 2) = 0; reject −2.")),
   ]),
-  ("Modeling", "Pick the model from the shape of the data.", [
+  ("Modeling (not on the midterm)", "Pick the model from the shape of the data.", [
    ("Choosing a regression model", "Match the data's shape: steady multiplying growth → exponential; growth that levels off at a ceiling → logistic; quick rise then slow endless climb → logarithmic; a·x^b curve → power.", "Ceiling → logistic",
     ("Sales rise quickly at first, then level off near 10,000 and stay there. Which model fits best?", "Logistic", [("Exponential", "Growing exponentials never level off."), ("Logarithmic", "Logs keep rising slowly with no ceiling."), ("Linear", "The rate of change isn't constant.")],
      "A ceiling (carrying capacity) means logistic.")),
@@ -227,4 +227,4 @@ WATCH = """# Watch out
 - (deck 5) Isolate the exponential before taking logs: 3e^x + 2 = 20 → e^x = 6 first.
 - (deck 5) Check log answers: an answer that puts 0 or a negative inside a log is extraneous.
 """
-from bank_u4 import BANK, MOCK  # noqa: E402
+from bank_u4 import BANK, MOCK, BANK_DECK  # noqa: E402

@@ -48,7 +48,8 @@
       "title": "Exponential and Logarithmic Functions",
       "blurb": "Exponential graphs, growth and decay, half-life, compound and continuous interest, logistic growth, logarithms and their properties, and solving exponential and log equations.",
       "learnMix": true,
-      "recall": true
+      "recall": true,
+      "note": "Midterm: only Exponential Functions and Growth, Decay and Interest. Logs are not on it."
     }
   ],
   "midterm": {
@@ -68,9 +69,9 @@
       "u3": 25,
       "u4": 10
     },
-    "format": "Mostly multiple choice: 25 each from Units 1, 2 and 3 and 10 from Unit 4, plus 3 show-your-work problems",
+    "format": "Mostly multiple choice: 25 each from Units 1, 2 and 3 and 10 from Unit 4 (exponential functions and growth, decay and interest only), plus 3 show-your-work problems",
     "note": "Practice it on paper with a calculator, the way you'll take it. The Formula Sheet tab has every formula from all four units, and the class review (Pre-Calculus Midterm Review) has its own answer key.",
-    "verify": "Date, 8 A.M. start and the per-unit counts are from David (Dec 8). Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Format from the teacher via David: mostly multiple choice, possibly a few non-multiple-choice questions; the mock adds 3 show-your-work problems. Unit 4 bank covers what the class review covers (exponential graphs, growth and decay, interest): VERIFY whether logs are on it.",
+    "verify": "Date, 8 A.M. start and the per-unit counts are from David (Dec 8). Length: every midterm is 2 hours, 3 with 50% extra time, 4 with 100% (midterm schedule, from David). Format from the teacher via David: mostly multiple choice, possibly a few non-multiple-choice questions; the mock adds 3 show-your-work problems. Unit 4 scope confirmed by David (Dec 9): only Exponential Functions and Growth, Decay and Interest (Unit 4 Decks 1 and 2); logs, log properties and solving exponential and log equations are not on it.",
     "extraTime": "Extended time: until 11 A.M. (+50%) or 12 P.M. (+100%)",
     "frq": {
       "n": 3,
@@ -81,7 +82,7 @@
       ],
       "self": true
     },
-    "scope": "Units 1 to 4: fundamental skills (factoring, rational expressions, radicals, complex numbers, equations and inequalities), functions and their graphs, polynomial and rational functions, and exponential functions (logs: VERIFY).",
+    "scope": "Units 1 to 4: fundamental skills (factoring, rational expressions, radicals, complex numbers, equations and inequalities), functions and their graphs, polynomial and rational functions, and Unit 4 Decks 1 and 2 only: exponential functions, and growth, decay and interest. Logs, log properties and solving exponential and log equations are not on it.",
     "cheat": [
       {
         "title": "How your teacher grades (from your tests)",
@@ -96,6 +97,13 @@
           "Factor Theorem: factored form keeps the divisor, and its c is a zero"
         ]
       }
-    ]
+    ],
+    "decks": {
+      "u4": [
+        1,
+        2
+      ]
+    },
+    "scopeNote": "Midterm: only Exponential Functions and Growth, Decay and Interest. Logs are not on it."
   }
 }

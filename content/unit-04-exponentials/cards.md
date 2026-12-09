@@ -50,11 +50,11 @@
 | Continuous compounding | A = Peʳᵗ: interest added every instant. It gives slightly more than any fixed number of periods. | $1,000 at 5% for 2 years: 1000e⁰˙¹ |
 | Which compounding gives more | More compounding periods a year give a bigger balance and continuous gives the most, but each extra period adds less. | Annual < quarterly < monthly < daily < continuous |
 
-# Deck 3: Logarithms
+# Deck 3: Logarithms (not on the midterm)
 
 > A logarithm answers "what exponent?". log₂ 8 = 3 because 2³ = 8. Logs undo exponentials, so they're how you solve for an exponent.
 
-## What a log is
+## What a log is (not on the midterm)
 
 > Every log statement is an exponent statement in disguise.
 
@@ -66,7 +66,7 @@
 | Evaluating logs | Write the input as a power of the base, then read off the exponent: log₃ 81 = 4 because 3⁴ = 81. | log₅ (1/25) = −2 |
 | Change of base formula | log_b x = log x / log b (or ln x / ln b). It lets a calculator with only log and ln work out any base. | log₃ 20 = log 20/log 3 ≈ 2.73 |
 
-## Log graphs
+## Log graphs (not on the midterm)
 
 > y = log_b x is the inverse of y = bˣ.
 
@@ -75,11 +75,11 @@
 | Domain of a log | You can only take the log of a positive number, so log(x − h) needs x − h > 0. The graph has a vertical asymptote at x = h. | log(x − 2): x > 2 |
 | Log graphs | y = log_b x is bˣ reflected across y = x. It passes through (1, 0) and (b, 1), with a vertical asymptote at x = 0. | log₂ x: (1, 0), (2, 1), (4, 2) |
 
-# Deck 4: Log Properties
+# Deck 4: Log Properties (not on the midterm)
 
 > Logs are exponents, so the exponent rules turn into log rules: multiplying adds, dividing subtracts, powers multiply.
 
-## Expanding and condensing
+## Expanding and condensing (not on the midterm)
 
 > The three rules work in both directions.
 
@@ -90,7 +90,7 @@
 | Power property | log_b(Mᵖ) = p·log_b M: an exponent inside comes out front as a multiplier. | log x⁵ = 5 log x |
 | Condensing logs | Run the properties backward: turn coefficients into exponents first, then combine sums into products and differences into quotients. | 2 ln a + ln b = ln(a²b) |
 
-## Special values
+## Special values (not on the midterm)
 
 > A log and a power of the same base undo each other.
 
@@ -99,11 +99,11 @@
 | Log of 1 and of the base | log_b 1 = 0 (because b⁰ = 1) and log_b b = 1 (because b¹ = b). | log₉ 1 = 0; ln e = 1 |
 | Inverse properties | log_b(bˣ) = x, and b raised to the power log_b x is x: a base and a log of the same base undo each other. | log 10⁷ = 7; ln e⁴ = 4 |
 
-# Deck 5: Solving Exponential and Log Equations
+# Deck 5: Solving Exponential and Log Equations (not on the midterm)
 
 > To solve for an exponent, match bases or take a log. To solve a log equation, rewrite it as an exponential. Always check answers in log equations.
 
-## Exponential equations
+## Exponential equations (not on the midterm)
 
 > Isolate the power first, then match bases or take logs.
 
@@ -114,7 +114,7 @@
 | Isolate first | Before taking logs, get the exponential alone: undo any added constant, then divide off any coefficient. | 2·3ˣ + 1 = 19 → 3ˣ = 9 |
 | Doubling time | To find when an amount doubles, set a·bᵗ = 2a, cancel a, and solve bᵗ = 2 with logs. | 1.05ᵗ = 2 → t = ln 2/ln 1.05 |
 
-## Log equations
+## Log equations (not on the midterm)
 
 > Turn the log equation into an exponential one, then check.
 
@@ -124,7 +124,7 @@
 | One-to-one property of logs | If log_b M = log_b N, then M = N: drop the logs and solve. | ln(2x) = ln 10 → x = 5 |
 | Extraneous log solutions | Check every answer in the original equation: one that makes any log's input zero or negative must be thrown out. | x = −2 in log(x) is rejected |
 
-## Modeling
+## Modeling (not on the midterm)
 
 > Pick the model from the shape of the data.
 

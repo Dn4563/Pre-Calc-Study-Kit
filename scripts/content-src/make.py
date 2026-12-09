@@ -67,7 +67,7 @@ def check_choices(where, right, wrongs, strict=False):
     if not all(w[1] for w in wrongs): BAD.append(f"{where}: a wrong choice has no why")
 
 
-def mcqs(items, prefix, seed, strict=False):
+def mcqs(items, prefix, seed, strict=False, decks=None):
     order = ([0, 1, 2, 3] * len(items))[:len(items)]
     random.Random(seed).shuffle(order)
     out = []
@@ -77,8 +77,16 @@ def mcqs(items, prefix, seed, strict=False):
         t = order[i]
         opts = [w[0] for w in wrongs]; why = [w[1] for w in wrongs]
         opts.insert(t, right); why.insert(t, "")
-        out.append({"id": f"{prefix}{i + 1}", "type": "mcq", "skill": topic, "topic": topic, "stem": stem,
-                    "options": opts, "ans": t, "exp": exp, "why": why})
+        q = {"id": f"{prefix}{i + 1}", "type": "mcq", "skill": topic, "topic": topic, "stem": stem,
+             "options": opts, "ans": t, "exp": exp, "why": why}
+        if decks is not None:
+            # A deck-tagged bank (Unit 4) feeds the midterm's "decks" filter: every topic needs a deck, and no
+            # question on the midterm decks may be about logs (David, Dec 9: logs are not on the midterm).
+            assert topic in decks, f"{prefix}{i + 1}: topic {topic!r} has no deck in BANK_DECK"
+            q["deck"] = decks[topic]
+            text = " ".join([stem, exp] + opts + why)
+            if re.search(r"\blog(?!istic)|\bln\b", text, re.I): BAD.append(f"{prefix}{i + 1}: a midterm bank question mentions logs: {stem}")
+        out.append(q)
     return out
 
 
@@ -132,7 +140,7 @@ def build(mod):
                      "tips": tips, "questions": mcqs(U.MOCK, f"{U.KEY}M-", 790)})
     json.dump({"sections": secs}, open(os.path.join(root, "practice.json"), "w"), indent=1, ensure_ascii=False)
     if getattr(U, "BANK", None):
-        json.dump({"sections": [{"name": "Midterm bank", "mode": "bank", "tips": [], "questions": mcqs(U.BANK, f"{U.KEY}B-", 900, True)}]},
+        json.dump({"sections": [{"name": "Midterm bank", "mode": "bank", "tips": [], "questions": mcqs(U.BANK, f"{U.KEY}B-", 900, True, getattr(U, "BANK_DECK", None))}]},
                   open(os.path.join(root, "bank.json"), "w"), indent=1, ensure_ascii=False)
     print(f"{U.DIR}: {len(seen)} cards, " + ", ".join(f"{s['name']} {len(s['questions'])}" for s in secs) + f", bank {len(getattr(U, 'BANK', []))}")
 

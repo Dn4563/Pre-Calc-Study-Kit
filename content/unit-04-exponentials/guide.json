@@ -186,9 +186,9 @@
    "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Exponential functions multiply by the same factor each step; logs undo them.",
+    "Exponential functions multiply by the same factor each step.",
     "Every growth, decay and interest model is a starting amount times a factor to a power of time.",
-    "To solve: same base → set exponents equal; otherwise isolate and take a log."
+    "Midterm: only Exponential Functions and Growth, Decay and Interest. Logs are not on it."
    ]
   },
   {
@@ -200,8 +200,6 @@
     "Horizontal asymptote: y = k for a·bˣ⁻ʰ + k",
     "Half-life: time for an amount to halve",
     "e: about 2.718, base of continuous growth",
-    "Logarithm: the exponent you need: log_b x = y ⇔ bʸ = x",
-    "Natural log: ln, base e",
     "Logistic model: growth that levels off at a ceiling c"
    ]
   },
@@ -220,14 +218,6 @@
     [
      "Compound: P(1 + r/n)ⁿᵗ",
      "Continuous: Peʳᵗ"
-    ],
-    [
-     "log: base 10",
-     "ln: base e"
-    ],
-    [
-     "Exponential domain: all reals",
-     "Log domain: inside > 0"
     ]
    ]
   },
@@ -235,8 +225,6 @@
    "title": "If you see this → do this",
    "kind": "list",
    "items": [
-    "Variable in an exponent, bases don't match → isolate, take ln of both sides",
-    "Log equation → combine logs, rewrite in exponential form, check",
     "\"Doubles every\" / \"halves every\" → a·2ᵗᐟᵈ or a·(1/2)ᵗᐟʰ"
    ]
   },
@@ -244,8 +232,6 @@
    "title": "Formulas and rules",
    "kind": "list",
    "items": [
-    "log_b(mn) = log_b m + log_b n;  log_b(m/n) = log_b m − log_b n",
-    "log_b(mᵖ) = p·log_b m;  change of base: log x/log b",
     "Logistic: c/(1 + ae⁻ʳˣ)"
    ]
   },
@@ -254,10 +240,34 @@
    "kind": "list",
    "items": [
     "r = 4% is 0.04, and decay by 4% is a factor of 0.96",
-    "log(m + n) is not log m + log n",
-    "Check log answers: no log of 0 or a negative",
-    "Logs on the midterm: VERIFY with your teacher (the class review covers exponentials)"
+    "The asymptote moves only with the outside + k",
+    "Compound interest: divide r by n and multiply t by n",
+    "Half-life exponent is t/h, not h/t"
    ]
+  },
+  {
+   "title": "Logs (not on the midterm)",
+   "kind": "list",
+   "items": [
+    "Logarithm: the exponent you need: log_b x = y ⇔ bʸ = x",
+    "log: base 10; ln (natural log): base e",
+    "Exponential domain: all reals; log domain: inside > 0",
+    "log_b(mn) = log_b m + log_b n;  log_b(m/n) = log_b m − log_b n",
+    "log_b(mᵖ) = p·log_b m;  change of base: log x/log b",
+    "log(m + n) is not log m + log n"
+   ],
+   "midterm": false
+  },
+  {
+   "title": "Solving (not on the midterm)",
+   "kind": "list",
+   "items": [
+    "Same base → set exponents equal",
+    "Variable in an exponent, bases don't match → isolate, take ln of both sides",
+    "Log equation → combine logs, rewrite in exponential form, check",
+    "Check log answers: no log of 0 or a negative"
+   ],
+   "midterm": false
   }
  ]
 }

@@ -89,9 +89,9 @@
 | Continuous interest formula | A = Peʳᵗ, e ≈ 2.718: interest added every instant. | $100 at 5% for 1 year: 100e⁰˙⁰⁵ |
 | Logistic formula | f(x) = c/(1 + ae⁻ʳˣ): levels off at the ceiling c; starts at c/(1 + a). | 100/(1 + 4e⁻ˣ): ceiling 100, start 20 |
 
-## Logs
+## Logs (not on the midterm)
 
-> A log is an exponent.
+> A log is an exponent. Logs are not on the midterm (Dec 16); keep this for later.
 
 | Term | Definition | Hook |
 |---|---|---|

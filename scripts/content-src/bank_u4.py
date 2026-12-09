@@ -1,6 +1,8 @@
 """Unit 4 midterm bank (15; the mock draws 10 multiple choice). The class Midterm Review's Unit 4 items (76-85) stop at
-exponential graphs, growth and decay, and compound and continuous interest, so the bank sticks to those topics
-(VERIFY: whether logs are on the midterm). Numbers are our own; answers are checked below."""
+exponential graphs, growth and decay, and compound and continuous interest. David confirmed (Dec 9) that the midterm
+covers only Decks 1-2 (Exponential Functions; Growth, Decay and Interest): logs are not on it. Every bank topic is
+tagged with its deck below (the engine's midterm "decks" setting keeps only Decks 1-2). Numbers are our own; answers
+are checked below."""
 from math import exp, isclose
 
 BANK = [
@@ -35,6 +37,10 @@ BANK = [
  ("Growth", "A population of 2,500 grows continuously at 2% per year. About how many after 15 years?", "About 3,375", [("About 3,365", "That's yearly growth, 1.02^15; continuous uses e."), ("About 2,551", "Multiply r by t: e^(0.3)."), ("About 2.67 × 10^16", "2% = 0.02, so rt = 0.3, not 30.")],
   "2500e^(0.3) ≈ 3,374.6."),
 ]
+
+# Which deck each bank topic belongs to (Deck 1: Exponential Functions; Deck 2: Growth, Decay and Interest).
+BANK_DECK = {"Exponential graphs": 1, "Transformations": 1, "Growth": 2, "Decay": 2, "Growth and decay": 2, "Half-life": 2,
+             "Interest": 2, "Logistic growth": 2}
 
 MOCK = [
  ("Log equations", "Solve log_2(x + 6) − log_2 x = 2.", "x = 2", [("x = −2", "x + 6 = 4x → 3x = 6 → x = 2."), ("x = 6", "2 is the exponent: (x + 6)/x = 2^2 = 4."), ("No solution", "x = 2 checks: log_2 8 − log_2 2 = 3 − 1 = 2.")],

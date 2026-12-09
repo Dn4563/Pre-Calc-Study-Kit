@@ -112,7 +112,7 @@ DECKS = [
     ("f(x) = 600/(1 + 2e^(−0.5x)). What is the ceiling?", "600", [("200", "That's f(0) = 600/3, the start."), ("300", "600/2 forgets the 1."), ("2", "2 sets the start, not the ceiling.")],
      "As x grows, f → 600.")),
   ]),
-  ("Logs", "A log is an exponent.", [
+  ("Logs (not on the midterm)", "A log is an exponent. Logs are not on the midterm (Dec 16); keep this for later.", [
    ("Log definition", "log_b x = y ⇔ b^y = x. log means base 10; ln means base e.", "log_2 16 = 4 ⇔ 2^4 = 16",
     ("Solve log_x 64 = 3.", "x = 4", [("x = 192", "x^3 = 64, not 64·3."), ("x = 64/3", "The 3 is an exponent."), ("x = 3^64", "Rewrite: x^3 = 64.")],
      "x^3 = 64 → x = 4.")),
@@ -166,8 +166,8 @@ GUIDE = {
   {"title": "Unit 3 · Polynomials", L: "list", "items": ["Ends follow the leading term", "Degree n: at most n − 1 turns, exactly n complex zeros", "Odd multiplicity crosses; even touches", "Remainder Theorem: f(x) ÷ (x − c) leaves f(c)", "Factor Theorem: f(c) = 0 ⇔ (x − c) is a factor", "Rational zeros ±p/q (p | constant, q | leading)", "Descartes: sign changes in f(x) and f(−x), or less by 2s", "Zeros a ± bi and a ± √b come in pairs"]},
   {"title": "Unit 3 · Rational functions and inequalities", L: "list", "items": ["Canceled factor → hole; leftover bottom zero → vertical asymptote", "HA: top < bottom y = 0; equal → ratio of leading coefficients; top > bottom none", "Top = bottom + 1 → slant asymptote (divide)", "x-intercepts: top's zeros; y-intercept: f(0)", "Inequalities: critical numbers, test intervals, never include bottom zeros"]},
   {"title": "Unit 4 · Exponential models", L: "list", "items": ["Growth y = a(1 + r)^t; decay y = a(1 − r)^t", "Half-life y = a(1/2)^(t/h)", "Compound A = P(1 + r/n)^(nt)", "Continuous A = Pe^(rt); e ≈ 2.718", "Logistic f(x) = c/(1 + ae^(−rx)), ceiling c", "a·b^(x − h) + k: asymptote y = k"]},
-  {"title": "Unit 4 · Logarithms", L: "list", "items": ["log_b x = y ⇔ b^y = x", "log = base 10; ln = base e", "Change of base: log_b x = log x/log b", "log(MN) = log M + log N", "log(M/N) = log M − log N", "log(M^p) = p log M", "log_b 1 = 0; log_b b = 1; log_b(b^x) = x", "Domain of log(x − h): x > h; asymptote x = h"]},
-  {"title": "Unit 4 · Solving", L: "list", "items": ["Same base: b^m = b^n → m = n", "Different bases: isolate, take ln of both sides", "Log equation: rewrite as b^c", "Check log answers: no log of 0 or negatives"]},
+  {"title": "Unit 4 · Logarithms (not on the midterm)", L: "list", "items": ["log_b x = y ⇔ b^y = x", "log = base 10; ln = base e", "Change of base: log_b x = log x/log b", "log(MN) = log M + log N", "log(M/N) = log M − log N", "log(M^p) = p log M", "log_b 1 = 0; log_b b = 1; log_b(b^x) = x", "Domain of log(x − h): x > h; asymptote x = h"]},
+  {"title": "Unit 4 · Solving (not on the midterm)", L: "list", "items": ["Same base: b^m = b^n → m = n", "Different bases: isolate, take ln of both sides", "Log equation: rewrite as b^c", "Check log answers: no log of 0 or negatives"]},
  ],
 }
 

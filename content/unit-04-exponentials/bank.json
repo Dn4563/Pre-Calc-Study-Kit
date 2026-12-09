@@ -24,7 +24,8 @@
       "0.96 is decay; growth uses 1.04.",
       "",
       "4% = 0.04: the factor is 1.04, not 1.4."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-2",
@@ -45,7 +46,8 @@
       "7% of the current amount each year, not of 3,200.",
       "Decay uses 0.93, not 1.07.",
       "Keep 93%: use 0.93, not 0.07."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-3",
@@ -66,7 +68,8 @@
       "The exponent is t/h = 15/6, not 6/15.",
       "",
       "15 hours is 2.5 half-lives, not 3."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-4",
@@ -87,7 +90,8 @@
       "That's annual compounding; quarterly means n = 4.",
       "That's simple interest.",
       ""
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-5",
@@ -108,7 +112,8 @@
       "That's annual compounding; continuous uses e.",
       "Multiply r by t: e⁰˙⁰⁶⁵˙¹² = e⁰˙⁷⁸.",
       "6.5% = 0.065, so rt = 0.78, not 78."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-6",
@@ -129,7 +134,8 @@
       "",
       "That's simple interest.",
       "Divide the rate by 12: 0.03/12 = 0.0025."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-7",
@@ -150,7 +156,8 @@
       "It keeps 82%, so it loses 18%.",
       "0.82 < 1 means decay.",
       "0.18 as a decimal is 18%."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-8",
@@ -171,7 +178,8 @@
       "The asymptote value 1 is never reached.",
       "3 is a stretch; the + 1 sets the asymptote.",
       ""
-     ]
+     ],
+     "deck": 1
     },
     {
      "id": "DB-9",
@@ -192,7 +200,8 @@
       "At x = 0 the exponent is 0 + 1 = 1: 3¹ = 3.",
       "The minus flips it below the asymptote y = 2.",
       "y = 2 is an asymptote: never reached."
-     ]
+     ],
+     "deck": 1
     },
     {
      "id": "DB-10",
@@ -213,7 +222,8 @@
       "It never changes direction.",
       "",
       "Exponentials never turn around."
-     ]
+     ],
+     "deck": 1
     },
     {
      "id": "DB-11",
@@ -234,7 +244,8 @@
       "",
       "The − 4 moves the asymptote to y = −4.",
       "2·(a huge positive) is positive: f → +∞."
-     ]
+     ],
+     "deck": 1
     },
     {
      "id": "DB-12",
@@ -255,7 +266,8 @@
       "",
       "x + 4 inside moves left.",
       "The minus in front flips it over the x-axis."
-     ]
+     ],
+     "deck": 1
     },
     {
      "id": "DB-13",
@@ -276,7 +288,8 @@
       "That's the continuous balance, not the difference.",
       "That's the continuous interest, not the difference.",
       ""
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-14",
@@ -297,7 +310,8 @@
       "",
       "900/8 forgets the 1: 1 + 8 = 9.",
       "8 is a constant in the formula, not a value."
-     ]
+     ],
+     "deck": 2
     },
     {
      "id": "DB-15",
@@ -318,7 +332,8 @@
       "Multiply r by t: e⁰˙³.",
       "",
       "2% = 0.02, so rt = 0.3, not 30."
-     ]
+     ],
+     "deck": 2
     }
    ]
   }
