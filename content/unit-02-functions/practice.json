@@ -1,6 +1,41 @@
 {
  "sections": [
   {
+   "name": "You missed this before",
+   "mode": "practice",
+   "tips": [
+    "Unit 2 quiz, #4: (f·g)(x) with f(x) = −2/x and g(x) = 4x³/5. You got −8x³ and domain ℝ; it is −8x²/5 with x ≠ 0. These are built the same way.",
+    "Work each one on paper, then open the worked solution and mark yourself."
+   ],
+   "questions": [
+    {
+     "id": "R1",
+     "type": "frq",
+     "topic": "Combining functions",
+     "title": "Combining functions",
+     "stem": "f(x) = −3/x and g(x) = 2x⁴/7. Find each function and state its domain.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(f·g)(x)",
+       "model": "−3/x · 2x⁴/7 = −6x⁴/(7x) = −6x³/7. Domain: all reals except 0 (f is undefined at 0 even though the x cancels)."
+      },
+      {
+       "k": "b",
+       "prompt": "(f/g)(x)",
+       "model": "(−3/x)·(7/(2x⁴)) = −21/(2x⁵). Domain: x ≠ 0 (f undefined there, and g(0) = 0 is a zero divisor)."
+      },
+      {
+       "k": "c",
+       "prompt": "(g ∘ f)(x)",
+       "model": "g(−3/x) = 2(−3/x)⁴/7 = 2·81/(7x⁴) = 162/(7x⁴). Domain: x ≠ 0."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Practice Set A",
    "mode": "practice",
    "tips": [
@@ -457,6 +492,57 @@
        "k": "b",
        "prompt": "g(x) = x³ + 1",
        "model": "x = y³ + 1 → y = ∛(x − 1). Check g(∛(x − 1)) = x − 1 + 1 = x ✓."
+      }
+     ]
+    },
+    {
+     "id": "S1",
+     "type": "frq",
+     "topic": "Piecewise functions",
+     "title": "Piecewise functions",
+     "stem": "f(x) = x² − 1 if x < −1;  2x + 3 if −1 ≤ x < 2;  5 if x ≥ 2.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "f(−3)",
+       "model": "x < −1, so use x² − 1: 9 − 1 = 8.",
+       "accept": [
+        "8"
+       ]
+      },
+      {
+       "k": "b",
+       "prompt": "f(2)",
+       "model": "x ≥ 2, so use 5.",
+       "accept": [
+        "5"
+       ]
+      },
+      {
+       "k": "c",
+       "prompt": "Location and type of any discontinuities",
+       "model": "At x = −1: left piece → 0, middle piece → 1. Jump at x = −1. At x = 2: middle → 7, right → 5. Jump at x = 2."
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "type": "frq",
+     "topic": "Inverses",
+     "title": "Inverses",
+     "stem": "f(x) = √(x − 3) + 1. Find the inverse, state any domain restriction, and verify algebraically.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "f⁻¹(x) and its domain",
+       "model": "x = √(y − 3) + 1 → (x − 1)² = y − 3 → f⁻¹(x) = (x − 1)² + 3, with x ≥ 1 (the range of f)."
+      },
+      {
+       "k": "b",
+       "prompt": "Verify algebraically",
+       "model": "f(f⁻¹(x)) = √((x − 1)²) + 1 = (x − 1) + 1 = x for x ≥ 1, and f⁻¹(f(x)) = (√(x − 3))² + 3 = x ✓."
       }
      ]
     }

@@ -183,43 +183,80 @@
  ],
  "cheat": [
   {
-   "title": "Exponentials",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "a·bˣ: b > 1 growth, 0 < b < 1 decay",
-    "Asymptote y = k for a·bˣ⁻ʰ + k",
-    "Passes through (0, a) before shifts",
-    "e ≈ 2.718"
+    "Exponential functions multiply by the same factor each step; logs undo them.",
+    "Every growth, decay and interest model is a starting amount times a factor to a power of time.",
+    "To solve: same base → set exponents equal; otherwise isolate and take a log."
    ]
   },
   {
-   "title": "Models",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "Growth a(1 + r)ᵗ; decay a(1 − r)ᵗ",
-    "Half-life a(1/2)ᵗᐟʰ",
-    "A = P(1 + r/n)ⁿᵗ; A = Peʳᵗ",
-    "Logistic c/(1 + ae⁻ʳˣ): ceiling c"
+    "Growth factor: b > 1 in a·bˣ",
+    "Decay factor: 0 < b < 1 in a·bˣ",
+    "Horizontal asymptote: y = k for a·bˣ⁻ʰ + k",
+    "Half-life: time for an amount to halve",
+    "e: about 2.718, base of continuous growth",
+    "Logarithm: the exponent you need: log_b x = y ⇔ bʸ = x",
+    "Natural log: ln, base e",
+    "Logistic model: growth that levels off at a ceiling c"
    ]
   },
   {
-   "title": "Logs",
-   "kind": "list",
-   "items": [
-    "log_b x = y ⇔ bʸ = x",
-    "log = base 10; ln = base e",
-    "Change of base: log x/log b",
-    "Domain: inside > 0"
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "Growth a(1 + r)ᵗ",
+     "Decay a(1 − r)ᵗ"
+    ],
+    [
+     "Compound: P(1 + r/n)ⁿᵗ",
+     "Continuous: Peʳᵗ"
+    ],
+    [
+     "log: base 10",
+     "ln: base e"
+    ],
+    [
+     "Exponential domain: all reals",
+     "Log domain: inside > 0"
+    ]
    ]
   },
   {
-   "title": "Solving",
+   "title": "If you see this → do this",
    "kind": "list",
    "items": [
-    "Same base → set exponents equal",
-    "Else isolate, then take ln of both sides",
-    "Log equation → exponential form",
-    "Check log answers: no log of 0 or negatives"
+    "Variable in an exponent, bases don't match → isolate, take ln of both sides",
+    "Log equation → combine logs, rewrite in exponential form, check",
+    "\"Doubles every\" / \"halves every\" → a·2ᵗᐟᵈ or a·(1/2)ᵗᐟʰ"
+   ]
+  },
+  {
+   "title": "Formulas and rules",
+   "kind": "list",
+   "items": [
+    "log_b(mn) = log_b m + log_b n;  log_b(m/n) = log_b m − log_b n",
+    "log_b(mᵖ) = p·log_b m;  change of base: log x/log b",
+    "Logistic: c/(1 + ae⁻ʳˣ)"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "r = 4% is 0.04, and decay by 4% is a factor of 0.96",
+    "log(m + n) is not log m + log n",
+    "Check log answers: no log of 0 or a negative",
+    "Logs on the midterm: VERIFY with your teacher (the class review covers exponentials)"
    ]
   }
  ]

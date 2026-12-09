@@ -1,6 +1,41 @@
 {
  "sections": [
   {
+   "name": "You missed this before",
+   "mode": "practice",
+   "tips": [
+    "Unit 1 test, #5: you factored 36a − 9a² as 9a(4a − 1) instead of 9a(4 − a), missed that (a − 4)/(4 − a) = −1, and left out the excluded value 4. These are built the same way.",
+    "Work each one on paper, then open the worked solution and mark yourself."
+   ],
+   "questions": [
+    {
+     "id": "R1",
+     "type": "frq",
+     "topic": "Rational expressions",
+     "title": "Rational expressions",
+     "stem": "Simplify and state every excluded value.",
+     "data": [],
+     "parts": [
+      {
+       "k": "a",
+       "prompt": "(x² + 2x − 15)/(12x − 4x²)",
+       "model": "Top: (x + 5)(x − 3). Bottom: 4x(3 − x). (x − 3)/(3 − x) = −1, so the answer is −(x + 5)/(4x). Excluded: x ≠ 0 and x ≠ 3 (from the original bottom)."
+      },
+      {
+       "k": "b",
+       "prompt": "(9 − x²)/(x² − x − 6)",
+       "model": "Top: (3 − x)(3 + x). Bottom: (x − 3)(x + 2). (3 − x)/(x − 3) = −1, so −(x + 3)/(x + 2). Excluded: x ≠ 3 and x ≠ −2."
+      },
+      {
+       "k": "c",
+       "prompt": "(2y² − 18)/(y² + 3y)",
+       "model": "Top: 2(y − 3)(y + 3). Bottom: y(y + 3). Answer 2(y − 3)/y. Excluded: y ≠ 0 and y ≠ −3 (−3 still counts after cancelling)."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Practice Set A",
    "mode": "practice",
    "tips": [

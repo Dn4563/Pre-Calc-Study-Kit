@@ -16,6 +16,7 @@ import importlib, json, os, random, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "../../content")
 sys.path.insert(0, HERE)
+from review import CHEAT, MISSED, STYLE  # noqa: E402
 
 SUP = dict(zip("0123456789+-−()=/abcdefghijklmnoprstuvwxyzABDEGHIJKLMNOPRTUVW·.",
                "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁽⁾⁼ᐟᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖʳˢᵗᵘᵛʷˣʸᶻᴬᴮᴰᴱᴳᴴᴵᴶᴷᴸᴹᴺᴼᴾᴿᵀᵁⱽᵂ˙˙"))
@@ -102,7 +103,9 @@ def build(mod):
             md.append("")
     open(os.path.join(root, "cards.md"), "w").write("\n".join(md))
     json.dump(asks, open(os.path.join(root, "asks.json"), "w"), indent=1, ensure_ascii=False)
-    json.dump(MM(U.GUIDE), open(os.path.join(root, "guide.json"), "w"), indent=1, ensure_ascii=False)
+    guide = dict(U.GUIDE)
+    if U.DIR in CHEAT: guide["cheat"] = CHEAT[U.DIR]
+    json.dump(MM(guide), open(os.path.join(root, "guide.json"), "w"), indent=1, ensure_ascii=False)
     json.dump([], open(os.path.join(root, "scenarios.json"), "w"))
     open(os.path.join(root, "watch.md"), "w").write(M(U.WATCH))
     tips = ["Work it on paper first, then pick. The wrong choices are real mistakes, so a guess that \"looks right\" often is one.",
@@ -110,11 +113,16 @@ def build(mod):
     secs = []
     for n, (name, items) in enumerate(getattr(U, "SETS", []), 1):
         secs.append({"name": name, "mode": "practice", "tips": tips, "questions": mcqs(items, f"{U.KEY}{n}-", 700 + n)})
-    if getattr(U, "WORK", None):
-        qs = []
-        for qid, title, stem, parts in U.WORK:
-            qs.append(MM({"id": qid, "type": "frq", "topic": title, "title": title, "stem": stem, "data": [],
-                          "parts": [dict({"k": k, "prompt": p, "model": m}, **({"accept": a} if a else {})) for k, p, m, a in parts]}))
+    frq = lambda items: [MM({"id": qid, "type": "frq", "topic": title, "title": title, "stem": stem, "data": [],
+                             "parts": [dict({"k": k, "prompt": p, "model": m}, **({"accept": a} if a else {})) for k, p, m, a in parts]})
+                         for qid, title, stem, parts in items]
+    if U.DIR in MISSED:
+        note, items = MISSED[U.DIR]
+        secs.insert(0, {"name": "You missed this before", "mode": "practice",
+                        "tips": [M(note), "Work each one on paper, then open the worked solution and mark yourself."], "questions": frq(items)})
+    work = list(getattr(U, "WORK", None) or []) + STYLE.get(U.DIR, [])
+    if work:
+        qs = frq(work)
         secs.append({"name": "Show your work", "mode": "practice",
                      "tips": ["Write every step on paper, as you would on the test, then open the worked solution and mark yourself.",
                               "Parts with a single number or short answer check themselves when you type it."], "questions": qs})

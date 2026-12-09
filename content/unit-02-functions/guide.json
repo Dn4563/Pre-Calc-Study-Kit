@@ -235,45 +235,100 @@
  ],
  "cheat": [
   {
-   "title": "Functions",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "Function: each x has one y (vertical line test)",
-    "Domain: no 0 denominators, no negatives under even roots",
-    "Zeros: solve f(x) = 0; y-intercept: f(0)",
-    "Average rate of change: (f(b) − f(a))/(b − a)"
+    "A function gives one output per input; read domain (x) and range (y) off the graph in interval notation.",
+    "Every graph is a parent function moved: g(x) = a·f(b(x − h)) + k.",
+    "Combining or composing functions: simplify, then the domain keeps every restriction from the ORIGINAL pieces."
    ]
   },
   {
-   "title": "Symmetry and ends",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "Even: f(−x) = f(x), y-axis symmetry",
-    "Odd: f(−x) = −f(x), origin symmetry",
-    "Polynomial ends follow the leading term",
-    "Even degree: ends match; odd degree: ends opposite"
+    "Domain: every x the function accepts",
+    "Range: every y the function outputs",
+    "Zero (x-intercept): an x where f(x) = 0",
+    "Relative max/min: a peak or valley compared with nearby points",
+    "Infinite discontinuity: a vertical asymptote",
+    "Jump discontinuity: pieces end at different heights",
+    "Removable discontinuity: a single hole (a factor cancelled)",
+    "End behavior: where f(x) heads as x → ±∞",
+    "Even function: f(−x) = f(x), mirror over the y-axis",
+    "Odd function: f(−x) = −f(x), half-turn about the origin",
+    "One-to-one: passes the horizontal line test, so the inverse is a function"
    ]
   },
   {
-   "title": "Transformations",
-   "kind": "list",
-   "items": [
-    "g(x) = a·f(b(x − h)) + k",
-    "h: right (x − h), left (x + h)",
-    "k: up or down",
-    "a: vertical stretch/compress; negative flips over x-axis",
-    "b: horizontal compress by 1/b; negative flips over y-axis"
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "f(x + 2): left 2",
+     "f(x) + 2: up 2"
+    ],
+    [
+     "−f(x): flip over the x-axis",
+     "f(−x): flip over the y-axis"
+    ],
+    [
+     "f⁻¹(x): the inverse",
+     "1/f(x): the reciprocal"
+    ],
+    [
+     "(f·g)(x): domain of f AND g",
+     "(f/g)(x): also g(x) ≠ 0"
+    ],
+    [
+     "x-axis symmetry: y → −y",
+     "y-axis: x → −x; origin: both"
+    ]
    ]
   },
   {
-   "title": "Composition and inverses",
+   "title": "If you see this → do this",
    "kind": "list",
    "items": [
-    "(f ∘ g)(x) = f(g(x)): inside first",
-    "Inverse: swap x and y, solve for y",
-    "f⁻¹ is not 1/f",
-    "Inverses reflect across y = x; check f(g(x)) = g(f(x)) = x",
-    "Horizontal line test: one-to-one ⇔ the inverse is a function"
+    "a < 0 → reflect over the x-axis",
+    "|a| > 1 → vertical stretch; 0 < |a| < 1 → vertical compression",
+    "f(bx) with |b| > 1 → horizontal compression by 1/b (factor b out first)",
+    "Inverse → swap x and y, solve for y, then restrict the domain to f's range",
+    "Piecewise → use the piece whose condition holds; compare the ends at each break"
+   ]
+  },
+  {
+   "title": "Formulas and rules",
+   "kind": "list",
+   "items": [
+    "Average rate of change on [a, b]: (f(b) − f(a))/(b − a)",
+    "Vertex of ax² + bx + c: x = −b/(2a)",
+    "(f ∘ g)(x) = f(g(x)): do g first",
+    "Inverses: f(f⁻¹(x)) = x and f⁻¹(f(x)) = x"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "Range uses y-values; increasing/decreasing intervals use x-values",
+    "Open dot vs closed dot decides ( or [",
+    "Find a hole's y-value in the SIMPLIFIED function",
+    "A constant term counts as even: x³ + 2 is neither"
+   ]
+  },
+  {
+   "title": "From your Unit 2 quiz (90) and test (45/45)",
+   "kind": "list",
+   "items": [
+    "Quiz miss, #4: (f·g)(x) with f(x) = −2/x and g(x) = 4x³/5",
+    "−2/x · 4x³/5 = −8x³/(5x) = −8x²/5: divide x³ by x, keep the 5",
+    "Domain is x ≠ 0, not ℝ: f(0) is undefined even though the x cancels",
+    "Test: perfect. Keep writing D: and R: in set/interval notation and verifying algebraically"
    ]
   }
  ]

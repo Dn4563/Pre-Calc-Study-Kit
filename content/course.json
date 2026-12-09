@@ -12,7 +12,7 @@
       "dir": "unit-00-formulas",
       "label": "Formulas",
       "title": "Formula Sheet",
-      "blurb": "Every formula from Units 1–4 in one place: factoring patterns, exponent rules, the quadratic formula, function rules, polynomial theorems, exponential models and log rules. The cheat sheet prints as the full formula sheet.",
+      "blurb": "Every formula from Units 1\u20134 in one place: factoring patterns, exponent rules, the quadratic formula, function rules, polynomial theorems, exponential models and log rules. The cheat sheet prints as the full formula sheet.",
       "learnMix": true
     },
     {
@@ -80,6 +80,22 @@
         "u3"
       ],
       "self": true
-    }
+    },
+    "scope": "Units 1 to 4: fundamental skills (factoring, rational expressions, radicals, complex numbers, equations and inequalities), functions and their graphs, polynomial and rational functions, and exponential functions (logs: VERIFY).",
+    "cheat": [
+      {
+        "title": "How your teacher grades (from your tests)",
+        "kind": "list",
+        "items": [
+          "Show-your-work problems: the work is graded, not just the answer",
+          "Domain and range in set or interval notation; label D: and R:",
+          "Rational expressions: state EVERY excluded value from the original bottom",
+          "Radicals in simplest radical form; complex answers as a + bi",
+          "Radical and rational equations: check for extraneous solutions",
+          "Verify inverses and symmetry algebraically, not just from the graph",
+          "Factor Theorem: factored form keeps the divisor, and its c is a zero"
+        ]
+      }
+    ]
   }
 }

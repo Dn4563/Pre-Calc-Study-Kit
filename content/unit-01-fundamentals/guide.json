@@ -285,59 +285,98 @@
  ],
  "cheat": [
   {
-   "title": "Exponent rules",
+   "title": "Big ideas",
    "kind": "list",
    "items": [
-    "aᵐ·aⁿ = aᵐ⁺ⁿ",
-    "aᵐ/aⁿ = aᵐ⁻ⁿ",
-    "(aᵐ)ⁿ = aᵐⁿ",
-    "(ab)ⁿ = aⁿ bⁿ;  (a/b)ⁿ = aⁿ/bⁿ",
-    "a⁰ = 1;  a⁻ⁿ = 1/aⁿ",
-    "aᵐᐟⁿ = (ⁿ√a)ᵐ"
+    "Simplify before you solve: GCF first, factor completely, then cancel factors (never terms).",
+    "Every answer has a required form: simplest radical form, a + bi, interval notation, excluded values.",
+    "Squaring both sides or clearing denominators can create fake answers: check every solution in the original."
    ]
   },
   {
-   "title": "Factoring",
+   "title": "Must-know terms",
    "kind": "list",
    "items": [
-    "GCF first, then count terms",
-    "a² − b² = (a − b)(a + b)",
-    "a² ± 2ab + b² = (a ± b)²",
-    "a³ + b³ = (a + b)(a² − ab + b²)",
-    "a³ − b³ = (a − b)(a² + ab + b²)",
-    "SOAP: Same, Opposite, Always Positive"
+    "Degree: the highest exponent; names the polynomial (linear, quadratic, cubic, quartic)",
+    "Monomial, binomial, trinomial: 1, 2 or 3 terms after combining",
+    "Excluded value: an x that makes an ORIGINAL denominator 0",
+    "Extraneous solution: comes out of the algebra but fails the original equation",
+    "Simplest radical form: no perfect-square factor under √, no √ in a denominator",
+    "Conjugate: the same two terms with the middle sign flipped (3 − √2 ↔ 3 + √2)",
+    "Complex number: a + bi, where i² = −1",
+    "Discriminant: b² − 4ac, tells how many and what kind of solutions"
    ]
   },
   {
-   "title": "Radicals and i",
-   "kind": "list",
-   "items": [
-    "√(ab) = √a√b;  √(a/b) = √a/√b",
-    "Rationalize: multiply by √a/√a or by the conjugate",
-    "i² = −1; powers of i repeat every 4",
-    "√(−a) = i√a: write i before multiplying",
-    "(a + bi)(a − bi) = a² + b²"
+   "title": "Comparisons",
+   "kind": "table",
+   "rows": [
+    [
+     "This",
+     "vs. this"
+    ],
+    [
+     "(x − 4)/(x − 4) = 1",
+     "(a − 4)/(4 − a) = −1 (opposites)"
+    ],
+    [
+     "√4·√9 = √36 = 6",
+     "√(−4)·√(−9) = 2i·3i = −6"
+    ],
+    [
+     "|A| < c: one piece between",
+     "|A| > c: two outward pieces"
+    ],
+    [
+     "( ): endpoint not included",
+     "[ ]: included; ∞ always gets ( )"
+    ],
+    [
+     "Factoring: needs 0 on one side",
+     "Quadratic formula: works on any quadratic"
+    ]
    ]
   },
   {
-   "title": "Equations",
+   "title": "If you see this → do this",
    "kind": "list",
    "items": [
-    "Quadratic formula: x = (−b ± √(b² − 4ac))/(2a)",
-    "Discriminant b² − 4ac: + two real, 0 one, − two complex",
-    "Completing the square: add (b/2)²",
-    "Radical and rational equations: CHECK for extraneous answers",
-    "Absolute value: isolate, then split; = negative → no solution"
+    "4 terms → group in pairs",
+    "√ or a + bi in a denominator → multiply by the conjugate",
+    "Multiply or divide an inequality by a negative → flip the sign",
+    "Radical equation → isolate the root, raise both sides to the power, check",
+    "Rational equation → list excluded values, multiply by the LCD, check"
    ]
   },
   {
-   "title": "Inequalities",
+   "title": "Formulas and rules",
    "kind": "list",
    "items": [
-    "Multiply or divide by a negative → flip the sign",
-    "( ) not included, [ ] included, always ( next to ∞",
-    "|A| < c → −c < A < c (between)",
-    "|A| > c → A < −c or A > c (outside)"
+    "x = (−b ± √(b² − 4ac))/(2a)",
+    "a² − b² = (a − b)(a + b);  a³ ± b³ = (a ± b)(a² ∓ ab + b²)",
+    "aᵐ·aⁿ = aᵐ⁺ⁿ;  (aᵐ)ⁿ = aᵐⁿ;  a⁻ⁿ = 1/aⁿ;  aᵐᐟⁿ = (ⁿ√a)ᵐ",
+    "i² = −1; powers of i repeat every 4: i, −1, −i, 1"
+   ]
+  },
+  {
+   "title": "Common traps",
+   "kind": "list",
+   "items": [
+    "(x + 3)² is x² + 6x + 9, not x² + 9",
+    "2⁻³ = 1/8, not −8",
+    "(x + 6)/6 is not x: cancel factors only",
+    "√(a + b) is not √a + √b",
+    "List excluded values BEFORE cancelling: a factor that cancels still counts"
+   ]
+  },
+  {
+   "title": "From your Unit 1 test (98)",
+   "kind": "list",
+   "items": [
+    "Only miss, #5: a rational expression with 36a − 9a² on the bottom",
+    "36a − 9a² = 9a(4 − a), not 9a(4a − 1): check by multiplying back",
+    "(a − 4)/(4 − a) = −1, so the answer had a minus sign out front",
+    "Excluded values came from the original bottom: a ≠ 0 AND a ≠ 4 (you gave only 0)"
    ]
   }
  ]

@@ -1,3 +1,4 @@
-node_modules
-content/*/data.json
 __pycache__
+__pycache__/
+content/*/data.json
+node_modules
